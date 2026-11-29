@@ -1,0 +1,30 @@
+{
+  "name": "Libras Fácil — Tutor 3D & Ponte em Libras | 4u-Labs",
+  "short_name": "Libras Fácil",
+  "description": "Aprenda e pratique Libras com IA 100% local na webcam, feedback dedo a dedo, sinais dinâmicos, expressões faciais, Kit de Boas-Vindas e Modo Português L2.",
+  "start_url": "./index.php",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0b1922",
+  "background_color": "#071118",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,1323 @@
+/*
+ * Copyright (C) 2026 Fabiano Braga // 4u-Labs (4u.ia.br)
+ * Licensed under GNU AGPL-3.0
+ */
+(() => {
+  'use strict';
+
+  const C = window.LibrasCurriculum;
+  const Renderer = window.LibrasSignRenderer;
+  const Vision = window.LibrasVision;
+
+  const I18N = {
+    pt: {
+      hand_right: 'Destro',
+      hand_left: 'Canhoto',
+      install: '📲 Instalar App',
+      donate: '♡ Apoiar',
+      help: '❓ Ajuda',
+      privacy_strip: '🔒 100% no navegador — sua câmera nunca é gravada nem enviada para servidores.',
+      exit_kit: 'Sair do Kit',
+      tab_learn: 'Aprender',
+      tab_kit: 'Kit Boas-Vindas',
+      tab_arcade: 'Arcade',
+      tab_dict: 'Dicionário & Ponte',
+      tab_l2: 'Português L2',
+      replay: 'Repetir',
+      zoom_img: 'Ampliar',
+      zoom_reset: 'Ajustar',
+      p_hs: 'Configuração',
+      p_loc: 'Local',
+      p_mov: 'Movimento',
+      p_ori: 'Orientação',
+      p_exp: 'Expressão Facial',
+      practice_title: 'Praticar & Corrigir',
+      mode_cam: 'Webcam IA',
+      mode_nocam: 'Sem Câmera',
+      expand_cam: 'Ampliar',
+      normal_cam: 'Normal',
+      cam_desc: 'Ative sua câmera local para receber correção dedo a dedo em tempo real.',
+      start_cam: 'Ativar Câmera Local',
+      stop_cam: 'Desligar Câmera',
+      tip_idle: 'Aguardando câmera ou escolha "Sem Câmera" para treinar por quiz.',
+      next_sign: 'Próximo Sinal',
+      nocam_prompt: 'Observe a animação ao lado e escolha qual sinal está sendo feito:',
+      kit_title: '🤝 Kit de Boas-Vindas em Libras',
+      kit_desc: 'Crie um link personalizado com seus sinais essenciais para enviar no grupo da família, escola ou trabalho!',
+      kit_name_lbl: 'Seu nome ou mensagem curta:',
+      kit_selected: 'Sinais selecionados:',
+      kit_gen: 'Gerar Link do Kit',
+      kit_test: 'Praticar Este Kit',
+      print_kit: 'Imprimir Cartilha A4',
+      copy: 'Copiar',
+      arcade_title: '⚡ Desafio Arcade (60s)',
+      arcade_desc: 'Acerte o máximo de sinais em 60 segundos e desafie sua família no WhatsApp!',
+      arcade_start: 'Iniciar Desafio (60s)',
+      arcade_share: 'Desafiar Família no WhatsApp',
+      mem_title: '🃏 Jogo da Memória Visual',
+      mem_desc: 'Encontre os 6 pares ligando a ilustração ao sinal em Libras!',
+      mem_new: 'Novo Jogo',
+      speller_title: '✍️ Soletrador de Nomes & Ponte por Voz',
+      speller_desc: 'Digite seu nome ou fale uma frase curta para montar a sequência visual em Libras e baixar um cartão PNG!',
+      voice_btn: 'Falar',
+      spell_letters: 'Só soletrar',
+      export_png: 'Baixar Cartão PNG',
+      print_alpha: 'Pôster A4 Alfabeto',
+      pocket_title: '⚡ Ponte Rápida de Bolso (Tela Cheia)',
+      pocket_desc: 'Precisa se comunicar agora? Toque em uma frase pronta para exibir os sinais em tela cheia.',
+      grammar_title: '🧩 Português vs. Gramática da Libras',
+      grammar_desc: 'Veja por que Libras não é "Português sinalizado" — tempo e tópico vêm primeiro.',
+      dict_title: '📖 Dicionário Visual (75 Sinais)',
+      l2_title: '🔄 Modo Bilíngue: Libras ➔ Português (L2)',
+      l2_desc: 'Pratique associar o sinal em Libras à palavra ou frase escrita em Português.',
+      l2_next: 'Próximo Exercício',
+      privacy_link: 'Privacidade',
+      terms_link: 'Termos',
+      support_link: 'Suporte',
+      eco_title: '4u-Labs — Aplicativos, suporte e comunidade',
+      eco_inst: 'Institucional',
+      eco_comm: 'Comunidade & Redes',
+      eco_portal: 'Portal 4U',
+      eco_store: 'Loja de Apps',
+      eco_help: 'Central de Ajuda',
+      eco_about: 'Sobre 4U',
+      eco_terms: 'Termos',
+      eco_privacy: 'Privacidade',
+      eco_donate: '♡ Apoiar o Projeto (PayPal)',
+      help_title: 'Como Usar o Libras Fácil',
+      help_1: 'Escolha uma trilha ou abra o Dicionário para ver a animação articulada do sinal.',
+      help_2: 'Ative sua câmera local (100% no navegador) para receber correção dedo a dedo em verde/vermelho.',
+      help_3: 'Sem câmera? Use o modo "Sem Câmera" para treinar por quiz visual.',
+      help_4: 'Use "Kit Boas-Vindas" para criar um link personalizado com seus sinais e mandar para família e amigos!',
+      ios_install: 'Para instalar no iOS/Safari: toque em Compartilhar ➔ "Adicionar à Tela de Início".'
+    },
+    en: {
+      hand_right: 'Right-Hand',
+      hand_left: 'Left-Hand',
+      install: '📲 Install App',
+      donate: '♡ Donate',
+      help: '❓ Help',
+      privacy_strip: '🔒 100% in-browser — your webcam is never recorded or sent to any server.',
+      exit_kit: 'Exit Kit',
+      tab_learn: 'Learn',
+      tab_kit: 'Welcome Kit',
+      tab_arcade: 'Arcade',
+      tab_dict: 'Dictionary & Bridge',
+      tab_l2: 'Portuguese L2',
+      replay: 'Replay',
+      zoom_img: 'Zoom',
+      zoom_reset: 'Reset',
+      p_hs: 'Handshape',
+      p_loc: 'Location',
+      p_mov: 'Movement',
+      p_ori: 'Orientation',
+      p_exp: 'Facial Expression',
+      practice_title: 'Practice & Feedback',
+      mode_cam: 'Webcam AI',
+      mode_nocam: 'No Camera',
+      expand_cam: 'Expand',
+      normal_cam: 'Normal',
+      cam_desc: 'Enable your local webcam for real-time finger-by-finger feedback.',
+      start_cam: 'Enable Local Camera',
+      stop_cam: 'Stop Camera',
+      tip_idle: 'Waiting for camera, or switch to "No Camera" for visual quiz practice.',
+      next_sign: 'Next Sign',
+      nocam_prompt: 'Watch the animation on the left and pick the matching sign:',
+      kit_title: '🤝 Libras Welcome Kit',
+      kit_desc: 'Create a custom link with your essential signs to share with family, school, or coworkers!',
+      kit_name_lbl: 'Your name or short greeting:',
+      kit_selected: 'Selected signs:',
+      kit_gen: 'Generate Kit Link',
+      kit_test: 'Practice This Kit',
+      print_kit: 'Print A4 Booklet',
+      copy: 'Copy',
+      arcade_title: '⚡ Arcade Blitz (60s)',
+      arcade_desc: 'Match as many signs as you can in 60 seconds and challenge your family on WhatsApp!',
+      arcade_start: 'Start Challenge (60s)',
+      arcade_share: 'Challenge Family on WhatsApp',
+      mem_title: '🃏 Visual Memory Game',
+      mem_desc: 'Match all 6 pairs linking each Pixar illustration to its Libras sign!',
+      mem_new: 'New Game',
+      speller_title: '✍️ Name Speller & Voice Bridge',
+      speller_desc: 'Type your name or speak a short phrase to build a visual Libras strip and download a PNG card!',
+      voice_btn: 'Speak',
+      spell_letters: 'Spell letters only',
+      export_png: 'Download PNG Card',
+      print_alpha: 'A4 Alphabet Poster',
+      pocket_title: '⚡ Quick Pocket Bridge (Fullscreen)',
+      pocket_desc: 'Need to communicate right now? Tap a phrase to display its animated signs fullscreen.',
+      grammar_title: '🧩 Portuguese vs. Libras Grammar',
+      grammar_desc: 'See why Libras is not "signed Portuguese" — time and topic come first.',
+      dict_title: '📖 Visual Dictionary (75 Signs)',
+      l2_title: '🔄 Bilingual Mode: Libras ➔ Portuguese (L2)',
+      l2_desc: 'Practice matching Libras signs to written Portuguese words and phrases.',
+      l2_next: 'Next Exercise',
+      privacy_link: 'Privacy',
+      terms_link: 'Terms',
+      support_link: 'Support',
+      eco_title: '4u-Labs — Apps, support and community',
+      eco_inst: 'Institutional',
+      eco_comm: 'Community & Social',
+      eco_portal: '4U Portal',
+      eco_store: 'App Store',
+      eco_help: 'Help Center',
+      eco_about: 'About 4U',
+      eco_terms: 'Terms',
+      eco_privacy: 'Privacy',
+      eco_donate: '♡ Support Project (PayPal)',
+      help_title: 'How to Use Libras Fácil',
+      help_1: 'Pick a trail or open the Dictionary to watch the articulated sign animation.',
+      help_2: 'Enable your local webcam (100% in-browser) for green/red finger-by-finger coaching.',
+      help_3: 'No webcam? Switch to "No Camera" mode for visual quiz training.',
+      help_4: 'Use "Welcome Kit" to create a custom sign link and share it with family & friends!',
+      ios_install: 'To install on iOS/Safari: tap Share ➔ "Add to Home Screen".'
+    }
+  };
+
+  // --- State ---
+  const STORAGE_KEY = 'librasviva_4ulabs_v1';
+  let lang = (() => {
+    const u = new URLSearchParams(window.location.search).get('lang');
+    if (u === 'pt' || u === 'en') return u;
+    const s = localStorage.getItem('4u_lang');
+    if (s === 'pt' || s === 'en') return s;
+    return (navigator.language || 'pt').toLowerCase().startsWith('pt') ? 'pt' : 'en';
+  })();
+
+  function loadProgress() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (raw) return JSON.parse(raw);
+    } catch (_) {}
+    return { xp: 0, streak: 1, handedness: 'right', done: [] };
+  }
+  const prog = loadProgress();
+  function saveProgress() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(prog)); } catch (_) {}
+  }
+
+  let currentTrailId = C.TRAILS[0].id;
+  let currentSign = C.SIGNS[0];
+  let customKit = null; // { title, signIds }
+  let activeSpeed = 1.0;
+  let cameraAngle = 'front';
+  let camActive = false;
+  let holdFrames = 0;
+  let signAwarded = false;
+
+  // Renderers
+  const demoRenderer = new Renderer(document.getElementById('demo-canvas'));
+  const arcadeRenderer = new Renderer(document.getElementById('arcade-canvas'));
+  const l2Renderer = new Renderer(document.getElementById('l2-canvas'));
+  const pocketRenderer = new Renderer(document.getElementById('pocket-canvas'));
+  const vision = new Vision(document.getElementById('cam-video'), document.getElementById('cam-overlay'));
+
+  // --- Subtle Web Audio Chime ---
+  let audioCtx = null;
+  function playChime(ok = true) {
+    try {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return;
+      if (!audioCtx) audioCtx = new AC();
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      const now = audioCtx.currentTime;
+      const notes = ok ? [523.25, 659.25, 783.99] : [280, 220];
+      notes.forEach((f, i) => {
+        const osc = audioCtx.createOscillator();
+        const g = audioCtx.createGain();
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(f, now + i * 0.07);
+        g.gain.setValueAtTime(0.001, now + i * 0.07);
+        g.gain.linearRampToValueAtTime(0.14, now + i * 0.07 + 0.01);
+        g.gain.exponentialRampToValueAtTime(0.001, now + i * 0.07 + 0.14);
+        osc.connect(g);
+        g.connect(audioCtx.destination);
+        osc.start(now + i * 0.07);
+        osc.stop(now + i * 0.07 + 0.16);
+      });
+    } catch (_) {}
+  }
+
+  function addXp(amount, signId = null) {
+    prog.xp += amount;
+    if (signId && !prog.done.includes(signId)) prog.done.push(signId);
+    saveProgress();
+    document.getElementById('xp-val').textContent = prog.xp;
+    document.getElementById('streak-val').textContent = prog.streak;
+  }
+
+  // --- Learn Tab ---
+  function getTrailSigns() {
+    if (customKit) {
+      return customKit.signIds.map((id) => C.SIGN_MAP[id]).filter(Boolean);
+    }
+    return C.SIGNS.filter((s) => s.trail === currentTrailId);
+  }
+
+  function renderTrails() {
+    const grid = document.getElementById('trails-grid');
+    grid.hidden = !!customKit;
+    grid.innerHTML = C.TRAILS.map((t) => {
+      const title = lang === 'en' ? t.titleEn : t.titlePt;
+      const desc = lang === 'en' ? t.descEn : t.descPt;
+      const active = t.id === currentTrailId ? 'active' : '';
+      return `<button type="button" class="trail-card ${active}" data-trail="${t.id}">
+        <div class="trail-card-top"><span>${t.icon}</span><span>${title}</span></div>
+        <div class="trail-card-desc">${desc}</div>
+      </button>`;
+    }).join('');
+    grid.querySelectorAll('.trail-card').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        currentTrailId = btn.dataset.trail;
+        const list = getTrailSigns();
+        if (list.length) selectSign(list[0]);
+        renderTrails();
+      });
+    });
+  }
+
+  function renderSignStrip() {
+    const strip = document.getElementById('signs-strip');
+    const list = getTrailSigns();
+    strip.innerHTML = list.map((s) => {
+      const lbl = lang === 'en' ? s.labelEn : s.label;
+      const active = s.id === currentSign.id ? 'active' : '';
+      const done = prog.done.includes(s.id) ? 'done' : '';
+      return `<button type="button" class="sign-chip ${active} ${done}" data-sign="${s.id}">${s.emoji} ${lbl}</button>`;
+    }).join('');
+    strip.querySelectorAll('.sign-chip').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const found = C.SIGN_MAP[btn.dataset.sign];
+        if (found) selectSign(found);
+      });
+    });
+  }
+
+  function selectSign(sign) {
+    currentSign = sign;
+    holdFrames = 0;
+    signAwarded = false;
+    document.getElementById('eval-bar-fill').style.width = '0%';
+    document.getElementById('eval-score-lbl').textContent = '0%';
+    document.getElementById('cur-sign-emoji').textContent = sign.emoji;
+    document.getElementById('cur-sign-title').textContent = lang === 'en' ? sign.labelEn : sign.label;
+    document.getElementById('cur-region-note').textContent = lang === 'en' ? sign.regionEn : sign.regionPt;
+
+    document.getElementById('p-hs-val').textContent = lang === 'en' ? sign.params.handshapeEn : sign.params.handshapePt;
+    document.getElementById('p-loc-val').textContent = lang === 'en' ? sign.params.locationEn : sign.params.locationPt;
+    document.getElementById('p-mov-val').textContent = lang === 'en' ? sign.params.movementEn : sign.params.movementPt;
+    document.getElementById('p-ori-val').textContent = lang === 'en' ? sign.params.orientationEn : sign.params.orientationPt;
+    document.getElementById('p-exp-val').textContent = lang === 'en' ? sign.params.expressionEn : sign.params.expressionPt;
+
+    demoRenderer.setHandedness(prog.handedness);
+    demoRenderer.setSign(sign);
+    vision.setConfig({ sign, handedness: prog.handedness });
+    renderSignStrip();
+    buildNoCamQuiz();
+  }
+
+  function nextSign() {
+    const list = getTrailSigns();
+    const idx = list.findIndex((s) => s.id === currentSign.id);
+    const next = list[(idx + 1) % list.length];
+    if (next) selectSign(next);
+  }
+
+  function buildNoCamQuiz() {
+    const box = document.getElementById('nocam-options');
+    const fb = document.getElementById('nocam-feedback');
+    fb.textContent = '';
+    fb.classList.remove('ok');
+    const pool = C.SIGNS.filter((s) => s.id !== currentSign.id).sort(() => Math.random() - 0.5).slice(0, 3);
+    const opts = [currentSign, ...pool].sort(() => Math.random() - 0.5);
+    box.innerHTML = opts.map((o) => {
+      const lbl = lang === 'en' ? o.labelEn : o.label;
+      return `<button type="button" class="quiz-opt" data-opt="${o.id}">${o.emoji} ${lbl}</button>`;
+    }).join('');
+    box.querySelectorAll('.quiz-opt').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        if (btn.dataset.opt === currentSign.id) {
+          btn.classList.add('correct');
+          fb.classList.add('ok');
+          fb.textContent = lang === 'en' ? '🎉 Exact match! +15 XP' : '🎉 Acertou em cheio! +15 XP';
+          playChime(true);
+          addXp(15, currentSign.id);
+          renderSignStrip();
+        } else {
+          btn.classList.add('wrong');
+          fb.textContent = lang === 'en' ? 'Almost! Watch the handshape and try again.' : 'Quase! Observe a configuração da mão e tente de novo.';
+          playChime(false);
+        }
+      });
+    });
+  }
+
+  // --- Camera Controls ---
+  const btnModeCam = document.getElementById('btn-mode-cam');
+  const btnModeNocam = document.getElementById('btn-mode-nocam');
+  const webcamArea = document.getElementById('webcam-area');
+  const nocamArea = document.getElementById('nocam-area');
+
+  function setPracticeMode(useCam) {
+    btnModeCam.classList.toggle('active', useCam);
+    btnModeNocam.classList.toggle('active', !useCam);
+    webcamArea.hidden = !useCam;
+    nocamArea.hidden = useCam;
+    if (!useCam && camActive) stopCam();
+  }
+
+  async function startCam() {
+    const tip = document.getElementById('eval-tip');
+    tip.textContent = lang === 'en' ? 'Loading local AI hand & face tracker...' : 'Carregando IA local de mãos e rosto...';
+    try {
+      vision.setConfig({
+        sign: currentSign,
+        handedness: prog.handedness,
+        onResult: (res) => {
+          document.getElementById('eval-bar-fill').style.width = `${res.score}%`;
+          document.getElementById('eval-score-lbl').textContent = `${res.score}%`;
+          tip.textContent = lang === 'en' ? res.tipEn : res.tipPt;
+          tip.classList.toggle('ok', res.passed);
+          if (res.passed) {
+            holdFrames++;
+            if (holdFrames >= 12 && !signAwarded) {
+              signAwarded = true;
+              playChime(true);
+              addXp(25, currentSign.id);
+              renderSignStrip();
+            }
+          } else {
+            holdFrames = Math.max(0, holdFrames - 1);
+          }
+        }
+      });
+      await vision.startCamera();
+      camActive = true;
+      document.getElementById('cam-placeholder').hidden = true;
+      document.getElementById('btn-stop-cam').hidden = false;
+    } catch (err) {
+      tip.textContent = lang === 'en'
+        ? 'Camera unavailable — switched to No-Camera Quiz mode.'
+        : 'Câmera indisponível — alternado para o Modo Sem Câmera.';
+      setPracticeMode(false);
+    }
+  }
+
+  function stopCam() {
+    vision.stopCamera();
+    camActive = false;
+    document.getElementById('cam-placeholder').hidden = false;
+    document.getElementById('btn-stop-cam').hidden = true;
+  }
+
+  btnModeCam.addEventListener('click', () => setPracticeMode(true));
+  btnModeNocam.addEventListener('click', () => setPracticeMode(false));
+  const btnExpandCam = document.getElementById('btn-expand-cam');
+  if (btnExpandCam) {
+    btnExpandCam.addEventListener('click', () => {
+      const grid = document.querySelector('.studio-grid');
+      const expanded = grid.classList.toggle('cam-expanded');
+      btnExpandCam.classList.toggle('active', expanded);
+      const dict = I18N[lang] || I18N.pt;
+      btnExpandCam.innerHTML = `⛶ <span>${expanded ? dict.normal_cam : dict.expand_cam}</span>`;
+    });
+  }
+  document.getElementById('btn-start-cam').addEventListener('click', startCam);
+  document.getElementById('btn-stop-cam').addEventListener('click', stopCam);
+  document.getElementById('btn-next-sign').addEventListener('click', nextSign);
+
+  const zoomBtn = document.getElementById('btn-zoom-2d');
+  let zoomed2D = false;
+  if (zoomBtn) {
+    zoomBtn.addEventListener('click', () => {
+      zoomed2D = !zoomed2D;
+      demoRenderer.setZoom(zoomed2D ? 1.32 : 1.0);
+      zoomBtn.classList.toggle('active', zoomed2D);
+      const dict = I18N[lang] || I18N.pt;
+      const lbl = zoomBtn.querySelector('span');
+      if (lbl) lbl.textContent = zoomed2D ? dict.zoom_reset : dict.zoom_img;
+    });
+  }
+
+  // --- Tab 2: Kit de Boas-Vindas ---
+  function getSignThumb(id) {
+    return `assets/signs-2d/${id === 'Ç' ? 'CEDILHA' : id}.webp`;
+  }
+  function mirrorCls() {
+    return prog.handedness === 'left' ? 'mirror-left' : '';
+  }
+
+  const selectedKitIds = new Set(['OI', 'OBRIGADO', 'AGUA', 'FAMILIA', 'AMIGO', 'AJUDA']);
+
+  function renderKitPicker() {
+    const picker = document.getElementById('kit-picker');
+    const mCls = mirrorCls();
+    picker.innerHTML = C.SIGNS.map((s) => {
+      const sel = selectedKitIds.has(s.id) ? 'selected' : '';
+      const lbl = lang === 'en' ? s.labelEn : s.label;
+      return `<button type="button" class="kit-chip ${sel}" data-id="${s.id}"><img class="kit-thumb ${mCls}" src="${getSignThumb(s.id)}" alt="${lbl}" loading="lazy" /><span>${lbl}</span></button>`;
+    }).join('');
+    document.getElementById('kit-selected-count').textContent = selectedKitIds.size;
+    document.getElementById('btn-launch-kit').disabled = selectedKitIds.size < 2;
+
+    picker.querySelectorAll('.kit-chip').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const id = btn.dataset.id;
+        if (selectedKitIds.has(id)) selectedKitIds.delete(id);
+        else if (selectedKitIds.size < 12) selectedKitIds.add(id);
+        renderKitPicker();
+      });
+    });
+  }
+
+  function encodeKitPayload(obj) {
+    const json = JSON.stringify(obj);
+    const bytes = new TextEncoder().encode(json);
+    let bin = '';
+    bytes.forEach((b) => { bin += String.fromCharCode(b); });
+    return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  }
+
+  function decodeKitPayload(str) {
+    const b64 = str.replace(/-/g, '+').replace(/_/g, '/');
+    const bin = atob(b64);
+    const bytes = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return JSON.parse(new TextDecoder().decode(bytes));
+  }
+
+  document.getElementById('btn-gen-kit').addEventListener('click', () => {
+    const title = (document.getElementById('kit-author-name').value || '').trim() ||
+      (lang === 'en' ? 'Welcome! Practice these signs with me' : 'Oi! Aprenda esses sinais para conversar comigo');
+    const ids = Array.from(selectedKitIds);
+    if (ids.length < 2) return;
+    const token = encodeKitPayload({ t: title, s: ids });
+    const url = `${window.location.origin}${window.location.pathname}?kit=${token}`;
+    document.getElementById('kit-url-output').value = url;
+    document.getElementById('kit-result').hidden = false;
+    const waText = encodeURIComponent(`🤟 ${title}\n${url}`);
+    document.getElementById('btn-wa-kit').href = `https://wa.me/?text=${waText}`;
+  });
+
+  document.getElementById('btn-copy-kit').addEventListener('click', () => {
+    const inp = document.getElementById('kit-url-output');
+    inp.select();
+    navigator.clipboard?.writeText(inp.value).catch(() => {});
+  });
+
+  document.getElementById('btn-launch-kit').addEventListener('click', () => {
+    const title = (document.getElementById('kit-author-name').value || '').trim() ||
+      (lang === 'en' ? 'Custom Libras Kit' : 'Kit Personalizado em Libras');
+    activateCustomKit(title, Array.from(selectedKitIds));
+  });
+
+  function activateCustomKit(title, ids) {
+    customKit = { title, signIds: ids };
+    const banner = document.getElementById('context-banner');
+    document.getElementById('context-banner-text').textContent = `🤝 ${title} (${ids.length} ${lang === 'en' ? 'signs' : 'sinais'})`;
+    banner.hidden = false;
+    switchTab('learn');
+    renderTrails();
+    const list = getTrailSigns();
+    if (list.length) selectSign(list[0]);
+  }
+
+  document.getElementById('btn-clear-context').addEventListener('click', () => {
+    customKit = null;
+    document.getElementById('context-banner').hidden = true;
+    renderTrails();
+    const list = getTrailSigns();
+    if (list.length) selectSign(list[0]);
+  });
+
+  // --- Tab 3: Arcade Blitz ---
+  let arcTimer = null;
+  let arcSeconds = 60;
+  let arcScore = 0;
+  let arcCombo = 1;
+  let arcTarget = null;
+
+  function nextArcadeRound() {
+    arcTarget = C.SIGNS[Math.floor(Math.random() * C.SIGNS.length)];
+    arcadeRenderer.setHandedness(prog.handedness);
+    arcadeRenderer.setSign(arcTarget);
+    const pool = C.SIGNS.filter((s) => s.id !== arcTarget.id).sort(() => Math.random() - 0.5).slice(0, 3);
+    const opts = [arcTarget, ...pool].sort(() => Math.random() - 0.5);
+    const box = document.getElementById('arcade-options');
+    box.innerHTML = opts.map((o) => {
+      const lbl = lang === 'en' ? o.labelEn : o.label;
+      return `<button type="button" class="quiz-opt" data-id="${o.id}">${o.emoji} ${lbl}</button>`;
+    }).join('');
+    box.querySelectorAll('.quiz-opt').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        if (!arcTimer) return;
+        if (btn.dataset.id === arcTarget.id) {
+          arcScore += 100 * arcCombo;
+          arcCombo = Math.min(5, arcCombo + 1);
+          playChime(true);
+          addXp(10);
+        } else {
+          arcCombo = 1;
+          playChime(false);
+        }
+        document.getElementById('arc-score').textContent = arcScore;
+        document.getElementById('arc-combo').textContent = arcCombo;
+        nextArcadeRound();
+      });
+    });
+  }
+
+  document.getElementById('btn-start-arcade').addEventListener('click', () => {
+    if (arcTimer) clearInterval(arcTimer);
+    arcSeconds = 60;
+    arcScore = 0;
+    arcCombo = 1;
+    document.getElementById('arc-time').textContent = arcSeconds;
+    document.getElementById('arc-score').textContent = 0;
+    document.getElementById('arc-combo').textContent = 1;
+    document.getElementById('btn-wa-challenge').hidden = true;
+    nextArcadeRound();
+
+    arcTimer = setInterval(() => {
+      arcSeconds--;
+      document.getElementById('arc-time').textContent = arcSeconds;
+      if (arcSeconds <= 0) {
+        clearInterval(arcTimer);
+        arcTimer = null;
+        const waBtn = document.getElementById('btn-wa-challenge');
+        const msg = encodeURIComponent(`⚡ Fiz ${arcScore} pontos no Desafio de Libras do Libras Fácil! Quero ver você bater: ${window.location.origin}${window.location.pathname}?challenge=${arcScore}`);
+        waBtn.href = `https://wa.me/?text=${msg}`;
+        waBtn.hidden = false;
+      }
+    }, 1000);
+  });
+
+  // --- Tab 4: Dictionary, Pocket & Grammar ---
+  function renderPocketAndGrammar() {
+    const pGrid = document.getElementById('pocket-grid');
+    pGrid.innerHTML = C.POCKET_PHRASES.map((p) => {
+      const txt = lang === 'en' ? p.en : p.pt;
+      return `<button type="button" class="pocket-btn" data-pid="${p.id}">🗣️ ${txt}</button>`;
+    }).join('');
+    pGrid.querySelectorAll('.pocket-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const p = C.POCKET_PHRASES.find((x) => x.id === btn.dataset.pid);
+        if (!p) return;
+        document.getElementById('pocket-modal-title').textContent = lang === 'en' ? p.en : p.pt;
+        const chips = document.getElementById('pocket-sign-chips');
+        chips.innerHTML = p.signs.map((id, idx) => {
+          const s = C.SIGN_MAP[id];
+          if (!s) return '';
+          const lbl = lang === 'en' ? s.labelEn : s.label;
+          return `<button type="button" class="mini-btn ${idx === 0 ? 'active' : ''}" data-sid="${s.id}"><img class="chip-mini-thumb ${mirrorCls()}" src="${getSignThumb(s.id)}" alt="${lbl}" />${lbl}</button>`;
+        }).join('');
+        const first = C.SIGN_MAP[p.signs[0]];
+        if (first) {
+          pocketRenderer.setHandedness(prog.handedness);
+          pocketRenderer.setSign(first);
+        }
+        chips.querySelectorAll('.mini-btn').forEach((cBtn) => {
+          cBtn.addEventListener('click', () => {
+            chips.querySelectorAll('.mini-btn').forEach((b) => b.classList.remove('active'));
+            cBtn.classList.add('active');
+            const sg = C.SIGN_MAP[cBtn.dataset.sid];
+            if (sg) pocketRenderer.setSign(sg);
+          });
+        });
+        document.getElementById('modal-pocket').hidden = false;
+      });
+    });
+
+    const gList = document.getElementById('grammar-list');
+    gList.innerHTML = C.GRAMMAR_EXAMPLES.map((g) => `
+      <div class="grammar-card">
+        <div class="grammar-pt">💬 "${lang === 'en' ? g.enPhrase : g.ptPhrase}"</div>
+        <div class="grammar-libras">🤟 ${g.librasOrder}</div>
+        <div class="muted" style="font-size:0.78rem;">${lang === 'en' ? g.noteEn : g.notePt}</div>
+      </div>
+    `).join('');
+  }
+
+  function renderDictionary(query = '') {
+    const q = query.trim().toLowerCase();
+    const list = C.SIGNS.filter((s) => {
+      if (!q) return true;
+      return s.label.toLowerCase().includes(q) || s.labelEn.toLowerCase().includes(q) || s.id.toLowerCase().includes(q);
+    });
+    const grid = document.getElementById('dict-grid');
+    const mCls = mirrorCls();
+    grid.innerHTML = list.map((s) => {
+      const lbl = lang === 'en' ? s.labelEn : s.label;
+      return `
+      <button type="button" class="dict-item" data-id="${s.id}">
+        <img class="dict-thumb ${mCls}" src="${getSignThumb(s.id)}" alt="${lbl}" loading="lazy" />
+        <strong>${lbl}</strong>
+      </button>
+    `;
+    }).join('');
+    grid.querySelectorAll('.dict-item').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const s = C.SIGN_MAP[btn.dataset.id];
+        if (!s) return;
+        customKit = null;
+        document.getElementById('context-banner').hidden = true;
+        currentTrailId = s.trail;
+        switchTab('learn');
+        renderTrails();
+        selectSign(s);
+      });
+    });
+  }
+  document.getElementById('dict-search').addEventListener('input', (e) => renderDictionary(e.target.value));
+
+  // --- Tab 5: Português L2 ---
+  let l2Idx = 0;
+  function renderL2Exercise() {
+    const ex = C.L2_EXERCISES[l2Idx % C.L2_EXERCISES.length];
+    const sign = C.SIGN_MAP[ex.signId];
+    if (sign) {
+      l2Renderer.setHandedness(prog.handedness);
+      l2Renderer.setSign(sign);
+    }
+    document.getElementById('l2-prompt').textContent = lang === 'en' ? ex.promptEn : ex.promptPt;
+    const fb = document.getElementById('l2-feedback');
+    fb.textContent = '';
+    fb.classList.remove('ok');
+    const box = document.getElementById('l2-options');
+    box.innerHTML = ex.options.map((o) => `<button type="button" class="quiz-opt" data-ans="${o}">${o}</button>`).join('');
+    box.querySelectorAll('.quiz-opt').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        if (btn.dataset.ans === ex.answer) {
+          btn.classList.add('correct');
+          fb.classList.add('ok');
+          fb.textContent = lang === 'en' ? '✅ Correct Portuguese match! +15 XP' : '✅ Associação perfeita! +15 XP';
+          playChime(true);
+          addXp(15);
+        } else {
+          btn.classList.add('wrong');
+          fb.textContent = lang === 'en' ? 'Try again!' : 'Tente novamente!';
+          playChime(false);
+        }
+      });
+    });
+  }
+  document.getElementById('btn-next-l2').addEventListener('click', () => {
+    l2Idx++;
+    renderL2Exercise();
+  });
+
+  // --- Tabs, Modals, Language & PWA ---
+  function switchTab(tabId) {
+    document.querySelectorAll('.tab-btn').forEach((b) => b.classList.toggle('active', b.dataset.tab === tabId));
+    document.querySelectorAll('.tab-panel').forEach((p) => { p.hidden = p.id !== `panel-${tabId}`; });
+    if (tabId === 'l2') renderL2Exercise();
+    if (tabId === 'arcade' && !arcTarget) nextArcadeRound();
+  }
+
+  document.querySelectorAll('.tab-btn').forEach((b) => {
+    b.addEventListener('click', () => switchTab(b.dataset.tab));
+  });
+
+  document.getElementById('btn-hand').addEventListener('click', () => {
+    prog.handedness = prog.handedness === 'right' ? 'left' : 'right';
+    saveProgress();
+    demoRenderer.setHandedness(prog.handedness);
+    arcadeRenderer.setHandedness(prog.handedness);
+    l2Renderer.setHandedness(prog.handedness);
+    vision.setConfig({ handedness: prog.handedness });
+    applyTranslations();
+  renderSpeller();
+  initMemoryGame();
+    renderKitPicker();
+    renderDictionary(document.getElementById('dict-search')?.value || '');
+    if (typeof renderSpeller === 'function') renderSpeller();
+    if (typeof renderMemoryBoard === 'function') renderMemoryBoard();
+  });
+
+  function renderHelpModal() {
+    const body = document.getElementById('help-body');
+    if (!body) return;
+    const isEn = lang === 'en';
+    const sections = isEn ? [
+      {
+        title: '🖼️ Didactic Illustrations & Mirroring',
+        items: [
+          '<strong>Clear Movement Arrows:</strong> Every sign is shown with high-clarity Pixar-style illustrations, exact handshapes, facial expressions, and cyan movement arrows.',
+          '<strong>Zoom:</strong> Click <strong>🔍 Zoom</strong> (or scroll over the image) to inspect hand details up close.',
+          '<strong>Right / Left-Handed:</strong> Use <strong>✋ Right-Hand / Left-Hand</strong> in the top bar to mirror both the illustrations and webcam AI coaching.'
+        ]
+      },
+      {
+        title: '🖐️ The 5 Parameters of Libras',
+        items: [
+          'Below the illustration, each sign lists its <strong>Handshape</strong>, <strong>Location</strong> (neutral space, forehead, cheek, chin, chest), <strong>Movement</strong>, <strong>Palm Orientation</strong>, and <strong>Facial Expression (ENM)</strong>.',
+          'Facial expressions (raised eyebrows for questions, furrowed brows + head shake for negation) are grammatical in Libras and change the meaning of a sign.'
+        ]
+      },
+      {
+        title: '📷 Webcam AI Practice & No-Camera Mode',
+        items: [
+          '<strong>Enable Local Camera:</strong> Face good front lighting and keep your hand at chest/face height. You get a real-time <strong>green/red finger-by-finger skeleton</strong>, accuracy %, and specific tips.',
+          '<strong>Larger View:</strong> Click <strong>⛶ Expand</strong> to enlarge the webcam box while practicing.',
+          '<strong>No Camera?</strong> Switch to <strong>🧠 No Camera</strong> to train with interactive visual quizzes and still earn XP.'
+        ]
+      },
+      {
+        title: '🧭 Guide to the 5 Libras Fácil Tabs',
+        items: [
+          '<strong>🎓 Learn:</strong> 5 themed trails (Alphabet & Numbers, Family & Home, Friends & Daily Life, Health & Emergency, Expressions & Dialogs) with local XP and streak.',
+          '<strong>🤝 Welcome Kit:</strong> Pick 3–12 essential signs, generate a custom link, and share via WhatsApp with family, school, or coworkers.',
+          '<strong>⚡ Arcade (60s):</strong> Match as many signs as possible in 60 seconds and send a WhatsApp family challenge.',
+          '<strong>📖 Dictionary & Bridge:</strong> Search all 75 signs, open fullscreen <strong>Quick Pocket Bridge</strong> phrases for instant communication, and compare Portuguese vs. Libras grammar.',
+          '<strong>🔄 Portuguese L2:</strong> Bilingual mode (Libras ➔ written Portuguese) designed to support Deaf learners.'
+        ]
+      },
+      {
+        title: '🔒 100% Local Privacy & Offline App (PWA)',
+        items: [
+          '<strong>Zero Server Uploads:</strong> MediaPipe AI runs 100% inside your browser — your webcam is never recorded or transmitted.',
+          '<strong>Install Offline:</strong> Tap <strong>📲 Install App</strong> in the top bar (on iOS/Safari, use Share ➔ Add to Home Screen).'
+        ]
+      },
+      {
+        title: '💡 Quick Study Tip',
+        items: [
+          'Start with <strong>Alphabet & Numbers</strong> and <strong>Family & Home</strong>, check the <strong>Facial Expression</strong> badge on every sign, and practice 5 minutes a day.'
+        ]
+      }
+    ] : [
+      {
+        title: '🖼️ Ilustrações Didáticas & Espelhamento',
+        items: [
+          '<strong>Setas de Movimento Claras:</strong> cada sinal traz ilustração didática em alta clareza com configuração de mão, expressão facial e setas ciano indicando o movimento.',
+          '<strong>Zoom rápido:</strong> clique em <strong>🔍 Ampliar</strong> (ou use o scroll do mouse sobre a imagem) para ver os detalhes dos dedos de perto.',
+          '<strong>Destro / Canhoto:</strong> use o botão <strong>✋ Destro / Canhoto</strong> no topo para espelhar tanto as ilustrações quanto a correção na webcam.'
+        ]
+      },
+      {
+        title: '🖐️ Os 5 Parâmetros da Libras',
+        items: [
+          'Abaixo da ilustração você vê os 5 pilares de cada sinal: <strong>Configuração de Mão</strong>, <strong>Local</strong> (espaço neutro, testa, bochecha, queixo, peito), <strong>Movimento</strong>, <strong>Orientação da Palma</strong> e <strong>Expressão Facial</strong>.',
+          'Expressões faciais (sobrancelhas levantadas em perguntas, franzidas + negar de cabeça em negações) fazem parte da gramática da Libras e mudam o sentido da frase.'
+        ]
+      },
+      {
+        title: '📷 Prática com Webcam IA & Modo Sem Câmera',
+        items: [
+          '<strong>Ativar Câmera Local:</strong> fique em um local com boa iluminação frontal e mostre a mão na altura do peito/rosto. A IA mostra o <strong>esqueleto verde/vermelho dedo a dedo</strong>, barra de % e dicas em tempo real.',
+          '<strong>Tela maior:</strong> clique em <strong>⛶ Ampliar</strong> para expandir a área da webcam durante o treino.',
+          '<strong>Sem câmera?</strong> Alterne para <strong>🧠 Sem Câmera</strong> para treinar por quiz visual e continuar ganhando XP.'
+        ]
+      },
+      {
+        title: '🧭 Guia das 5 Abas do Libras Fácil',
+        items: [
+          '<strong>🎓 Aprender:</strong> 5 trilhas afetivas (Alfabeto & Números, Família & Casa, Amigos & Dia a Dia, Saúde & Emergência, Expressões & Diálogos) com XP e sequência diária.',
+          '<strong>🤝 Kit Boas-Vindas:</strong> selecione de 3 a 12 sinais essenciais, gere um link personalizado e envie no WhatsApp para família, escola ou colegas.',
+          '<strong>⚡ Arcade (60s):</strong> acerte o máximo de sinais em 60 segundos com combo e desafie sua família no WhatsApp.',
+          '<strong>📖 Dicionário & Ponte:</strong> pesquise os 75 sinais, use frases prontas na <strong>Ponte Rápida de Bolso</strong> em tela cheia e compare Português vs. Gramática da Libras.',
+          '<strong>🔄 Português L2:</strong> modo bilíngue (Libras ➔ Português escrito) para apoiar alunos surdos.'
+        ]
+      },
+      {
+        title: '🔒 Privacidade 100% Local & App Offline (PWA)',
+        items: [
+          '<strong>Zero envio para servidores:</strong> toda a IA (MediaPipe Hands & Face) roda localmente no seu navegador — sua câmera nunca é gravada.',
+          '<strong>Instalar como App:</strong> use o botão <strong>📲 Instalar App</strong> no topo (no iPhone/iPad: Compartilhar ➔ Adicionar à Tela de Início).'
+        ]
+      },
+      {
+        title: '💡 Dica Rápida de Estudo',
+        items: [
+          'Comece pelo <strong>Alfabeto & Números</strong> + <strong>Família & Casa</strong>, observe sempre o selo de <strong>Expressão Facial</strong> e pratique 5 minutinhos por dia!'
+        ]
+      }
+    ];
+
+    body.innerHTML = sections.map((sec) => `
+      <div class="help-section">
+        <h3>${sec.title}</h3>
+        <ul class="help-list">
+          ${sec.items.map((it) => `<li>${it}</li>`).join('')}
+        </ul>
+      </div>
+    `).join('');
+  }
+
+  function applyTranslations() {
+    const dict = I18N[lang] || I18N.pt;
+    document.documentElement.lang = lang === 'en' ? 'en' : 'pt-BR';
+    localStorage.setItem('4u_lang', lang);
+
+    document.querySelectorAll('[data-i18n]').forEach((el) => {
+      const k = el.getAttribute('data-i18n');
+      if (dict[k]) el.textContent = dict[k];
+    });
+
+    const handBtn = document.getElementById('btn-hand');
+    handBtn.innerHTML = prog.handedness === 'left'
+      ? `🤚 <span>${dict.hand_left}</span>`
+      : `✋ <span>${dict.hand_right}</span>`;
+    document.getElementById('btn-lang').textContent = lang === 'pt' ? '🇧🇷 PT' : '🇺🇸 EN';
+
+    renderTrails();
+    renderSignStrip();
+    renderKitPicker();
+    renderPocketAndGrammar();
+    renderDictionary(document.getElementById('dict-search').value);
+    renderHelpModal();
+    if (currentSign) selectSign(currentSign);
+  }
+
+  document.getElementById('btn-lang').addEventListener('click', () => {
+    lang = lang === 'pt' ? 'en' : 'pt';
+    applyTranslations();
+  renderSpeller();
+  initMemoryGame();
+    renderSpeller();
+    renderMemoryBoard();
+  });
+
+  // --- Speller, Voice Bridge & PNG Card Export ---
+  const spellerInput = document.getElementById('speller-input');
+  const spellerStrip = document.getElementById('speller-strip');
+  const btnSpellLetters = document.getElementById('btn-spell-letters');
+  const btnVoiceBridge = document.getElementById('btn-voice-bridge');
+  const btnExportSpeller = document.getElementById('btn-export-speller');
+  let forceSpellLetters = false;
+
+  function normToken(str) {
+    return String(str || '').toUpperCase()
+      .replace(/[ÁÀÂÃ]/g, 'A').replace(/[ÉÈÊ]/g, 'E').replace(/[ÍÌÎ]/g, 'I')
+      .replace(/[ÓÒÔÕ]/g, 'O').replace(/[ÚÙÛÜ]/g, 'U')
+      .replace(/[^A-ZÇ0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+  }
+
+  const WORD_MAP = {
+    'OI': 'OI', 'OLA': 'OI', 'HELLO': 'OI', 'HI': 'OI',
+    'OBRIGADO': 'OBRIGADO', 'OBRIGADA': 'OBRIGADO', 'THANK YOU': 'OBRIGADO', 'THANKS': 'OBRIGADO',
+    'POR FAVOR': 'POR_FAVOR', 'PLEASE': 'POR_FAVOR',
+    'DESCULPA': 'DESCULPA', 'DESCULPE': 'DESCULPA', 'SORRY': 'DESCULPA',
+    'FAMILIA': 'FAMILIA', 'FAMILY': 'FAMILIA',
+    'MAE': 'MAE', 'MAMAE': 'MAE', 'MOM': 'MAE', 'MOTHER': 'MAE',
+    'PAI': 'PAI', 'PAPAI': 'PAI', 'DAD': 'PAI', 'FATHER': 'PAI',
+    'FILHO': 'FILHO', 'FILHA': 'FILHO', 'CHILD': 'FILHO',
+    'CASA': 'CASA', 'HOME': 'CASA', 'HOUSE': 'CASA',
+    'AGUA': 'AGUA', 'WATER': 'AGUA',
+    'COMIDA': 'COMIDA', 'COMER': 'COMIDA', 'FOOD': 'COMIDA', 'EAT': 'COMIDA',
+    'FELIZ': 'FELIZ', 'HAPPY': 'FELIZ',
+    'CANSADO': 'CANSADO', 'CANSADA': 'CANSADO', 'TIRED': 'CANSADO',
+    'AMOR': 'AMOR', 'AMAR': 'AMOR', 'LOVE': 'AMOR',
+    'EU': 'EU', 'ME': 'EU', 'I': 'EU',
+    'VOCE': 'VOCE', 'YOU': 'VOCE',
+    'AMIGO': 'AMIGO', 'AMIGA': 'AMIGO', 'FRIEND': 'AMIGO',
+    'TUDO BEM': 'TUDO_BEM', 'ALL GOOD': 'TUDO_BEM',
+    'SIM': 'SIM', 'YES': 'SIM',
+    'NAO': 'NAO', 'NO': 'NAO',
+    'TRABALHAR': 'TRABALHAR', 'TRABALHO': 'TRABALHAR', 'WORK': 'TRABALHAR',
+    'ESTUDAR': 'ESTUDAR', 'STUDY': 'ESTUDAR',
+    'GOSTAR': 'GOSTAR', 'GOSTO': 'GOSTAR', 'LIKE': 'GOSTAR',
+    'QUERER': 'QUERER', 'QUERO': 'QUERER', 'WANT': 'QUERER',
+    'HOJE': 'HOJE', 'AGORA': 'HOJE', 'TODAY': 'HOJE', 'NOW': 'HOJE',
+    'AMANHA': 'AMANHA', 'TOMORROW': 'AMANHA',
+    'AJUDA': 'AJUDA', 'AJUDAR': 'AJUDA', 'HELP': 'AJUDA',
+    'DOR': 'DOR', 'DOENDO': 'DOR', 'PAIN': 'DOR',
+    'MEDICO': 'MEDICO', 'MEDICA': 'MEDICO', 'DOCTOR': 'MEDICO',
+    'REMEDIO': 'REMEDIO', 'MEDICINE': 'REMEDIO',
+    'URGENTE': 'URGENTE', 'EMERGENCIA': 'URGENTE', 'URGENT': 'URGENTE',
+    'HOSPITAL': 'HOSPITAL',
+    'NAO QUERO': 'NAO_QUERO', 'DONT WANT': 'NAO_QUERO',
+    'QUAL NOME': 'QUAL_NOME', 'QUAL SEU NOME': 'QUAL_NOME', 'YOUR NAME': 'QUAL_NOME',
+    'POSSO AJUDAR': 'POSSO_AJUDAR', 'CAN I HELP': 'POSSO_AJUDAR',
+    'ENTENDI': 'ENTENDI', 'UNDERSTOOD': 'ENTENDI',
+    'NAO ENTENDI': 'NAO_ENTENDI', 'DIDNT UNDERSTAND': 'NAO_ENTENDI'
+  };
+
+  function resolveSpellerItems(rawText) {
+    const clean = normToken(rawText || 'OI LIBRAS');
+    if (!clean) return [];
+    const items = [];
+    const words = clean.split(' ');
+    for (let i = 0; i < words.length; i++) {
+      const w1 = words[i];
+      const w2 = i + 1 < words.length ? `${w1} ${words[i + 1]}` : '';
+      if (!forceSpellLetters && w2 && WORD_MAP[w2] && C.SIGN_MAP[WORD_MAP[w2]]) {
+        const s = C.SIGN_MAP[WORD_MAP[w2]];
+        items.push({ sign: s, caption: lang === 'en' ? s.labelEn : s.label });
+        i++;
+        continue;
+      }
+      if (!forceSpellLetters && WORD_MAP[w1] && C.SIGN_MAP[WORD_MAP[w1]]) {
+        const s = C.SIGN_MAP[WORD_MAP[w1]];
+        items.push({ sign: s, caption: lang === 'en' ? s.labelEn : s.label });
+        continue;
+      }
+      for (const ch of w1) {
+        const sid = /\d/.test(ch) ? `N${ch}` : ch;
+        const s = C.SIGN_MAP[sid];
+        if (s) items.push({ sign: s, caption: ch });
+      }
+      if (i < words.length - 1) items.push({ space: true });
+    }
+    return items.slice(0, 36);
+  }
+
+  function renderSpeller() {
+    if (!spellerStrip) return;
+    const raw = (spellerInput && spellerInput.value.trim()) ? spellerInput.value : 'OI LIBRAS';
+    const items = resolveSpellerItems(raw);
+    const mCls = mirrorCls();
+    spellerStrip.innerHTML = items.map((it) => {
+      if (it.space) return `<div class="speller-tile speller-space"><span>␣</span></div>`;
+      return `
+        <button type="button" class="speller-tile" data-sid="${it.sign.id}">
+          <img class="${mCls}" src="${getSignThumb(it.sign.id)}" alt="${it.caption}" />
+          <strong>${it.caption}</strong>
+        </button>
+      `;
+    }).join('');
+    spellerStrip.querySelectorAll('[data-sid]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const s = C.SIGN_MAP[btn.dataset.sid];
+        if (!s) return;
+        currentTrailId = s.trail;
+        switchTab('learn');
+        renderTrails();
+        selectSign(s);
+      });
+    });
+  }
+
+  if (spellerInput) spellerInput.addEventListener('input', renderSpeller);
+  if (btnSpellLetters) {
+    btnSpellLetters.addEventListener('click', () => {
+      forceSpellLetters = !forceSpellLetters;
+      btnSpellLetters.classList.toggle('active', forceSpellLetters);
+      renderSpeller();
+    });
+  }
+
+  const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (btnVoiceBridge) {
+    if (!SpeechRec) {
+      btnVoiceBridge.disabled = true;
+      btnVoiceBridge.title = lang === 'en' ? 'Speech recognition not supported in this browser' : 'Reconhecimento de voz não suportado neste navegador';
+    } else {
+      btnVoiceBridge.addEventListener('click', () => {
+        const rec = new SpeechRec();
+        rec.lang = lang === 'en' ? 'en-US' : 'pt-BR';
+        rec.interimResults = false;
+        btnVoiceBridge.classList.add('active');
+        rec.onresult = (ev) => {
+          const text = ev.results?.[0]?.[0]?.transcript || '';
+          if (spellerInput && text) {
+            spellerInput.value = text;
+            renderSpeller();
+          }
+        };
+        rec.onend = () => btnVoiceBridge.classList.remove('active');
+        rec.onerror = () => btnVoiceBridge.classList.remove('active');
+        rec.start();
+      });
+    }
+  }
+
+  async function exportSpellerPng() {
+    const raw = (spellerInput && spellerInput.value.trim()) ? spellerInput.value.trim() : 'OI LIBRAS';
+    const items = resolveSpellerItems(raw).filter((x) => !x.space);
+    if (!items.length) return;
+
+    const cols = Math.min(6, Math.max(1, items.length));
+    const rows = Math.ceil(items.length / cols);
+    const tileW = 176;
+    const tileH = 208;
+    const gap = 16;
+    const pad = 34;
+    const headH = 88;
+    const footH = 44;
+    const cw = Math.max(640, pad * 2 + cols * tileW + (cols - 1) * gap);
+    const ch = headH + rows * tileH + (rows - 1) * gap + footH;
+
+    const canvas = document.createElement('canvas');
+    canvas.width = cw;
+    canvas.height = ch;
+    const ctx = canvas.getContext('2d');
+
+    const grad = ctx.createLinearGradient(0, 0, cw, ch);
+    grad.addColorStop(0, '#071b26');
+    grad.addColorStop(1, '#040e14');
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, cw, ch);
+
+    ctx.fillStyle = '#2dd4bf';
+    ctx.font = 'bold 26px system-ui, sans-serif';
+    ctx.fillText('🤟 Libras Fácil', pad, 42);
+    ctx.fillStyle = '#e6f4f9';
+    ctx.font = 'bold 20px system-ui, sans-serif';
+    ctx.fillText(raw.toUpperCase().slice(0, 42), pad, 72);
+
+    const imgs = await Promise.all(items.map((it) => new Promise((res) => {
+      const im = new Image();
+      im.onload = () => res(im);
+      im.onerror = () => res(null);
+      im.src = getSignThumb(it.sign.id);
+    })));
+
+    const startX = (cw - (cols * tileW + (cols - 1) * gap)) / 2;
+    items.forEach((it, idx) => {
+      const r = Math.floor(idx / cols);
+      const c = idx % cols;
+      const x = startX + c * (tileW + gap);
+      const y = headH + r * (tileH + gap);
+
+      ctx.fillStyle = '#0b2230';
+      ctx.strokeStyle = '#22d3ee';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.roundRect(x, y, tileW, tileH, 14);
+      ctx.fill();
+      ctx.stroke();
+
+      const im = imgs[idx];
+      if (im) {
+        ctx.save();
+        ctx.beginPath();
+        ctx.roundRect(x + 8, y + 8, tileW - 16, tileW - 16, 10);
+        ctx.clip();
+        if (prog.handedness === 'left') {
+          ctx.translate(x + tileW - 8, y + 8);
+          ctx.scale(-1, 1);
+          ctx.drawImage(im, 0, 0, tileW - 16, tileW - 16);
+        } else {
+          ctx.drawImage(im, x + 8, y + 8, tileW - 16, tileW - 16);
+        }
+        ctx.restore();
+      }
+
+      ctx.fillStyle = '#5eead4';
+      ctx.font = 'bold 17px system-ui, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText(it.caption.slice(0, 16), x + tileW / 2, y + tileH - 12);
+      ctx.textAlign = 'left';
+    });
+
+    ctx.fillStyle = 'rgba(204, 251, 241, 0.72)';
+    ctx.font = '600 14px system-ui, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText('4u.ia.br/app/libras • 100% Gratuito & Open-Source • 4u-Labs', cw / 2, ch - 16);
+
+    const a = document.createElement('a');
+    a.download = `libras-facil-${normToken(raw).toLowerCase().replace(/\s+/g, '-').slice(0, 24) || 'cartao'}.png`;
+    a.href = canvas.toDataURL('image/png');
+    a.click();
+  }
+  if (btnExportSpeller) btnExportSpeller.addEventListener('click', exportSpellerPng);
+
+  // --- Printable A4 Alphabet Poster & Welcome Kit Booklet ---
+  async function printSignsSheet(title, signs, cols) {
+    const sheet = document.getElementById('print-sheet');
+    if (!sheet || !signs.length) return;
+    const mCls = mirrorCls();
+    sheet.innerHTML = `
+      <div class="print-header">
+        <div>
+          <h1>🤟 ${title}</h1>
+          <p>${lang === 'en' ? 'Libras Fácil • Free Open-Source Interactive Tutor' : 'Libras Fácil • Tutor Interativo Gratuito e Open-Source'}</p>
+        </div>
+        <p>4u.ia.br/app/libras</p>
+      </div>
+      <div class="print-grid cols-${cols}">
+        ${signs.map((s) => {
+          const lbl = lang === 'en' ? s.labelEn : s.label;
+          const hs = lang === 'en' ? s.params.handshapeEn : s.params.handshapePt;
+          return `
+            <div class="print-card">
+              <img class="${mCls}" src="${getSignThumb(s.id)}" alt="${lbl}" />
+              <strong>${lbl}</strong>
+              <span>${hs}</span>
+            </div>
+          `;
+        }).join('')}
+      </div>
+    `;
+    const imgs = Array.from(sheet.querySelectorAll('img'));
+    await Promise.all(imgs.map((im) => (im.decode ? im.decode().catch(() => {}) : Promise.resolve())));
+    window.print();
+  }
+
+  const btnPrintAlpha = document.getElementById('btn-print-alphabet');
+  if (btnPrintAlpha) {
+    btnPrintAlpha.addEventListener('click', () => {
+      const alpha = C.SIGNS.filter((s) => s.trail === 'alfabeto' && !/^N\d$/.test(s.id));
+      printSignsSheet(lang === 'en' ? 'Libras Alphabet Poster (A–Z + Ç)' : 'Pôster do Alfabeto em Libras (A–Z + Ç)', alpha, 5);
+    });
+  }
+  const btnPrintKit = document.getElementById('btn-print-kit');
+  if (btnPrintKit) {
+    btnPrintKit.addEventListener('click', () => {
+      const kitTitle = (document.getElementById('kit-author-name')?.value || '').trim() ||
+        (lang === 'en' ? 'Welcome Kit in Libras' : 'Cartilha Kit de Boas-Vindas em Libras');
+      const signs = Array.from(selectedKitIds).map((id) => C.SIGN_MAP[id]).filter(Boolean);
+      printSignsSheet(kitTitle, signs, 3);
+    });
+  }
+
+  // --- Visual Memory Game (Arcade Tab) ---
+  let memCards = [];
+  let memFlipped = [];
+  let memLock = false;
+  let memPairs = 0;
+  let memMoves = 0;
+
+  function renderMemoryBoard() {
+    const grid = document.getElementById('memory-grid');
+    if (!grid) return;
+    const mCls = mirrorCls();
+    grid.innerHTML = memCards.map((card, idx) => {
+      const s = C.SIGN_MAP[card.id];
+      const lbl = lang === 'en' ? s.labelEn : s.label;
+      const open = card.revealed || card.matched;
+      const cls = `mem-card ${card.revealed ? 'revealed' : ''} ${card.matched ? 'matched' : ''}`;
+      let inner = '<span class="mem-back">🤟</span>';
+      if (open) {
+        inner = card.type === 'img'
+          ? `<img class="${mCls}" src="${getSignThumb(card.id)}" alt="${lbl}" />`
+          : `<span>${lbl}</span>`;
+      }
+      return `<button type="button" class="${cls}" data-idx="${idx}">${inner}</button>`;
+    }).join('');
+
+    const pairsEl = document.getElementById('mem-pairs');
+    const movesEl = document.getElementById('mem-moves');
+    if (pairsEl) pairsEl.textContent = memPairs;
+    if (movesEl) movesEl.textContent = memMoves;
+
+    grid.querySelectorAll('.mem-card').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const idx = Number(btn.dataset.idx);
+        const c = memCards[idx];
+        if (!c || memLock || c.revealed || c.matched) return;
+        c.revealed = true;
+        memFlipped.push(idx);
+        renderMemoryBoard();
+
+        if (memFlipped.length === 2) {
+          memMoves++;
+          const [i1, i2] = memFlipped;
+          const a = memCards[i1];
+          const b = memCards[i2];
+          if (a.id === b.id && a.type !== b.type) {
+            a.matched = true;
+            b.matched = true;
+            memPairs++;
+            memFlipped = [];
+            playChime(true);
+            addXp(memPairs === 6 ? 70 : 20, a.id);
+            renderMemoryBoard();
+          } else {
+            memLock = true;
+            playChime(false);
+            setTimeout(() => {
+              a.revealed = false;
+              b.revealed = false;
+              memFlipped = [];
+              memLock = false;
+              renderMemoryBoard();
+            }, 720);
+          }
+        }
+      });
+    });
+  }
+
+  function initMemoryGame() {
+    const picked = [...C.SIGNS].sort(() => Math.random() - 0.5).slice(0, 6);
+    memCards = [];
+    picked.forEach((s) => {
+      memCards.push({ id: s.id, type: 'img', revealed: false, matched: false });
+      memCards.push({ id: s.id, type: 'word', revealed: false, matched: false });
+    });
+    memCards.sort(() => Math.random() - 0.5);
+    memFlipped = [];
+    memLock = false;
+    memPairs = 0;
+    memMoves = 0;
+    renderMemoryBoard();
+  }
+  const btnNewMem = document.getElementById('btn-new-memory');
+  if (btnNewMem) btnNewMem.addEventListener('click', initMemoryGame);
+
+  document.getElementById('btn-4ulabs').addEventListener('click', () => {
+    document.getElementById('modal-4ulabs').hidden = false;
+  });
+  document.getElementById('btn-help').addEventListener('click', () => {
+    document.getElementById('modal-help').hidden = false;
+  });
+  document.querySelectorAll('[data-close-modal]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const m = document.getElementById(btn.dataset.closeModal);
+      if (m) m.hidden = true;
+    });
+  });
+  document.querySelectorAll('.modal-backdrop').forEach((m) => {
+    m.addEventListener('click', (e) => {
+      if (e.target === m) m.hidden = true;
+    });
+  });
+
+  // PWA Install & Service Worker
+  let deferredPrompt = null;
+  const installBtn = document.getElementById('btn-pwa-install');
+  const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+  if (isStandalone && installBtn) installBtn.style.display = 'none';
+
+  window.addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault();
+    deferredPrompt = e;
+    if (installBtn && !isStandalone) installBtn.style.display = 'inline-flex';
+  });
+  if (installBtn) {
+    installBtn.addEventListener('click', async () => {
+      if (deferredPrompt) {
+        deferredPrompt.prompt();
+        await deferredPrompt.userChoice;
+        deferredPrompt = null;
+      } else {
+        alert((I18N[lang] || I18N.pt).ios_install);
+      }
+    });
+  }
+  window.addEventListener('appinstalled', () => {
+    if (installBtn) installBtn.style.display = 'none';
+  });
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' })
+      .then((reg) => reg.update().catch(() => {}))
+      .catch(() => {});
+  }
+
+  // --- Boot & URL ?kit= / ?challenge= ---
+  document.getElementById('xp-val').textContent = prog.xp;
+  document.getElementById('streak-val').textContent = prog.streak;
+
+  const params = new URLSearchParams(window.location.search);
+  const kitParam = params.get('kit');
+  const chalParam = params.get('challenge');
+
+  applyTranslations();
+  renderSpeller();
+  initMemoryGame();
+
+  if (kitParam) {
+    try {
+      const decoded = decodeKitPayload(kitParam);
+      if (decoded && Array.isArray(decoded.s) && decoded.s.length) {
+        activateCustomKit(decoded.t || 'Kit em Libras', decoded.s);
+      }
+    } catch (_) {}
+  } else if (chalParam) {
+    document.getElementById('context-banner-text').textContent = `🏆 ${lang === 'en' ? 'Family Challenge! Beat' : 'Desafio em Família! Tente bater'} ${chalParam} pts!`;
+    document.getElementById('context-banner').hidden = false;
+    switchTab('arcade');
+  }
+})();
