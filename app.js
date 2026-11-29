@@ -67,10 +67,10 @@
       pocket_desc: 'Precisa se comunicar agora? Toque em uma frase pronta para exibir os sinais em tela cheia.',
       grammar_title: '🧩 Português vs. Gramática da Libras',
       grammar_desc: 'Veja por que Libras não é "Português sinalizado" — tempo e tópico vêm primeiro.',
-      dict_title: '📖 Dicionário Visual (381 Sinais)',
-      trails_badge: '✨ 36 Categorias • 381 Sinais',
+      dict_title: '📖 Dicionário Visual (489 Sinais)',
+      trails_badge: '✨ 43 Categorias • 489 Sinais',
       trails_hint: 'Escolha um tema e explore Libras com a Bia',
-      trails_all: 'Ver Todas (36)',
+      trails_all: 'Ver Todas (43)',
       trails_collapse: 'Recolher',
       l2_title: '🔄 Modo Bilíngue: Libras ➔ Português (L2)',
       l2_desc: 'Pratique associar o sinal em Libras à palavra ou frase escrita em Português.',
@@ -153,10 +153,10 @@
       pocket_desc: 'Need to communicate right now? Tap a phrase to display its animated signs fullscreen.',
       grammar_title: '🧩 Portuguese vs. Libras Grammar',
       grammar_desc: 'See why Libras is not "signed Portuguese" — time and topic come first.',
-      dict_title: '📖 Visual Dictionary (381 Signs)',
-      trails_badge: '✨ 36 Categories • 381 Signs',
+      dict_title: '📖 Visual Dictionary (489 Signs)',
+      trails_badge: '✨ 43 Categories • 489 Signs',
       trails_hint: 'Pick a topic and explore Libras with Bia',
-      trails_all: 'View All (36)',
+      trails_all: 'View All (43)',
       trails_collapse: 'Collapse',
       l2_title: '🔄 Bilingual Mode: Libras ➔ Portuguese (L2)',
       l2_desc: 'Practice matching Libras signs to written Portuguese words and phrases.',
@@ -858,7 +858,7 @@
           '<strong>🎓 Learn:</strong> 5 themed trails (Alphabet & Numbers, Family & Home, Friends & Daily Life, Health & Emergency, Expressions & Dialogs) with local XP and streak.',
           '<strong>🤝 Welcome Kit:</strong> Pick 3–12 essential signs, generate a custom link, and share via WhatsApp with family, school, or coworkers.',
           '<strong>⚡ Arcade (60s):</strong> Match as many signs as possible in 60 seconds and send a WhatsApp family challenge.',
-          '<strong>📖 Dictionary & Bridge:</strong> Search all 381 signs, open fullscreen <strong>Quick Pocket Bridge</strong> phrases for instant communication, and compare Portuguese vs. Libras grammar.',
+          '<strong>📖 Dictionary & Bridge:</strong> Search all 489 signs, open fullscreen <strong>Quick Pocket Bridge</strong> phrases for instant communication, and compare Portuguese vs. Libras grammar.',
           '<strong>🔄 Portuguese L2:</strong> Bilingual mode (Libras ➔ written Portuguese) designed to support Deaf learners.'
         ]
       },
@@ -905,7 +905,7 @@
           '<strong>🎓 Aprender:</strong> 5 trilhas afetivas (Alfabeto & Números, Família & Casa, Amigos & Dia a Dia, Saúde & Emergência, Expressões & Diálogos) com XP e sequência diária.',
           '<strong>🤝 Kit Boas-Vindas:</strong> selecione de 3 a 12 sinais essenciais, gere um link personalizado e envie no WhatsApp para família, escola ou colegas.',
           '<strong>⚡ Arcade (60s):</strong> acerte o máximo de sinais em 60 segundos com combo e desafie sua família no WhatsApp.',
-          '<strong>📖 Dicionário & Ponte:</strong> pesquise os 381 sinais, use frases prontas na <strong>Ponte Rápida de Bolso</strong> em tela cheia e compare Português vs. Gramática da Libras.',
+          '<strong>📖 Dicionário & Ponte:</strong> pesquise os 489 sinais, use frases prontas na <strong>Ponte Rápida de Bolso</strong> em tela cheia e compare Português vs. Gramática da Libras.',
           '<strong>🔄 Português L2:</strong> modo bilíngue (Libras ➔ Português escrito) para apoiar alunos surdos.'
         ]
       },
@@ -1048,8 +1048,10 @@
       'DURMO':'DORMIR','DORME':'DORMIR','DORMINDO':'DORMIR',
       'SIGO':'SEGUIR','SEGUE':'SEGUIR','SEGUINDO':'SEGUIR',
       'FALO':'CONVERSAR','FALA':'CONVERSAR','FALANDO':'CONVERSAR','CONVERSO':'CONVERSAR','CONVERSA':'CONVERSAR',
-      'ME':'EU','MIM':'EU','MINHA':'EU','MEU':'EU',
-      'VC':'VOCE','TE':'VOCE','SEU':'VOCE','SUA':'VOCE',
+      'ME':'EU','MIM':'EU',
+      'VC':'VOCE','TE':'VOCE',
+      'APRENDO':'APRENDER','APRENDE':'APRENDER','APRENDEMOS':'APRENDER','APRENDENDO':'APRENDER',
+      'ENSINA':'ENSINAR','ENSINO':'ENSINAR','ENSINAMOS':'ENSINAR','ENSINANDO':'ENSINAR',
       'TUDO BEM':'TUDO_BEM','BLZ':'TUDO_BEM','BELEZA':'TUDO_BEM',
       'QUAL NOME':'QUAL_NOME','QUAL SEU NOME':'QUAL_NOME',
       'POSSO AJUDAR':'POSSO_AJUDAR','NAO ENTENDI':'NAO_ENTENDI','NAO QUERO':'NAO_QUERO',
@@ -1061,15 +1063,34 @@
       'SEGUNDA FEIRA':'SEGUNDA','TERCA FEIRA':'TERCA','QUARTA FEIRA':'QUARTA','QUINTA FEIRA':'QUINTA','SEXTA FEIRA':'SEXTA',
       'DOR DE CABECA':'DOR_DE_CABECA','CADEIRA DE RODAS':'CADEIRA_RODAS','ESCOVAR OS DENTES':'ESCOVAR_DENTES',
       'PRESSAO ALTA':'PRESSAO_ALTA','ARCO IRIS':'ARCO_IRIS','QUANTO CUSTA':'QUANTO_CUSTA',
-      'POR QUE':'POR_QUE','PORQUE':'POR_QUE','O QUE':'O_QUE'
+      'POR QUE':'POR_QUE','PORQUE':'PORQUE_MOTIVO','O QUE':'O_QUE',
+      'PARA':'PARA_DESTINO','PRA':'PARA_DESTINO','TB':'TAMBEM','TBM':'TAMBEM',
+      'ALI':'LA','TE AMO':'TE_AMO','AMO VOCE':'TE_AMO','AMO VC':'TE_AMO',
+      'TENHO':'TER','TEM':'TER','TEMOS':'TER','TINHA':'TER',
+      'FACO':'FAZER','FAZ':'FAZER','FAZEMOS':'FAZER','FIZ':'FAZER',
+      'DOU':'DAR','DA':'DAR','DAMOS':'DAR','DEU':'DAR',
+      'PEGO':'PEGAR','PEGA':'PEGAR','PEGAMOS':'PEGAR',
+      'POSSO':'PODER','PODE':'PODER','PODEMOS':'PODER',
+      'DEVO':'DEVER','DEVE':'DEVER','DEVEMOS':'DEVER',
+      'ADORO':'ADORAR','ADORA':'ADORAR','ADORAMOS':'ADORAR',
+      'SINTO':'SENTIR','SENTE':'SENTIR','SENTIMOS':'SENTIR',
+      'MOSTRO':'MOSTRAR','MOSTRA':'MOSTRAR',
+      'ESCOLHO':'ESCOLHER','ESCOLHE':'ESCOLHER',
+      'MUDO':'MUDAR','MUDA':'MUDAR',
+      'COMECO':'COMECAR','COMECA':'COMECAR','COMECAMOS':'COMECAR',
+      'MASSA':'LEGAL','TOP':'SHOW','DA HORA':'SHOW','QUE PENA':'QUE_PENA',
+      'MINHA':'MEU','MEUS':'MEU','MINHAS':'MEU',
+      'SUA':'SEU','SEUS':'SEU','SUAS':'SEU',
+      'ELAS':'ELES','A GENTE':'NOS',
+      'GUARDA CHUVA':'GUARDA_CHUVA','GUARDACHUVA':'GUARDA_CHUVA'
     };
     Object.entries(ALIASES).forEach(([k, sid]) => { WORD_MAP[k] = sid; });
   })();
 
   const LIBRAS_OMIT = new Set([
     'O','A','OS','AS','UM','UMA','UNS','UMAS','DE','DO','DA','DOS','DAS',
-    'EM','NO','NA','NOS','NAS','PARA','PRA','PRO','AO','AOS','E','QUE','SE',
-    'POR','PELO','PELA','SOBRE','COM','THE','AN','OF','TO','IN','ON','AT','IS','ARE','AM'
+    'EM','NO','NA','NOS','NAS','PRO','AO','AOS','E','QUE','SE',
+    'POR','PELO','PELA','THE','AN','OF','TO','IN','ON','AT','IS','ARE','AM'
   ]);
 
   function lookupWordSign(w) {

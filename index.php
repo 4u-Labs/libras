@@ -81,13 +81,13 @@ $v = max(
       <div id="trails-showcase" class="trails-showcase">
         <div class="trails-header">
           <div class="trails-heading">
-            <span class="trails-pill" data-i18n="trails_badge">✨ 36 Categorias • 381 Sinais</span>
+            <span class="trails-pill" data-i18n="trails_badge">✨ 43 Categorias • 489 Sinais</span>
             <span class="trails-hint" data-i18n="trails_hint">Escolha um tema e explore Libras com a Bia</span>
           </div>
           <div class="trails-controls">
             <button type="button" id="btn-trails-prev" class="scroll-arrow" aria-label="Anterior">‹</button>
             <button type="button" id="btn-trails-next" class="scroll-arrow" aria-label="Próximo">›</button>
-            <button type="button" id="btn-toggle-all-trails" class="mini-btn trails-all-btn">📂 <span data-i18n="trails_all">Ver Todas (36)</span></button>
+            <button type="button" id="btn-toggle-all-trails" class="mini-btn trails-all-btn">📂 <span data-i18n="trails_all">Ver Todas (43)</span></button>
           </div>
         </div>
         <div class="carousel-fade-wrap">
@@ -272,7 +272,7 @@ $v = max(
 
       <div class="card" style="margin-top:14px;">
         <div class="dict-head">
-          <h2 data-i18n="dict_title">📖 Dicionário Visual (381 Sinais)</h2>
+          <h2 data-i18n="dict_title">📖 Dicionário Visual (489 Sinais)</h2>
           <div class="dict-actions">
             <button type="button" id="btn-print-alphabet" class="mini-btn">🖨️ <span data-i18n="print_alpha">Pôster A4 Alfabeto</span></button>
             <input type="search" id="dict-search" placeholder="🔍 Buscar sinal..." />
