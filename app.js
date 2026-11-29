@@ -67,7 +67,7 @@
       pocket_desc: 'Precisa se comunicar agora? Toque em uma frase pronta para exibir os sinais em tela cheia.',
       grammar_title: '🧩 Português vs. Gramática da Libras',
       grammar_desc: 'Veja por que Libras não é "Português sinalizado" — tempo e tópico vêm primeiro.',
-      dict_title: '📖 Dicionário Visual (261 Sinais)',
+      dict_title: '📖 Dicionário Visual (381 Sinais)',
       l2_title: '🔄 Modo Bilíngue: Libras ➔ Português (L2)',
       l2_desc: 'Pratique associar o sinal em Libras à palavra ou frase escrita em Português.',
       l2_next: 'Próximo Exercício',
@@ -149,7 +149,7 @@
       pocket_desc: 'Need to communicate right now? Tap a phrase to display its animated signs fullscreen.',
       grammar_title: '🧩 Portuguese vs. Libras Grammar',
       grammar_desc: 'See why Libras is not "signed Portuguese" — time and topic come first.',
-      dict_title: '📖 Visual Dictionary (261 Signs)',
+      dict_title: '📖 Visual Dictionary (381 Signs)',
       l2_title: '🔄 Bilingual Mode: Libras ➔ Portuguese (L2)',
       l2_desc: 'Practice matching Libras signs to written Portuguese words and phrases.',
       l2_next: 'Next Exercise',
@@ -453,7 +453,7 @@
 
   // --- Tab 2: Kit de Boas-Vindas ---
   function getSignThumb(id) {
-    return `assets/signs-2d/${id === 'Ç' ? 'CEDILHA' : id}.webp?v=11`;
+    return `assets/signs-2d/${id === 'Ç' ? 'CEDILHA' : id}.webp?v=13`;
   }
   function mirrorCls() {
     return prog.handedness === 'left' ? 'mirror-left' : '';
@@ -785,7 +785,7 @@
           '<strong>🎓 Learn:</strong> 5 themed trails (Alphabet & Numbers, Family & Home, Friends & Daily Life, Health & Emergency, Expressions & Dialogs) with local XP and streak.',
           '<strong>🤝 Welcome Kit:</strong> Pick 3–12 essential signs, generate a custom link, and share via WhatsApp with family, school, or coworkers.',
           '<strong>⚡ Arcade (60s):</strong> Match as many signs as possible in 60 seconds and send a WhatsApp family challenge.',
-          '<strong>📖 Dictionary & Bridge:</strong> Search all 261 signs, open fullscreen <strong>Quick Pocket Bridge</strong> phrases for instant communication, and compare Portuguese vs. Libras grammar.',
+          '<strong>📖 Dictionary & Bridge:</strong> Search all 381 signs, open fullscreen <strong>Quick Pocket Bridge</strong> phrases for instant communication, and compare Portuguese vs. Libras grammar.',
           '<strong>🔄 Portuguese L2:</strong> Bilingual mode (Libras ➔ written Portuguese) designed to support Deaf learners.'
         ]
       },
@@ -832,7 +832,7 @@
           '<strong>🎓 Aprender:</strong> 5 trilhas afetivas (Alfabeto & Números, Família & Casa, Amigos & Dia a Dia, Saúde & Emergência, Expressões & Diálogos) com XP e sequência diária.',
           '<strong>🤝 Kit Boas-Vindas:</strong> selecione de 3 a 12 sinais essenciais, gere um link personalizado e envie no WhatsApp para família, escola ou colegas.',
           '<strong>⚡ Arcade (60s):</strong> acerte o máximo de sinais em 60 segundos com combo e desafie sua família no WhatsApp.',
-          '<strong>📖 Dicionário & Ponte:</strong> pesquise os 261 sinais, use frases prontas na <strong>Ponte Rápida de Bolso</strong> em tela cheia e compare Português vs. Gramática da Libras.',
+          '<strong>📖 Dicionário & Ponte:</strong> pesquise os 381 sinais, use frases prontas na <strong>Ponte Rápida de Bolso</strong> em tela cheia e compare Português vs. Gramática da Libras.',
           '<strong>🔄 Português L2:</strong> modo bilíngue (Libras ➔ Português escrito) para apoiar alunos surdos.'
         ]
       },
@@ -1199,7 +1199,7 @@
       if (open) {
         inner = card.type === 'img'
           ? `<img class="${mCls}" src="${getSignThumb(card.id)}" alt="${lbl}" />`
-          : `<span>${lbl}</span>`;
+          : `<span class="mem-word-tag">🔤 ${lang === 'en' ? 'Word' : 'Palavra'}</span><span class="mem-word-txt">${lbl}</span>`;
       }
       return `<button type="button" class="${cls}" data-idx="${idx}">${inner}</button>`;
     }).join('');
