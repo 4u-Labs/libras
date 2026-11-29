@@ -252,7 +252,7 @@ $v = max(
 
       <div class="card" style="margin-top:14px;">
         <div class="dict-head">
-          <h2 data-i18n="dict_title">📖 Dicionário Visual (123 Sinais)</h2>
+          <h2 data-i18n="dict_title">📖 Dicionário Visual (261 Sinais)</h2>
           <div class="dict-actions">
             <button type="button" id="btn-print-alphabet" class="mini-btn">🖨️ <span data-i18n="print_alpha">Pôster A4 Alfabeto</span></button>
             <input type="search" id="dict-search" placeholder="🔍 Buscar sinal..." />
