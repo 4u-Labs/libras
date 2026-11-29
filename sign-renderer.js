@@ -163,9 +163,9 @@
       if (!canvas || !ctx) return;
 
       const dpr = Math.min(2, window.devicePixelRatio || 1);
-      const parentW = canvas.parentElement ? canvas.parentElement.clientWidth : 0;
-      const cw = Math.max(180, parentW || canvas.clientWidth || 340);
-      const ch = canvas.clientHeight || 400;
+      const cw = Math.round(canvas.clientWidth);
+      const ch = Math.round(canvas.clientHeight);
+      if (cw < 40 || ch < 40) return;
       if (canvas.width !== Math.round(cw * dpr) || canvas.height !== Math.round(ch * dpr)) {
         canvas.width = Math.round(cw * dpr);
         canvas.height = Math.round(ch * dpr);

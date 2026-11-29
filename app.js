@@ -724,6 +724,11 @@
     document.querySelectorAll('.tab-panel').forEach((p) => { p.hidden = p.id !== `panel-${tabId}`; });
     if (tabId === 'l2') renderL2Exercise();
     if (tabId === 'arcade' && !arcTarget) nextArcadeRound();
+    requestAnimationFrame(() => {
+      if (tabId === 'learn') demoRenderer.draw();
+      if (tabId === 'arcade') arcadeRenderer.draw();
+      if (tabId === 'l2') l2Renderer.draw();
+    });
   }
 
   document.querySelectorAll('.tab-btn').forEach((b) => {

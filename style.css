@@ -420,7 +420,7 @@ canvas { max-width: 100%; }
 .arcade-top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
 .arcade-stats { display: flex; gap: 14px; font-size: 1rem; background: #071118; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--border); }
 .arcade-stage { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 14px 0; align-items: center; }
-#arcade-canvas, #l2-canvas { width: 100%; height: 240px; border-radius: 12px; border: 1px solid var(--border); }
+#arcade-canvas, #l2-canvas { display: block; width: 100%; max-width: 100%; height: 280px; border-radius: 12px; border: 1px solid var(--border); }
 .arcade-actions { display: flex; gap: 10px; flex-wrap: wrap; }
 
 /* Dictionary, Pocket, Grammar */
@@ -606,6 +606,7 @@ canvas { max-width: 100%; }
   .studio-grid, .arcade-stage, .l2-stage, .eco-grid { grid-template-columns: 1fr; }
   .studio-grid { gap: 12px; }
   #demo-canvas { height: 320px; }
+  #arcade-canvas, #l2-canvas { height: 240px; }
   .video-box { min-height: 260px; max-height: 52vh; max-width: 100%; }
   .quiz-options { grid-template-columns: 1fr; }
   .memory-grid { grid-template-columns: repeat(3, 1fr); }
