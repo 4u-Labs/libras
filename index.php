@@ -254,6 +254,7 @@ $v = max(
           <button type="button" id="btn-spell-letters" class="mini-btn">🔤 <span data-i18n="spell_letters">Só soletrar</span></button>
           <button type="button" id="btn-export-speller" class="primary-btn">📸 <span data-i18n="export_png">Baixar Cartão PNG</span></button>
         </div>
+        <div id="speller-stats" class="speller-stats"></div>
         <div id="speller-strip" class="speller-strip"></div>
       </div>
 

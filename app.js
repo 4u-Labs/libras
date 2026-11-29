@@ -983,65 +983,158 @@
       .replace(/[^A-ZÇ0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
   }
 
-  const WORD_MAP = {
-    'OI': 'OI', 'OLA': 'OI', 'HELLO': 'OI', 'HI': 'OI',
-    'OBRIGADO': 'OBRIGADO', 'OBRIGADA': 'OBRIGADO', 'THANK YOU': 'OBRIGADO', 'THANKS': 'OBRIGADO',
-    'POR FAVOR': 'POR_FAVOR', 'PLEASE': 'POR_FAVOR',
-    'DESCULPA': 'DESCULPA', 'DESCULPE': 'DESCULPA', 'SORRY': 'DESCULPA',
-    'FAMILIA': 'FAMILIA', 'FAMILY': 'FAMILIA',
-    'MAE': 'MAE', 'MAMAE': 'MAE', 'MOM': 'MAE', 'MOTHER': 'MAE',
-    'PAI': 'PAI', 'PAPAI': 'PAI', 'DAD': 'PAI', 'FATHER': 'PAI',
-    'FILHO': 'FILHO', 'FILHA': 'FILHO', 'CHILD': 'FILHO',
-    'CASA': 'CASA', 'HOME': 'CASA', 'HOUSE': 'CASA',
-    'AGUA': 'AGUA', 'WATER': 'AGUA',
-    'COMIDA': 'COMIDA', 'COMER': 'COMIDA', 'FOOD': 'COMIDA', 'EAT': 'COMIDA',
-    'FELIZ': 'FELIZ', 'HAPPY': 'FELIZ',
-    'CANSADO': 'CANSADO', 'CANSADA': 'CANSADO', 'TIRED': 'CANSADO',
-    'AMOR': 'AMOR', 'AMAR': 'AMOR', 'LOVE': 'AMOR',
-    'EU': 'EU', 'ME': 'EU', 'I': 'EU',
-    'VOCE': 'VOCE', 'YOU': 'VOCE',
-    'AMIGO': 'AMIGO', 'AMIGA': 'AMIGO', 'FRIEND': 'AMIGO',
-    'TUDO BEM': 'TUDO_BEM', 'ALL GOOD': 'TUDO_BEM',
-    'SIM': 'SIM', 'YES': 'SIM',
-    'NAO': 'NAO', 'NO': 'NAO',
-    'TRABALHAR': 'TRABALHAR', 'TRABALHO': 'TRABALHAR', 'WORK': 'TRABALHAR',
-    'ESTUDAR': 'ESTUDAR', 'STUDY': 'ESTUDAR',
-    'GOSTAR': 'GOSTAR', 'GOSTO': 'GOSTAR', 'LIKE': 'GOSTAR',
-    'QUERER': 'QUERER', 'QUERO': 'QUERER', 'WANT': 'QUERER',
-    'HOJE': 'HOJE', 'AGORA': 'HOJE', 'TODAY': 'HOJE', 'NOW': 'HOJE',
-    'AMANHA': 'AMANHA', 'TOMORROW': 'AMANHA',
-    'AJUDA': 'AJUDA', 'AJUDAR': 'AJUDA', 'HELP': 'AJUDA',
-    'DOR': 'DOR', 'DOENDO': 'DOR', 'PAIN': 'DOR',
-    'MEDICO': 'MEDICO', 'MEDICA': 'MEDICO', 'DOCTOR': 'MEDICO',
-    'REMEDIO': 'REMEDIO', 'MEDICINE': 'REMEDIO',
-    'URGENTE': 'URGENTE', 'EMERGENCIA': 'URGENTE', 'URGENT': 'URGENTE',
-    'HOSPITAL': 'HOSPITAL',
-    'NAO QUERO': 'NAO_QUERO', 'DONT WANT': 'NAO_QUERO',
-    'QUAL NOME': 'QUAL_NOME', 'QUAL SEU NOME': 'QUAL_NOME', 'YOUR NAME': 'QUAL_NOME',
-    'POSSO AJUDAR': 'POSSO_AJUDAR', 'CAN I HELP': 'POSSO_AJUDAR',
-    'ENTENDI': 'ENTENDI', 'UNDERSTOOD': 'ENTENDI',
-    'NAO ENTENDI': 'NAO_ENTENDI', 'DIDNT UNDERSTAND': 'NAO_ENTENDI'
-  };
+  const WORD_MAP = {};
+  (function buildDynamicWordMap() {
+    const addKey = (raw, sid) => {
+      const k = normToken(raw);
+      if (k && !WORD_MAP[k]) WORD_MAP[k] = sid;
+    };
+    const expandGender = (phrase, sid) => {
+      addKey(phrase, sid);
+      if (/\(A\)/i.test(phrase)) {
+        addKey(phrase.replace(/\(A\)/gi, ''), sid);
+        addKey(phrase.replace(/\(A\)/gi, 'a'), sid);
+      }
+      if (/\(Ã\)/i.test(phrase)) {
+        addKey(phrase.replace(/\(Ã\)/gi, ''), sid);
+        addKey(phrase.replace(/ÃO\(Ã\)/gi, 'a').replace(/AO\(A\)/gi, 'a'), sid);
+      }
+      if (/\(O\)/i.test(phrase)) {
+        addKey(phrase.replace(/\(O\)/gi, ''), sid);
+        addKey(phrase.replace(/\(O\)/gi, 'o'), sid);
+      }
+    };
+    const addVerbForms = (inf, sid) => {
+      const t = normToken(inf);
+      if (t.length < 4 || !/(AR|ER|IR)$/.test(t) || t.includes(' ')) return;
+      const stem = t.slice(0, -2);
+      const cls = t.slice(-2);
+      if (cls === 'AR') {
+        ['O','A','E','AS','ES','AM','EMOS','AMOS','EI','OU','ANDO','ADO','AVA','ARIA'].forEach((sfx) => addKey(stem + sfx, sid));
+      } else if (cls === 'ER') {
+        ['O','E','A','ES','EM','EMOS','I','EU','ENDO','IDO','IA','ERIA'].forEach((sfx) => addKey(stem + sfx, sid));
+      } else if (cls === 'IR') {
+        ['O','E','A','ES','EM','IMOS','I','IU','INDO','IDO','IA','IRIA'].forEach((sfx) => addKey(stem + sfx, sid));
+      }
+    };
+
+    C.SIGNS.forEach((s) => {
+      if (s.trail === 'alfabeto') return;
+      addKey(s.id.replace(/_/g, ' '), s.id);
+      const rawLabels = `${s.label} / ${s.labelEn}`.split('/');
+      rawLabels.forEach((part) => {
+        const cleanPart = part.replace(/\((Pergunta|Negação|Question|Negation|Horário|Time|Twitter)\)/gi, '').trim();
+        expandGender(cleanPart, s.id);
+        if (cleanPart.split(/\s+/).length === 1) addVerbForms(cleanPart, s.id);
+      });
+    });
+
+    const ALIASES = {
+      '0':'N0','ZERO':'N0','1':'N1','UM':'N1','UMA':'N1','2':'N2','DOIS':'N2','DUAS':'N2',
+      '3':'N3','TRES':'N3','4':'N4','QUATRO':'N4','5':'N5','CINCO':'N5','6':'N6','SEIS':'N6',
+      '7':'N7','SETE':'N7','8':'N8','OITO':'N8','9':'N9','NOVE':'N9',
+      'OLA':'OI','EAI':'OI','HELLO':'OI','HI':'OI',
+      'OBRIGADA':'OBRIGADO','OBG':'OBRIGADO','VALEU':'OBRIGADO','AGRADECO':'OBRIGADO','THANKS':'OBRIGADO','THANK YOU':'OBRIGADO',
+      'POR FAVOR':'POR_FAVOR','PFV':'POR_FAVOR','PLEASE':'POR_FAVOR',
+      'DESCULPE':'DESCULPA','DESCULPO':'DESCULPA','PERDAO':'DESCULPA','SORRY':'DESCULPA',
+      'MAMAE':'MAE','PAPAI':'PAI','CRIANCA':'FILHO','CRIANCAS':'FILHO','BEBE':'FILHO',
+      'QUERO':'QUERER','QUER':'QUERER','QUEREMOS':'QUERER','QUERIA':'QUERER',
+      'VOU':'IR','VAI':'IR','VAMOS':'IR','VAO':'IR','FUI':'IR','FOI':'IR','INDO':'IR',
+      'VENHO':'VIR','VEM':'VIR','VIMOS':'VIR','VINDO':'VIR',
+      'VEJO':'VER','VE':'VER','VEMOS':'VER','VI':'VER','VENDO':'VER','OLHO':'VER','OLHA':'VER',
+      'OUCO':'OUVIR','OUVE':'OUVIR','OUVIMOS':'OUVIR','OUVI':'OUVIR','ESCUTO':'OUVIR','ESCUTA':'OUVIR',
+      'SEI':'SABER','SABE':'SABER','SABEMOS':'SABER','SABEM':'SABER','SABIA':'SABER',
+      'CONSIGO':'CONSEGUIR','CONSEGUE':'CONSEGUIR','CONSEGUIMOS':'CONSEGUIR',
+      'DURMO':'DORMIR','DORME':'DORMIR','DORMINDO':'DORMIR',
+      'SIGO':'SEGUIR','SEGUE':'SEGUIR','SEGUINDO':'SEGUIR',
+      'FALO':'CONVERSAR','FALA':'CONVERSAR','FALANDO':'CONVERSAR','CONVERSO':'CONVERSAR','CONVERSA':'CONVERSAR',
+      'ME':'EU','MIM':'EU','MINHA':'EU','MEU':'EU',
+      'VC':'VOCE','TE':'VOCE','SEU':'VOCE','SUA':'VOCE',
+      'TUDO BEM':'TUDO_BEM','BLZ':'TUDO_BEM','BELEZA':'TUDO_BEM',
+      'QUAL NOME':'QUAL_NOME','QUAL SEU NOME':'QUAL_NOME',
+      'POSSO AJUDAR':'POSSO_AJUDAR','NAO ENTENDI':'NAO_ENTENDI','NAO QUERO':'NAO_QUERO',
+      'DOI':'DOR','DOENDO':'DOR','DORES':'DOR',
+      'CARRO':'FUSCA','CARROS':'FUSCA','ZAP':'WHATSAPP','WHATS':'WHATSAPP',
+      'OPENAI':'CHATGPT','CLAUDE':'ANTHROPIC','INTELIGENCIA ARTIFICIAL':'IA',
+      'SP':'SAO_PAULO','RJ':'RIO_DE_JANEIRO','MG':'MINAS_GERAIS','RS':'RIO_GRANDE_DO_SUL','PR':'PARANA','BA':'BAHIA',
+      'ESTADOS UNIDOS':'EUA','USA':'EUA',
+      'SEGUNDA FEIRA':'SEGUNDA','TERCA FEIRA':'TERCA','QUARTA FEIRA':'QUARTA','QUINTA FEIRA':'QUINTA','SEXTA FEIRA':'SEXTA',
+      'DOR DE CABECA':'DOR_DE_CABECA','CADEIRA DE RODAS':'CADEIRA_RODAS','ESCOVAR OS DENTES':'ESCOVAR_DENTES',
+      'PRESSAO ALTA':'PRESSAO_ALTA','ARCO IRIS':'ARCO_IRIS','QUANTO CUSTA':'QUANTO_CUSTA',
+      'POR QUE':'POR_QUE','PORQUE':'POR_QUE','O QUE':'O_QUE'
+    };
+    Object.entries(ALIASES).forEach(([k, sid]) => { WORD_MAP[k] = sid; });
+  })();
+
+  const LIBRAS_OMIT = new Set([
+    'O','A','OS','AS','UM','UMA','UNS','UMAS','DE','DO','DA','DOS','DAS',
+    'EM','NO','NA','NOS','NAS','PARA','PRA','PRO','AO','AOS','E','QUE','SE',
+    'POR','PELO','PELA','SOBRE','COM','THE','AN','OF','TO','IN','ON','AT','IS','ARE','AM'
+  ]);
+
+  function lookupWordSign(w) {
+    if (!w) return null;
+    if (WORD_MAP[w] && C.SIGN_MAP[WORD_MAP[w]]) return C.SIGN_MAP[WORD_MAP[w]];
+    if (w.endsWith('S') && w.length > 3) {
+      const noS = w.slice(0, -1);
+      if (WORD_MAP[noS] && C.SIGN_MAP[WORD_MAP[noS]]) return C.SIGN_MAP[WORD_MAP[noS]];
+    }
+    if (w.endsWith('ES') && w.length > 4) {
+      const noES = w.slice(0, -2);
+      if (WORD_MAP[noES] && C.SIGN_MAP[WORD_MAP[noES]]) return C.SIGN_MAP[WORD_MAP[noES]];
+    }
+    if ((w.endsWith('A') || w.endsWith('AS')) && w.length > 3) {
+      const masc = w.replace(/AS?$/, 'O');
+      if (WORD_MAP[masc] && C.SIGN_MAP[WORD_MAP[masc]]) return C.SIGN_MAP[WORD_MAP[masc]];
+    }
+    if ((w.endsWith('OES') || w.endsWith('AES')) && w.length > 4) {
+      const ao = w.slice(0, -3) + 'AO';
+      if (WORD_MAP[ao] && C.SIGN_MAP[WORD_MAP[ao]]) return C.SIGN_MAP[WORD_MAP[ao]];
+    }
+    return null;
+  }
 
   function resolveSpellerItems(rawText) {
     const clean = normToken(rawText || 'OI LIBRAS');
-    if (!clean) return [];
+    if (!clean) return { items: [], matchedCount: 0, spelledCount: 0 };
     const items = [];
     const words = clean.split(' ');
+    const isSentence = words.length >= 3;
+    let matchedCount = 0;
+    let spelledCount = 0;
+
     for (let i = 0; i < words.length; i++) {
       const w1 = words[i];
       const w2 = i + 1 < words.length ? `${w1} ${words[i + 1]}` : '';
-      if (!forceSpellLetters && w2 && WORD_MAP[w2] && C.SIGN_MAP[WORD_MAP[w2]]) {
-        const s = C.SIGN_MAP[WORD_MAP[w2]];
-        items.push({ sign: s, caption: lang === 'en' ? s.labelEn : s.label });
-        i++;
-        continue;
+      const w3 = i + 2 < words.length ? `${w1} ${words[i + 1]} ${words[i + 2]}` : '';
+
+      if (!forceSpellLetters) {
+        if (w3 && WORD_MAP[w3] && C.SIGN_MAP[WORD_MAP[w3]]) {
+          const s = C.SIGN_MAP[WORD_MAP[w3]];
+          items.push({ sign: s, caption: lang === 'en' ? s.labelEn : s.label });
+          matchedCount++;
+          i += 2;
+          continue;
+        }
+        if (w2 && WORD_MAP[w2] && C.SIGN_MAP[WORD_MAP[w2]]) {
+          const s = C.SIGN_MAP[WORD_MAP[w2]];
+          items.push({ sign: s, caption: lang === 'en' ? s.labelEn : s.label });
+          matchedCount++;
+          i += 1;
+          continue;
+        }
+        const s1 = lookupWordSign(w1);
+        if (s1) {
+          items.push({ sign: s1, caption: lang === 'en' ? s1.labelEn : s1.label });
+          matchedCount++;
+          continue;
+        }
+        if (isSentence && LIBRAS_OMIT.has(w1)) {
+          continue;
+        }
       }
-      if (!forceSpellLetters && WORD_MAP[w1] && C.SIGN_MAP[WORD_MAP[w1]]) {
-        const s = C.SIGN_MAP[WORD_MAP[w1]];
-        items.push({ sign: s, caption: lang === 'en' ? s.labelEn : s.label });
-        continue;
-      }
+
+      spelledCount++;
       for (const ch of w1) {
         const sid = /\d/.test(ch) ? `N${ch}` : ch;
         const s = C.SIGN_MAP[sid];
@@ -1049,13 +1142,22 @@
       }
       if (i < words.length - 1) items.push({ space: true });
     }
-    return items.slice(0, 36);
+    return { items: items.slice(0, 48), matchedCount, spelledCount };
   }
 
   function renderSpeller() {
     if (!spellerStrip) return;
     const raw = (spellerInput && spellerInput.value.trim()) ? spellerInput.value : 'OI LIBRAS';
-    const items = resolveSpellerItems(raw);
+    const res = resolveSpellerItems(raw);
+    const items = res.items;
+    const statsEl = document.getElementById('speller-stats');
+    if (statsEl) {
+      if (lang === 'en') {
+        statsEl.textContent = `🎯 ${res.matchedCount} sign(s) matched • ${res.spelledCount} word(s) fingerspelled`;
+      } else {
+        statsEl.textContent = `🎯 ${res.matchedCount} sinal(is) encontrado(s) • ${res.spelledCount} palavra(s) soletrada(s)`;
+      }
+    }
     const mCls = mirrorCls();
     spellerStrip.innerHTML = items.map((it) => {
       if (it.space) return `<div class="speller-tile speller-space"><span>␣</span></div>`;

@@ -595,7 +595,8 @@ canvas { max-width: 100%; }
   padding: 9px 12px;
   font-size: 0.9rem;
 }
-.speller-strip { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 8px; margin-top: 12px; }
+.speller-stats { margin-top: 10px; font-size: 0.82rem; font-weight: 700; color: var(--teal-bright); }
+.speller-strip { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 8px; margin-top: 8px; }
 .speller-tile {
   display: flex;
   flex-direction: column;
