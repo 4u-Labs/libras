@@ -453,7 +453,7 @@
 
   // --- Tab 2: Kit de Boas-Vindas ---
   function getSignThumb(id) {
-    return `assets/signs-2d/${id === 'Ç' ? 'CEDILHA' : id}.webp`;
+    return `assets/signs-2d/${id === 'Ç' ? 'CEDILHA' : id}.webp?v=9`;
   }
   function mirrorCls() {
     return prog.handedness === 'left' ? 'mirror-left' : '';

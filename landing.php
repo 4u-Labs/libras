@@ -9,8 +9,8 @@ $v = max(
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Libras Fácil — Aprenda Libras Grátis com 75 Ilustrações e IA Local | 4u-Labs</title>
-  <meta name="description" content="Aprenda Libras grátis no navegador: 75 ilustrações didáticas de alta clareza, IA 100% local na webcam (MediaPipe), Soletrador de Nomes em PNG, Jogo da Memória e Pôster A4. Sem cadastro e sem anúncios." />
+  <title>Libras Fácil — Aprenda Libras com a Bia e IA Local | 4u-Labs</title>
+  <meta name="description" content="Aprenda Libras grátis no navegador com a instrutora visual Bia e IA 100% local na webcam (MediaPipe): 75 ilustrações de alta clareza, correção dedo a dedo, Soletrador de Nomes em PNG, Jogo da Memória e Pôster A4." />
   <link rel="canonical" href="https://4u.ia.br/app/libras/landing.php" />
   <link rel="icon" type="image/x-icon" href="favicon.ico?v=<?php echo $v; ?>" />
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=<?php echo $v; ?>" />
@@ -20,8 +20,8 @@ $v = max(
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="4u-Labs" />
   <meta property="og:url" content="https://4u.ia.br/app/libras/landing.php" />
-  <meta property="og:title" content="Libras Fácil — O Jeito Mais Claro e Privado de Aprender Libras" />
-  <meta property="og:description" content="75 sinais ilustrados, IA local na webcam sem gravar vídeo, Soletrador de Nomes em PNG, Cartilha A4 e PWA offline de apenas 3,8 MB." />
+  <meta property="og:title" content="Libras Fácil — Aprenda Libras com a Bia e IA 100% Local" />
+  <meta property="og:description" content="75 sinais ilustrados pela Bia, IA local na webcam (MediaPipe) sem gravar vídeo, Soletrador de Nomes em PNG, Cartilha A4 e PWA offline de 3,8 MB." />
   <meta property="og:image" content="https://4u.ia.br/loja/uploads/libras-banner.webp" />
   <style>
     :root {
@@ -127,6 +127,58 @@ $v = max(
     .cmp td.hi { background: rgba(20, 184, 166, 0.06); color: #ecfeff; font-weight: 700; }
     .cmp tr:last-child td { border-bottom: none; }
 
+    /* Bia Spotlight */
+    .bia-grid {
+      display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 22px; align-items: center;
+      background: linear-gradient(145deg, rgba(13, 33, 45, 0.96), rgba(7, 27, 38, 0.96));
+      border: 1px solid var(--border); border-radius: 18px; padding: 20px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.4);
+    }
+    .bia-stage, .bia-copy { min-width: 0; }
+    .bia-portrait {
+      position: relative; background: #071b26; border: 1px solid rgba(45, 212, 191, 0.42);
+      border-radius: 14px; padding: 10px; text-align: center;
+    }
+    .bia-portrait img {
+      width: 100%; max-height: 280px; object-fit: contain; border-radius: 10px; display: block;
+    }
+    .bia-badge {
+      display: inline-block; margin-top: 8px; padding: 4px 12px; border-radius: 999px;
+      background: rgba(20, 184, 166, 0.16); border: 1px solid rgba(45, 212, 191, 0.45);
+      color: var(--teal-bright); font-size: 0.78rem; font-weight: 700;
+    }
+    .bia-mini-row {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 10px;
+    }
+    .bia-mini {
+      background: #071b26; border: 1px solid rgba(34, 211, 238, 0.28);
+      border-radius: 10px; padding: 5px; text-align: center; min-width: 0;
+    }
+    .bia-mini img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 7px; display: block; }
+    .bia-mini span { display: block; margin-top: 4px; font-size: 0.72rem; font-weight: 700; color: #cbd5e1; }
+    .bia-copy h2 { margin: 0 0 10px; font-size: clamp(1.38rem, 2.4vw, 1.85rem); color: #f8fafc; }
+    .bia-copy p { margin: 0 0 14px; color: #cbd5e1; font-size: 0.95rem; }
+    .bia-points { display: grid; gap: 10px; }
+    .bia-point {
+      background: rgba(7, 17, 24, 0.65); border: 1px solid rgba(23, 73, 93, 0.8);
+      border-radius: 12px; padding: 11px 13px;
+    }
+    .bia-point strong { display: block; color: var(--teal-bright); font-size: 0.9rem; margin-bottom: 2px; }
+    .bia-point span { display: block; color: #cbd5e1; font-size: 0.84rem; }
+
+    /* Local AI Pipeline */
+    .ai-flow {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px;
+      margin: 0 auto 18px; padding: 12px 14px; max-width: 960px;
+      background: var(--surface); border: 1px solid rgba(34, 211, 238, 0.35); border-radius: 14px;
+    }
+    .ai-step {
+      padding: 6px 12px; border-radius: 999px; font-size: 0.82rem; font-weight: 700;
+      background: #071b26; border: 1px solid var(--border); color: #e6f4f9;
+    }
+    .ai-step.hi { border-color: var(--teal-bright); color: var(--teal-bright); background: rgba(20, 184, 166, 0.14); }
+    .ai-arrow { color: var(--cyan); font-weight: 800; font-size: 0.95rem; }
+
     /* Grid Cards */
     .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
     .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
@@ -167,6 +219,7 @@ $v = max(
 
     @media (max-width: 900px) {
       .hero { grid-template-columns: 1fr; padding: 26px 0 18px; }
+      .bia-grid { grid-template-columns: 1fr; padding: 14px; }
       .grid-3 { grid-template-columns: 1fr; }
       .grid-4 { grid-template-columns: 1fr 1fr; }
     }
@@ -193,11 +246,12 @@ $v = max(
   <main class="wrap">
     <section class="hero">
       <div>
-        <span class="eyebrow" data-i18n="eyebrow">🤟 100% Gratuito • Sem Cadastro • IA Local no Navegador</span>
-        <h1 data-i18n-html="hero_title">Aprenda <span>Libras de verdade</span> com clareza visual e privacidade total</h1>
-        <p class="hero-sub" data-i18n="hero_sub">Esqueça bonecos 3D confusos ou apps cheios de anúncios e assinaturas. O Libras Fácil traz 75 ilustrações didáticas de alta nitidez, correção dedo a dedo na webcam sem enviar nenhum vídeo para servidores, Soletrador de Nomes e Cartilhas A4 prontas para imprimir.</p>
+        <span class="eyebrow" data-i18n="eyebrow">🤟 100% Gratuito • Com a Bia &amp; IA Local no Navegador</span>
+        <h1 data-i18n-html="hero_title">Aprenda <span>Libras de verdade</span> com a Bia e IA local na sua webcam</h1>
+        <p class="hero-sub" data-i18n="hero_sub">Esqueça bonecos 3D confusos ou apps cheios de anúncios e assinaturas. A instrutora visual Bia ensina 75 sinais com expressões reais e alta nitidez, enquanto a nossa IA MediaPipe corrige seus dedos em tempo real direto no navegador — sem enviar nenhum vídeo para servidores.</p>
         <div class="hero-ctas">
           <a href="./" class="btn-pill btn-cta" data-i18n="cta_main">🚀 Começar Agora — É Grátis</a>
+          <a href="#ia-local" class="btn-pill" data-i18n="cta_ai">🤖 Como funciona a IA</a>
           <a href="#comparativo" class="btn-pill" data-i18n="cta_cmp">⚡ Ver Comparativo</a>
         </div>
         <div class="trust-strip">
@@ -209,12 +263,82 @@ $v = max(
       </div>
 
       <div class="hero-showcase">
-        <div class="show-card"><img src="assets/signs-2d/OI.webp" alt="Oi / Olá" /><span data-i18n="s_oi">Oi / Olá</span></div>
-        <div class="show-card"><img src="assets/signs-2d/CASA.webp" alt="Casa" /><span data-i18n="s_casa">Casa</span></div>
-        <div class="show-card"><img src="assets/signs-2d/AMOR.webp" alt="Amor" /><span data-i18n="s_amor">Amor / Amar</span></div>
-        <div class="show-card"><img src="assets/signs-2d/OBRIGADO.webp" alt="Obrigado" /><span data-i18n="s_obg">Obrigado(a)</span></div>
-        <div class="show-card"><img src="assets/signs-2d/AJUDA.webp" alt="Ajuda" /><span data-i18n="s_ajuda">Ajuda / Ajudar</span></div>
-        <div class="show-card"><img src="assets/signs-2d/ENTENDI.webp" alt="Entendi" /><span data-i18n="s_entendi">Entendi!</span></div>
+        <div class="show-card"><img src="assets/signs-2d/OI.webp?v=<?php echo $v; ?>" alt="Oi / Olá" /><span data-i18n="s_oi">Oi / Olá</span></div>
+        <div class="show-card"><img src="assets/signs-2d/CASA.webp?v=<?php echo $v; ?>" alt="Casa" /><span data-i18n="s_casa">Casa</span></div>
+        <div class="show-card"><img src="assets/signs-2d/AMOR.webp?v=<?php echo $v; ?>" alt="Amor" /><span data-i18n="s_amor">Amor / Amar</span></div>
+        <div class="show-card"><img src="assets/signs-2d/OBRIGADO.webp?v=<?php echo $v; ?>" alt="Obrigado" /><span data-i18n="s_obg">Obrigado(a)</span></div>
+        <div class="show-card"><img src="assets/signs-2d/AJUDA.webp?v=<?php echo $v; ?>" alt="Ajuda" /><span data-i18n="s_ajuda">Ajuda / Ajudar</span></div>
+        <div class="show-card"><img src="assets/signs-2d/ENTENDI.webp?v=<?php echo $v; ?>" alt="Entendi" /><span data-i18n="s_entendi">Entendi!</span></div>
+      </div>
+    </section>
+
+    <section id="bia" class="sec">
+      <div class="bia-grid">
+        <div class="bia-stage">
+          <div class="bia-portrait">
+            <img src="assets/signs-2d/OI.webp?v=<?php echo $v; ?>" alt="Bia — Instrutora de Libras" />
+            <span class="bia-badge" data-i18n="bia_badge">✨ Bia • Instrutora Oficial do Libras Fácil</span>
+          </div>
+          <div class="bia-mini-row">
+            <div class="bia-mini"><img src="assets/signs-2d/OBRIGADO.webp?v=<?php echo $v; ?>" alt="Obrigado com Bia" /><span data-i18n="bia_m1">Gratidão</span></div>
+            <div class="bia-mini"><img src="assets/signs-2d/DESCULPA.webp?v=<?php echo $v; ?>" alt="Desculpa com Bia" /><span data-i18n="bia_m2">Empatia</span></div>
+            <div class="bia-mini"><img src="assets/signs-2d/ENTENDI.webp?v=<?php echo $v; ?>" alt="Entendi com Bia" /><span data-i18n="bia_m3">Clareza</span></div>
+          </div>
+        </div>
+        <div class="bia-copy">
+          <span class="eyebrow" data-i18n="bia_eyebrow">👩‍🏫 Didática Visual Pensada para Pessoas Reais</span>
+          <h2 data-i18n="bia_title">Conheça a Bia, sua instrutora visual de Libras</h2>
+          <p data-i18n="bia_desc">Em vez de robôs 3D frios e dedos difíceis de enxergar, a Bia guia você por todos os 75 sinais com postura natural, mãos limpas de alto contraste e expressões faciais que realmente comunicam.</p>
+          <div class="bia-points">
+            <div class="bia-point">
+              <strong data-i18n="bia_p1_t">😊 Expressões faciais gramaticais</strong>
+              <span data-i18n="bia_p1_d">Na Libras, o rosto faz parte da gramática. A Bia mostra exatamente como unir olhar, sobrancelhas e sorriso em pedidos, perguntas e emoções.</span>
+            </div>
+            <div class="bia-point">
+              <strong data-i18n="bia_p2_t">🖐️ Dedos nítidos + setas de movimento</strong>
+              <span data-i18n="bia_p2_d">Cada ilustração destaca a posição exata dos dedos e a direção do gesto para crianças, famílias e iniciantes aprenderem sem dúvida.</span>
+            </div>
+            <div class="bia-point">
+              <strong data-i18n="bia_p3_t">✋ 100% inclusiva: Destro e Canhoto</strong>
+              <span data-i18n="bia_p3_d">Com 1 toque no topo do app, a Bia espelha todos os 75 sinais, o Soletrador de Nomes e as cartilhas A4 para quem sinaliza com a mão esquerda.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ia-local" class="sec">
+      <div class="sec-head">
+        <span class="eyebrow" data-i18n="ai_eyebrow">🤖 Visão Computacional MediaPipe • Zero Nuvem</span>
+        <h2 data-i18n="ai_title">Inteligência Artificial 100% Local na Webcam</h2>
+        <p data-i18n="ai_sub">Sua câmera nunca sai do seu dispositivo. O navegador analisa seus movimentos em tempo real e orienta dedo por dedo com privacidade absoluta.</p>
+      </div>
+      <div class="ai-flow">
+        <span class="ai-step" data-i18n="ai_s1">📷 Sua Câmera</span>
+        <span class="ai-arrow">➔</span>
+        <span class="ai-step hi" data-i18n="ai_s2">🧠 IA MediaPipe no Navegador</span>
+        <span class="ai-arrow">➔</span>
+        <span class="ai-step" data-i18n="ai_s3">✨ Correção Dedo a Dedo</span>
+        <span class="ai-arrow">➔</span>
+        <span class="ai-step hi" data-i18n="ai_s4">🔒 0 Bytes na Nuvem</span>
+      </div>
+      <div class="grid-4">
+        <div class="feat-card">
+          <h3 data-i18n="ai_c1_t">🖐️ 21 Pontos da Mão</h3>
+          <p data-i18n="ai_c1_d">O MediaPipe Hands mapeia cada articulação dos dedos via WebAssembly em tempo real, validando extensão, dobra e pinça.</p>
+        </div>
+        <div class="feat-card">
+          <h3 data-i18n="ai_c2_t">😊 Leitura Facial</h3>
+          <p data-i18n="ai_c2_d">O Face Landmarker reconhece expressões não manuais essenciais na Libras (afirmação, pergunta, negação e empatia).</p>
+        </div>
+        <div class="feat-card">
+          <h3 data-i18n="ai_c3_t">🎯 Feedback &amp; Movimento</h3>
+          <p data-i18n="ai_c3_d">Aponta na hora o que está certo, qual dedo ajustar e valida trajetórias dinâmicas (H, J, K, X, Z, Ç e sinais com movimento).</p>
+        </div>
+        <div class="feat-card">
+          <h3 data-i18n="ai_c4_t">🔒 Privacidade Absoluta</h3>
+          <p data-i18n="ai_c4_d">Nenhum frame da sua câmera sai do aparelho. Sem servidor externo, sem fila, sem latência e funciona até offline no PWA.</p>
+        </div>
       </div>
     </section>
 
@@ -361,13 +485,40 @@ $v = max(
       const T = {
         pt: {
           nav_open: '🚀 Abrir App Grátis',
-          eyebrow: '🤟 100% Gratuito • Sem Cadastro • IA Local no Navegador',
-          hero_title: 'Aprenda <span>Libras de verdade</span> com clareza visual e privacidade total',
-          hero_sub: 'Esqueça bonecos 3D confusos ou apps cheios de anúncios e assinaturas. O Libras Fácil traz 75 ilustrações didáticas de alta nitidez, correção dedo a dedo na webcam sem enviar nenhum vídeo para servidores, Soletrador de Nomes e Cartilhas A4 prontas para imprimir.',
+          eyebrow: '🤟 100% Gratuito • Com a Bia & IA Local no Navegador',
+          hero_title: 'Aprenda <span>Libras de verdade</span> com a Bia e IA local na sua webcam',
+          hero_sub: 'Esqueça bonecos 3D confusos ou apps cheios de anúncios e assinaturas. A instrutora visual Bia ensina 75 sinais com expressões reais e alta nitidez, enquanto a nossa IA MediaPipe corrige seus dedos em tempo real direto no navegador — sem enviar nenhum vídeo para servidores.',
           cta_main: '🚀 Começar Agora — É Grátis',
+          cta_ai: '🤖 Como funciona a IA',
           cta_cmp: '⚡ Ver Comparativo',
           t1: '🔒 Zero envio de vídeo', t2: '💸 100% Gratuito & Sem Ads', t3: '📱 PWA Offline (3,8 MB)', t4: '✋ Destro & Canhoto',
           s_oi: 'Oi / Olá', s_casa: 'Casa', s_amor: 'Amor / Amar', s_obg: 'Obrigado(a)', s_ajuda: 'Ajuda / Ajudar', s_entendi: 'Entendi!',
+          bia_badge: '✨ Bia • Instrutora Oficial do Libras Fácil',
+          bia_m1: 'Gratidão', bia_m2: 'Empatia', bia_m3: 'Clareza',
+          bia_eyebrow: '👩‍🏫 Didática Visual Pensada para Pessoas Reais',
+          bia_title: 'Conheça a Bia, sua instrutora visual de Libras',
+          bia_desc: 'Em vez de robôs 3D frios e dedos difíceis de enxergar, a Bia guia você por todos os 75 sinais com postura natural, mãos limpas de alto contraste e expressões faciais que realmente comunicam.',
+          bia_p1_t: '😊 Expressões faciais gramaticais',
+          bia_p1_d: 'Na Libras, o rosto faz parte da gramática. A Bia mostra exatamente como unir olhar, sobrancelhas e sorriso em pedidos, perguntas e emoções.',
+          bia_p2_t: '🖐️ Dedos nítidos + setas de movimento',
+          bia_p2_d: 'Cada ilustração destaca a posição exata dos dedos e a direção do gesto para crianças, famílias e iniciantes aprenderem sem dúvida.',
+          bia_p3_t: '✋ 100% inclusiva: Destro e Canhoto',
+          bia_p3_d: 'Com 1 toque no topo do app, a Bia espelha todos os 75 sinais, o Soletrador de Nomes e as cartilhas A4 para quem sinaliza com a mão esquerda.',
+          ai_eyebrow: '🤖 Visão Computacional MediaPipe • Zero Nuvem',
+          ai_title: 'Inteligência Artificial 100% Local na Webcam',
+          ai_sub: 'Sua câmera nunca sai do seu dispositivo. O navegador analisa seus movimentos em tempo real e orienta dedo por dedo com privacidade absoluta.',
+          ai_s1: '📷 Sua Câmera',
+          ai_s2: '🧠 IA MediaPipe no Navegador',
+          ai_s3: '✨ Correção Dedo a Dedo',
+          ai_s4: '🔒 0 Bytes na Nuvem',
+          ai_c1_t: '🖐️ 21 Pontos da Mão',
+          ai_c1_d: 'O MediaPipe Hands mapeia cada articulação dos dedos via WebAssembly em tempo real, validando extensão, dobra e pinça.',
+          ai_c2_t: '😊 Leitura Facial',
+          ai_c2_d: 'O Face Landmarker reconhece expressões não manuais essenciais na Libras (afirmação, pergunta, negação e empatia).',
+          ai_c3_t: '🎯 Feedback & Movimento',
+          ai_c3_d: 'Aponta na hora o que está certo, qual dedo ajustar e valida trajetórias dinâmicas (H, J, K, X, Z, Ç e sinais com movimento).',
+          ai_c4_t: '🔒 Privacidade Absoluta',
+          ai_c4_d: 'Nenhum frame da sua câmera sai do aparelho. Sem servidor externo, sem fila, sem latência e funciona até offline no PWA.',
           cmp_title: 'Por que o Libras Fácil supera os apps comuns?',
           cmp_sub: 'Compare lado a lado antes de escolher onde estudar ou ensinar Libras.',
           c_crit: 'Recurso', c_trad: 'Apps Tradicionais / Avatares 3D',
@@ -402,13 +553,40 @@ $v = max(
         },
         en: {
           nav_open: '🚀 Open Free App',
-          eyebrow: '🤟 100% Free • No Sign-Up • On-Device Browser AI',
-          hero_title: 'Learn <span>Brazilian Sign Language</span> with crystal-clear visuals &amp; total privacy',
-          hero_sub: 'Skip stiff 3D avatars and ad-heavy subscriptions. Libras Fácil delivers 75 high-clarity didactic illustrations, 100% local MediaPipe webcam finger coaching, a Name Speller with PNG export, and printable A4 sheets.',
+          eyebrow: '🤟 100% Free • With Bia & On-Device Browser AI',
+          hero_title: 'Learn <span>Brazilian Sign Language</span> with Bia &amp; local webcam AI',
+          hero_sub: 'Skip stiff 3D avatars and ad-heavy subscriptions. Visual instructor Bia teaches 75 high-clarity signs with real expressions, while our local MediaPipe AI coaches your fingers in real time right inside your browser — with zero video uploads.',
           cta_main: '🚀 Start Learning Free',
+          cta_ai: '🤖 How the AI Works',
           cta_cmp: '⚡ See Comparison',
           t1: '🔒 Zero video uploads', t2: '💸 100% Free & Ad-Free', t3: '📱 Offline PWA (3.8 MB)', t4: '✋ Right & Left-Handed',
           s_oi: 'Hi / Hello', s_casa: 'Home', s_amor: 'Love', s_obg: 'Thank you', s_ajuda: 'Help', s_entendi: 'Got it!',
+          bia_badge: '✨ Bia • Official Libras Fácil Instructor',
+          bia_m1: 'Gratitude', bia_m2: 'Empathy', bia_m3: 'Clarity',
+          bia_eyebrow: '👩‍🏫 Visual Pedagogy Built for Real People',
+          bia_title: 'Meet Bia, your visual Libras instructor',
+          bia_desc: 'Instead of cold 3D bots with hard-to-read fingers, Bia guides you through all 75 signs with natural posture, crisp high-contrast hands, and expressive facial grammar.',
+          bia_p1_t: '😊 Grammatical facial expressions',
+          bia_p1_d: 'In Libras, facial expressions are part of grammar. Bia clearly demonstrates eye gaze, eyebrows, and warmth across questions, requests, and feelings.',
+          bia_p2_t: '🖐️ Crisp fingers + motion arrows',
+          bia_p2_d: 'Every illustration highlights exact finger shapes and gesture direction so kids, families, and beginners learn without guesswork.',
+          bia_p3_t: '✋ 100% inclusive: Right & Left-Handed',
+          bia_p3_d: 'With one tap at the top, Bia mirrors all 75 signs, the Name Speller, and printable A4 sheets for left-handed signers.',
+          ai_eyebrow: '🤖 MediaPipe Computer Vision • Zero Cloud',
+          ai_title: '100% On-Device Webcam Artificial Intelligence',
+          ai_sub: 'Your camera never leaves your device. Your browser analyzes hand poses in real time and guides you finger by finger with complete privacy.',
+          ai_s1: '📷 Your Camera',
+          ai_s2: '🧠 Browser MediaPipe AI',
+          ai_s3: '✨ Finger-by-Finger Coaching',
+          ai_s4: '🔒 0 Bytes in the Cloud',
+          ai_c1_t: '🖐️ 21 Hand Landmarks',
+          ai_c1_d: 'MediaPipe Hands maps every finger joint via WebAssembly in real time, checking extension, curl, and pinch accuracy.',
+          ai_c2_t: '😊 Facial Expression Tracking',
+          ai_c2_d: 'Face Landmarker detects non-manual expressions essential to Libras (affirmation, question, negation, and empathy).',
+          ai_c3_t: '🎯 Instant & Motion Feedback',
+          ai_c3_d: 'Highlights what is right, which finger to adjust, and validates dynamic trajectories (H, J, K, X, Z, Ç, and motion signs).',
+          ai_c4_t: '🔒 Absolute Edge Privacy',
+          ai_c4_d: 'Not a single frame leaves your device. No external servers, no queue, zero upload lag, and works offline in the PWA.',
           cmp_title: 'Why Libras Fácil stands out',
           cmp_sub: 'Compare side by side before choosing where to learn or teach Libras.',
           c_crit: 'Feature', c_trad: 'Typical Apps / 3D Avatars',
