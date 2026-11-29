@@ -5,7 +5,6 @@
 (function (root) {
   'use strict';
 
-  let signs2DManifest = null;
   const signs2DImages = {};
   const listeners = new Set();
 
@@ -15,29 +14,29 @@
     });
   }
 
-  if (typeof fetch === 'function') {
-    fetch('assets/signs-2d/manifest.json')
-      .then((r) => (r.ok ? r.json() : null))
-      .then((m) => {
-        if (m && typeof m === 'object') {
-          signs2DManifest = m;
-          notifyAll();
-        }
-      })
-      .catch(() => {});
+  function signImgUrl(signId) {
+    return 'assets/signs-2d/' + (signId === 'Ç' ? 'CEDILHA' : signId) + '.webp';
   }
 
   function get2DImage(signId) {
-    if (!signs2DManifest || !signId || !signs2DManifest[signId]) return null;
+    if (!signId) return null;
     if (!signs2DImages[signId]) {
       const img = new Image();
       img.onload = notifyAll;
       img.onerror = notifyAll;
-      img.src = 'assets/signs-2d/' + signs2DManifest[signId];
+      img.src = signImgUrl(signId);
       signs2DImages[signId] = img;
     }
     return signs2DImages[signId];
   }
+
+  function preloadSigns(ids) {
+    if (!Array.isArray(ids)) return;
+    ids.forEach((id) => { if (id) get2DImage(id); });
+  }
+
+  // Preload initial sign immediately so frame 1 paints without delay
+  get2DImage('A');
 
   class SignRenderer {
     constructor(canvas) {
@@ -46,6 +45,7 @@
       this.sign = null;
       this.handedness = 'right';
       this.zoom = 1.0;
+      this.lastLoadedImg = null;
       this._onUpdate = () => this.draw();
       listeners.add(this._onUpdate);
       this.bindEvents();
@@ -85,7 +85,7 @@
     }
 
     has2D(signId) {
-      return !!(signs2DManifest && signId && signs2DManifest[signId]);
+      return !!signId;
     }
 
     // Compatibility no-ops
@@ -122,36 +122,39 @@
       ctx.restore();
     }
 
-    drawPlaceholder(ctx, cw, ch) {
-      const sign = this.sign;
-      ctx.fillStyle = '#99f6e4';
-      ctx.font = '48px system-ui, sans-serif';
-      ctx.textAlign = 'center';
-      ctx.textBaseline = 'middle';
-      ctx.fillText(sign.emoji || '🤟', cw / 2, ch * 0.36);
+    drawImageFitted(ctx, img, cw, ch, alpha) {
+      const baseScale = Math.min(cw / img.naturalWidth, ch / img.naturalHeight);
+      const scale = baseScale * this.zoom;
+      const dw = img.naturalWidth * scale;
+      const dh = img.naturalHeight * scale;
+      const dx = (cw - dw) / 2;
+      const dy = (ch - dh) / 2;
 
-      ctx.fillStyle = '#e6f4f9';
-      ctx.font = 'bold 18px system-ui, sans-serif';
-      ctx.fillText(sign.label || sign.id || '', cw / 2, ch * 0.52);
-
-      const hs = sign.params && sign.params.handshapePt ? sign.params.handshapePt : '';
-      if (hs) {
-        ctx.fillStyle = 'rgba(204, 251, 241, 0.78)';
-        ctx.font = '13px system-ui, sans-serif';
-        ctx.fillText(hs.slice(0, 56), cw / 2, ch * 0.62);
+      ctx.save();
+      ctx.globalAlpha = alpha;
+      if (this.handedness === 'left') {
+        ctx.translate(cw, 0);
+        ctx.scale(-1, 1);
       }
+      ctx.imageSmoothingEnabled = true;
+      ctx.imageSmoothingQuality = 'high';
+      ctx.drawImage(img, dx, dy, dw, dh);
+      ctx.restore();
 
-      ctx.fillStyle = 'rgba(20, 184, 166, 0.18)';
-      ctx.strokeStyle = 'rgba(45, 212, 191, 0.55)';
-      ctx.lineWidth = 1;
-      ctx.beginPath();
-      ctx.roundRect(cw / 2 - 86, ch * 0.72, 172, 28, 999);
-      ctx.fill();
-      ctx.stroke();
+      if (dx > 2) {
+        const fadeW = Math.min(28, dw * 0.12);
+        const gL = ctx.createLinearGradient(dx, 0, dx + fadeW, 0);
+        gL.addColorStop(0, '#071b26');
+        gL.addColorStop(1, 'rgba(7, 27, 38, 0)');
+        ctx.fillStyle = gL;
+        ctx.fillRect(dx, Math.max(0, dy), fadeW, Math.min(ch, dh));
 
-      ctx.fillStyle = '#5eead4';
-      ctx.font = 'bold 11px system-ui, sans-serif';
-      ctx.fillText('🖼️ Ilustração em breve', cw / 2, ch * 0.72 + 14);
+        const gR = ctx.createLinearGradient(dx + dw - fadeW, 0, dx + dw, 0);
+        gR.addColorStop(0, 'rgba(7, 27, 38, 0)');
+        gR.addColorStop(1, '#071b26');
+        ctx.fillStyle = gR;
+        ctx.fillRect(dx + dw - fadeW, Math.max(0, dy), fadeW, Math.min(ch, dh));
+      }
     }
 
     draw() {
@@ -160,7 +163,8 @@
       if (!canvas || !ctx) return;
 
       const dpr = Math.min(2, window.devicePixelRatio || 1);
-      const cw = canvas.clientWidth || 420;
+      const parentW = canvas.parentElement ? canvas.parentElement.clientWidth : 0;
+      const cw = Math.max(180, parentW || canvas.clientWidth || 340);
       const ch = canvas.clientHeight || 400;
       if (canvas.width !== Math.round(cw * dpr) || canvas.height !== Math.round(ch * dpr)) {
         canvas.width = Math.round(cw * dpr);
@@ -180,39 +184,17 @@
 
       const img = get2DImage(this.sign.id);
       if (img && img.complete && img.naturalWidth > 0) {
-        const baseScale = Math.min(cw / img.naturalWidth, ch / img.naturalHeight);
-        const scale = baseScale * this.zoom;
-        const dw = img.naturalWidth * scale;
-        const dh = img.naturalHeight * scale;
-        const dx = (cw - dw) / 2;
-        const dy = (ch - dh) / 2;
-
-        ctx.save();
-        if (this.handedness === 'left') {
-          ctx.translate(cw, 0);
-          ctx.scale(-1, 1);
-        }
-        ctx.imageSmoothingEnabled = true;
-        ctx.imageSmoothingQuality = 'high';
-        ctx.drawImage(img, dx, dy, dw, dh);
-        ctx.restore();
-
-        if (dx > 2) {
-          const fadeW = Math.min(28, dw * 0.12);
-          const gL = ctx.createLinearGradient(dx, 0, dx + fadeW, 0);
-          gL.addColorStop(0, '#071b26');
-          gL.addColorStop(1, 'rgba(7, 27, 38, 0)');
-          ctx.fillStyle = gL;
-          ctx.fillRect(dx, Math.max(0, dy), fadeW, Math.min(ch, dh));
-
-          const gR = ctx.createLinearGradient(dx + dw - fadeW, 0, dx + dw, 0);
-          gR.addColorStop(0, 'rgba(7, 27, 38, 0)');
-          gR.addColorStop(1, '#071b26');
-          ctx.fillStyle = gR;
-          ctx.fillRect(dx + dw - fadeW, Math.max(0, dy), fadeW, Math.min(ch, dh));
-        }
+        this.lastLoadedImg = img;
+        this.drawImageFitted(ctx, img, cw, ch, 1);
+      } else if (this.lastLoadedImg && this.lastLoadedImg.complete && this.lastLoadedImg.naturalWidth > 0) {
+        // Keep previous frame softly dimmed for ~40ms while decoding next image (zero emoji flash)
+        this.drawImageFitted(ctx, this.lastLoadedImg, cw, ch, 0.45);
       } else {
-        this.drawPlaceholder(ctx, cw, ch);
+        // Minimal clean loading bar on very first paint
+        ctx.fillStyle = 'rgba(45, 212, 191, 0.16)';
+        ctx.fillRect(cw * 0.3, ch * 0.5 - 2, cw * 0.4, 4);
+        ctx.fillStyle = '#2dd4bf';
+        ctx.fillRect(cw * 0.3, ch * 0.5 - 2, cw * 0.18, 4);
       }
 
       const face = this.sign.pose ? this.sign.pose.face : this.sign.face;
@@ -221,5 +203,6 @@
     }
   }
 
+  SignRenderer.preloadSigns = preloadSigns;
   root.LibrasSignRenderer = SignRenderer;
 })(typeof window !== 'undefined' ? window : globalThis);

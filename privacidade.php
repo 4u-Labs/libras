@@ -9,7 +9,8 @@ header("Expires: 0");
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Política de Privacidade &amp; LGPD — Libras Fácil | 4u-Labs</title>
-  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
   <style>
     * { box-sizing: border-box; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
     body { margin: 0; background: #071118; color: #e2f1f8; min-height: 100vh; display: flex; flex-direction: column; }

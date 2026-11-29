@@ -71,6 +71,7 @@
       l2_title: '🔄 Modo Bilíngue: Libras ➔ Português (L2)',
       l2_desc: 'Pratique associar o sinal em Libras à palavra ou frase escrita em Português.',
       l2_next: 'Próximo Exercício',
+      about_link: 'Sobre',
       privacy_link: 'Privacidade',
       terms_link: 'Termos',
       support_link: 'Suporte',
@@ -152,6 +153,7 @@
       l2_title: '🔄 Bilingual Mode: Libras ➔ Portuguese (L2)',
       l2_desc: 'Practice matching Libras signs to written Portuguese words and phrases.',
       l2_next: 'Next Exercise',
+      about_link: 'About',
       privacy_link: 'Privacy',
       terms_link: 'Terms',
       support_link: 'Support',
@@ -311,6 +313,16 @@
 
     demoRenderer.setHandedness(prog.handedness);
     demoRenderer.setSign(sign);
+    if (Renderer.preloadSigns) {
+      const list = getTrailSigns();
+      const idx = list.findIndex((s) => s.id === sign.id);
+      if (idx >= 0) {
+        Renderer.preloadSigns([
+          list[(idx + 1) % list.length]?.id,
+          list[(idx + 2) % list.length]?.id
+        ]);
+      }
+    }
     vision.setConfig({ sign, handedness: prog.handedness });
     renderSignStrip();
     buildNoCamQuiz();

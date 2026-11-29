@@ -22,8 +22,9 @@ $v = max(
   <title>Libras Fácil — Tutor Interativo &amp; Ponte em Libras | 4u-Labs</title>
   <meta name="description" content="Aprenda e pratique Libras com ilustrações didáticas em Libras e IA 100% local na webcam, correção dedo a dedo, Kit de Boas-Vindas e Modo Português L2 | 4u-Labs." />
   <link rel="canonical" href="https://4u.ia.br/app/libras/" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico?v=<?php echo $v; ?>" />
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=<?php echo $v; ?>" />
-  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png?v=<?php echo $v; ?>" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png?v=<?php echo $v; ?>" />
   <link rel="apple-touch-icon" sizes="192x192" href="icon-192.png?v=<?php echo $v; ?>" />
   <link rel="manifest" href="manifest.json?v=<?php echo $v; ?>" />
   <meta name="theme-color" content="#0b1922" />
@@ -39,7 +40,6 @@ $v = max(
   <!-- Topbar -->
   <header class="topbar">
     <div class="brand-group">
-      <img src="/logo.webp" alt="4u-Labs" class="brand-logo" onerror="this.style.display='none'" />
       <img src="icon-192.png?v=<?php echo $v; ?>" alt="Libras Fácil" class="app-icon-mini" />
       <span class="brand-name">Libras Fácil</span>
       <span class="xp-pill" id="xp-pill">⭐ <strong id="xp-val">0</strong> XP • 🔥 <strong id="streak-val">1</strong></span>
@@ -284,6 +284,7 @@ $v = max(
   <!-- Footer -->
   <footer class="site-footer">
     <div class="footer-links">
+      <a href="landing.php" data-i18n="about_link">Sobre</a>
       <a href="privacidade.php" data-i18n="privacy_link">Privacidade</a>
       <a href="termos.php" data-i18n="terms_link">Termos</a>
       <a href="suporte.php" data-i18n="support_link">Suporte</a>

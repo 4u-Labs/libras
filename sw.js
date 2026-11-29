@@ -2,10 +2,11 @@
  * Copyright (C) 2026 Fabiano Braga // 4u-Labs (4u.ia.br)
  * Licensed under GNU AGPL-3.0
  */
-const CACHE_NAME = 'librasfacil-4ulabs-v6';
+const CACHE_NAME = 'librasfacil-4ulabs-v8';
 const OFFLINE_ASSETS = [
   './',
   './index.php',
+  './landing.php',
   './style.css',
   './curriculum.js',
   './sign-renderer.js',
@@ -14,6 +15,8 @@ const OFFLINE_ASSETS = [
   './app.js',
   './assets/signs-2d/manifest.json',
   './manifest.json',
+  './favicon.ico',
+  './favicon-16x16.png',
   './favicon-32x32.png',
   './icon.webp',
   './icon-192.png',
