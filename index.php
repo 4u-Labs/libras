@@ -78,9 +78,28 @@ $v = max(
   <main class="main-wrap">
     <!-- TAB 1: APRENDER -->
     <section id="panel-learn" class="tab-panel active">
-      <div id="trails-grid" class="trails-grid"></div>
+      <div id="trails-showcase" class="trails-showcase">
+        <div class="trails-header">
+          <div class="trails-heading">
+            <span class="trails-pill" data-i18n="trails_badge">✨ 36 Categorias • 381 Sinais</span>
+            <span class="trails-hint" data-i18n="trails_hint">Escolha um tema e explore Libras com a Bia</span>
+          </div>
+          <div class="trails-controls">
+            <button type="button" id="btn-trails-prev" class="scroll-arrow" aria-label="Anterior">‹</button>
+            <button type="button" id="btn-trails-next" class="scroll-arrow" aria-label="Próximo">›</button>
+            <button type="button" id="btn-toggle-all-trails" class="mini-btn trails-all-btn">📂 <span data-i18n="trails_all">Ver Todas (36)</span></button>
+          </div>
+        </div>
+        <div class="carousel-fade-wrap">
+          <div id="trails-grid" class="trails-grid"></div>
+        </div>
+      </div>
 
-      <div id="signs-strip" class="signs-strip"></div>
+      <div class="signs-bar-wrap">
+        <button type="button" id="btn-signs-prev" class="scroll-arrow scroll-arrow-sm" aria-label="Sinais anteriores">‹</button>
+        <div id="signs-strip" class="signs-strip"></div>
+        <button type="button" id="btn-signs-next" class="scroll-arrow scroll-arrow-sm" aria-label="Próximos sinais">›</button>
+      </div>
 
       <div class="studio-grid">
         <!-- Left: Articulated Hand & Face Demonstrator -->

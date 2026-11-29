@@ -68,6 +68,10 @@
       grammar_title: '🧩 Português vs. Gramática da Libras',
       grammar_desc: 'Veja por que Libras não é "Português sinalizado" — tempo e tópico vêm primeiro.',
       dict_title: '📖 Dicionário Visual (381 Sinais)',
+      trails_badge: '✨ 36 Categorias • 381 Sinais',
+      trails_hint: 'Escolha um tema e explore Libras com a Bia',
+      trails_all: 'Ver Todas (36)',
+      trails_collapse: 'Recolher',
       l2_title: '🔄 Modo Bilíngue: Libras ➔ Português (L2)',
       l2_desc: 'Pratique associar o sinal em Libras à palavra ou frase escrita em Português.',
       l2_next: 'Próximo Exercício',
@@ -150,6 +154,10 @@
       grammar_title: '🧩 Portuguese vs. Libras Grammar',
       grammar_desc: 'See why Libras is not "signed Portuguese" — time and topic come first.',
       dict_title: '📖 Visual Dictionary (381 Signs)',
+      trails_badge: '✨ 36 Categories • 381 Signs',
+      trails_hint: 'Pick a topic and explore Libras with Bia',
+      trails_all: 'View All (36)',
+      trails_collapse: 'Collapse',
       l2_title: '🔄 Bilingual Mode: Libras ➔ Portuguese (L2)',
       l2_desc: 'Practice matching Libras signs to written Portuguese words and phrases.',
       l2_next: 'Next Exercise',
@@ -257,26 +265,91 @@
   }
 
   function renderTrails() {
+    const showcase = document.getElementById('trails-showcase');
     const grid = document.getElementById('trails-grid');
+    if (showcase) showcase.hidden = !!customKit;
     grid.hidden = !!customKit;
     grid.innerHTML = C.TRAILS.map((t) => {
       const title = lang === 'en' ? t.titleEn : t.titlePt;
       const desc = lang === 'en' ? t.descEn : t.descPt;
       const active = t.id === currentTrailId ? 'active' : '';
-      return `<button type="button" class="trail-card ${active}" data-trail="${t.id}">
-        <div class="trail-card-top"><span>${t.icon}</span><span>${title}</span></div>
+      const count = C.SIGNS.filter((s) => s.trail === t.id).length;
+      return `<button type="button" class="trail-card ${active}" data-trail="${t.id}" style="--trail-accent:${t.color || '#14b8a6'}">
+        <div class="trail-card-top">
+          <span class="trail-card-name"><span>${t.icon}</span><span>${title}</span></span>
+          <span class="trail-count-badge">${count}</span>
+        </div>
         <div class="trail-card-desc">${desc}</div>
       </button>`;
     }).join('');
     grid.querySelectorAll('.trail-card').forEach((btn) => {
       btn.addEventListener('click', () => {
         currentTrailId = btn.dataset.trail;
+        if (grid.classList.contains('expanded')) {
+          grid.classList.remove('expanded');
+          const fadeWrap = grid.closest('.carousel-fade-wrap');
+          if (fadeWrap) fadeWrap.classList.remove('expanded');
+          const allLbl = document.querySelector('#btn-toggle-all-trails [data-i18n]');
+          if (allLbl) allLbl.textContent = (I18N[lang] || I18N.pt).trails_all;
+        }
         const list = getTrailSigns();
         if (list.length) selectSign(list[0]);
         renderTrails();
+        requestAnimationFrame(() => {
+          const activeBtn = grid.querySelector('.trail-card.active');
+          if (activeBtn) activeBtn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+        });
       });
     });
   }
+
+  // Smooth horizontal arrows, wheel-to-scroll & "Ver Todas" toggle for trails/signs
+  (function bindTrailCarouselControls() {
+    const grid = document.getElementById('trails-grid');
+    const strip = document.getElementById('signs-strip');
+    const btnPrev = document.getElementById('btn-trails-prev');
+    const btnNext = document.getElementById('btn-trails-next');
+    const btnAll = document.getElementById('btn-toggle-all-trails');
+    const btnSignPrev = document.getElementById('btn-signs-prev');
+    const btnSignNext = document.getElementById('btn-signs-next');
+
+    if (btnPrev && grid) btnPrev.addEventListener('click', () => grid.scrollBy({ left: -520, behavior: 'smooth' }));
+    if (btnNext && grid) btnNext.addEventListener('click', () => grid.scrollBy({ left: 520, behavior: 'smooth' }));
+    if (btnSignPrev && strip) btnSignPrev.addEventListener('click', () => strip.scrollBy({ left: -360, behavior: 'smooth' }));
+    if (btnSignNext && strip) btnSignNext.addEventListener('click', () => strip.scrollBy({ left: 360, behavior: 'smooth' }));
+
+    if (btnAll && grid) {
+      btnAll.addEventListener('click', () => {
+        const exp = grid.classList.toggle('expanded');
+        const fadeWrap = grid.closest('.carousel-fade-wrap');
+        if (fadeWrap) fadeWrap.classList.toggle('expanded', exp);
+        const span = btnAll.querySelector('[data-i18n]');
+        if (span) {
+          const dict = I18N[lang] || I18N.pt;
+          span.textContent = exp ? dict.trails_collapse : dict.trails_all;
+        }
+      });
+    }
+
+    if (grid) {
+      grid.addEventListener('wheel', (e) => {
+        if (grid.classList.contains('expanded') || grid.scrollWidth <= grid.clientWidth) return;
+        if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+          e.preventDefault();
+          grid.scrollLeft += e.deltaY;
+        }
+      }, { passive: false });
+    }
+    if (strip) {
+      strip.addEventListener('wheel', (e) => {
+        if (strip.scrollWidth <= strip.clientWidth) return;
+        if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+          e.preventDefault();
+          strip.scrollLeft += e.deltaY;
+        }
+      }, { passive: false });
+    }
+  })();
 
   function renderSignStrip() {
     const strip = document.getElementById('signs-strip');

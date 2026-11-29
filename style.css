@@ -187,45 +187,165 @@ canvas { max-width: 100%; }
 
 .muted { color: var(--muted); font-size: 0.9rem; margin-top: 4px; }
 
-/* Trails Strip */
+/* Trails Showcase & Sleek Carousel */
+.trails-showcase {
+  background: linear-gradient(145deg, rgba(16, 42, 56, 0.92), rgba(7, 25, 35, 0.94));
+  border: 1px solid rgba(45, 212, 191, 0.35);
+  border-radius: 16px;
+  padding: 12px 14px 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.32);
+  min-width: 0;
+  max-width: 100%;
+}
+.trails-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+.trails-heading { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; min-width: 0; }
+.trails-pill {
+  background: linear-gradient(135deg, rgba(20, 184, 166, 0.24), rgba(2, 132, 199, 0.24));
+  border: 1px solid rgba(45, 212, 191, 0.55);
+  color: #99f6e4;
+  font-size: 0.78rem;
+  font-weight: 800;
+  padding: 4px 11px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.trails-hint { font-size: 0.8rem; color: var(--muted); }
+.trails-controls { display: flex; align-items: center; gap: 6px; }
+.scroll-arrow {
+  width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  border: 1px solid rgba(45, 212, 191, 0.4);
+  background: #0a202c;
+  color: var(--teal-bright);
+  font-size: 1.15rem;
+  font-weight: 800;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.scroll-arrow:hover { border-color: var(--teal-bright); background: #103244; }
+.scroll-arrow-sm { width: 28px; height: 28px; font-size: 1.05rem; }
+
+.carousel-fade-wrap { position: relative; min-width: 0; max-width: 100%; }
+.carousel-fade-wrap:not(.expanded)::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 10px;
+  width: 34px;
+  background: linear-gradient(to left, rgba(9, 28, 39, 0.92), rgba(9, 28, 39, 0));
+  pointer-events: none;
+}
+
 .trails-grid {
   display: flex;
-  gap: 8px;
+  gap: 9px;
   overflow-x: auto;
-  padding: 2px 2px 10px;
-  margin-bottom: 10px;
+  padding: 2px 24px 10px 2px;
+  margin-bottom: 0;
   scroll-snap-type: x proximity;
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(45, 212, 191, 0.45) rgba(7, 27, 38, 0.35);
+}
+.trails-grid.expanded {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(185px, 1fr));
+  overflow-x: visible;
+  padding: 4px 4px 6px;
+  max-height: 360px;
+  overflow-y: auto;
 }
 
 .trail-card {
-  flex: 0 0 190px;
+  flex: 0 0 202px;
   scroll-snap-align: start;
-  background: var(--surface);
+  background: #091d28;
   border: 1px solid var(--border);
+  border-top: 3px solid var(--trail-accent, var(--teal));
   border-radius: 12px;
-  padding: 8px 11px;
+  padding: 9px 11px;
   cursor: pointer;
   text-align: left;
   color: var(--text);
-  transition: transform 0.1s ease, border-color 0.15s ease;
+  transition: transform 0.12s ease, border-color 0.15s ease, box-shadow 0.15s ease;
 }
+.trails-grid.expanded .trail-card { flex: unset; width: 100%; }
 .trail-card:hover { transform: translateY(-1px); border-color: var(--teal-bright); }
 .trail-card.active {
-  background: var(--surface-2);
+  background: linear-gradient(155deg, rgba(20, 184, 166, 0.2), #0d2b3b);
   border-color: var(--teal-bright);
-  box-shadow: 0 0 0 1px var(--teal-bright);
+  box-shadow: 0 0 0 1px var(--teal-bright), 0 8px 18px rgba(20, 184, 166, 0.18);
 }
-.trail-card-top { display: flex; align-items: center; gap: 6px; font-weight: 800; font-size: 0.88rem; }
-.trail-card-desc { font-size: 0.74rem; color: var(--muted); margin-top: 4px; line-height: 1.35; }
+.trail-card-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; font-weight: 800; font-size: 0.86rem; }
+.trail-card-name { display: flex; align-items: center; gap: 6px; min-width: 0; }
+.trail-count-badge {
+  font-size: 0.68rem;
+  font-weight: 800;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(45, 212, 191, 0.14);
+  color: var(--teal-bright);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.trail-card-desc {
+  font-size: 0.73rem;
+  color: var(--muted);
+  margin-top: 4px;
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
 
 /* Signs Strip */
+.signs-bar-wrap {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 10px;
+  min-width: 0;
+  max-width: 100%;
+}
 .signs-strip {
+  flex: 1;
+  min-width: 0;
   display: flex;
   gap: 6px;
   overflow-x: auto;
-  padding: 6px 2px 10px;
-  margin-bottom: 10px;
+  padding: 4px 2px 8px;
+  margin-bottom: 0;
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(45, 212, 191, 0.45) rgba(7, 27, 38, 0.35);
 }
+
+.trails-grid::-webkit-scrollbar,
+.signs-strip::-webkit-scrollbar { height: 6px; width: 6px; }
+.trails-grid::-webkit-scrollbar-track,
+.signs-strip::-webkit-scrollbar-track { background: rgba(7, 27, 38, 0.45); border-radius: 999px; }
+.trails-grid::-webkit-scrollbar-thumb,
+.signs-strip::-webkit-scrollbar-thumb { background: rgba(45, 212, 191, 0.42); border-radius: 999px; }
+.trails-grid::-webkit-scrollbar-thumb:hover,
+.signs-strip::-webkit-scrollbar-thumb:hover { background: rgba(45, 212, 191, 0.72); }
+.trails-grid::-webkit-scrollbar-button,
+.signs-strip::-webkit-scrollbar-button { display: none; }
 .sign-chip {
   flex-shrink: 0;
   background: var(--surface);
@@ -614,6 +734,8 @@ canvas { max-width: 100%; }
   .memory-grid { grid-template-columns: repeat(3, 1fr); }
   .mode-tabs { gap: 6px; padding: 0 10px; }
   .tab-btn { flex: 1 1 auto; justify-content: center; font-size: 0.78rem; padding: 8px 10px; }
+  .scroll-arrow { display: none; }
+  .trails-showcase { padding: 10px; }
 }
 
 @media (max-width: 600px) {
