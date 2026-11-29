@@ -50,6 +50,78 @@
       descPt: 'Perguntas, negações e expressões faciais que mudam o sentido.',
       descEn: 'Questions, negations, and facial expressions that shift meaning.',
       color: '#a78bfa'
+    },
+    {
+      id: 'cores',
+      icon: '🎨',
+      titlePt: 'Cores',
+      titleEn: 'Colors',
+      descPt: 'Vermelho, azul, amarelo, verde, preto e branco no dia a dia.',
+      descEn: 'Red, blue, yellow, green, black, and white in everyday use.',
+      color: '#ef4444'
+    },
+    {
+      id: 'semana',
+      icon: '📅',
+      titlePt: 'Dias da Semana',
+      titleEn: 'Days of the Week',
+      descPt: 'Segunda a sexta, domingo e organização da rotina semanal.',
+      descEn: 'Monday through Friday, Sunday, and weekly routine.',
+      color: '#06b6d4'
+    },
+    {
+      id: 'escola',
+      icon: '🏫',
+      titlePt: 'Escola & Estudos',
+      titleEn: 'School & Study',
+      descPt: 'Escola, professor, aluno, livro, caderno e prova.',
+      descEn: 'School, teacher, student, book, notebook, and exam.',
+      color: '#3b82f6'
+    },
+    {
+      id: 'alimentos',
+      icon: '🍽️',
+      titlePt: 'Alimentos & Bebidas',
+      titleEn: 'Food & Drinks',
+      descPt: 'Café, leite, pão, arroz, fruta e suco na mesa.',
+      descEn: 'Coffee, milk, bread, rice, fruit, and juice at the table.',
+      color: '#f97316'
+    },
+    {
+      id: 'paises',
+      icon: '🌎',
+      titlePt: 'Países',
+      titleEn: 'Countries',
+      descPt: 'Brasil, Estados Unidos, Portugal, Argentina, Japão e França.',
+      descEn: 'Brazil, USA, Portugal, Argentina, Japan, and France.',
+      color: '#10b981'
+    },
+    {
+      id: 'estados',
+      icon: '🗺️',
+      titlePt: 'Estados do Brasil',
+      titleEn: 'Brazilian States',
+      descPt: 'São Paulo, Rio de Janeiro, Minas Gerais, Bahia, Paraná e RS.',
+      descEn: 'São Paulo, Rio de Janeiro, Minas Gerais, Bahia, Paraná & RS.',
+      color: '#22c55e'
+    },
+    {
+      id: 'famosos',
+      icon: '⭐',
+      titlePt: 'Personalidades',
+      titleEn: 'Brazilian Icons',
+      descPt: 'Sinais próprios de ícones brasileiros: Pelé, Senna, Silvio, Xuxa, Neymar e Lula.',
+      descEn: 'Name signs of Brazilian icons: Pelé, Senna, Silvio, Xuxa, Neymar & Lula.',
+      color: '#eab308'
+    },
+    {
+      id: 'fe',
+      icon: '🕊️',
+      titlePt: 'Religioso & Fé',
+      titleEn: 'Faith & Peace',
+      descPt: 'Deus, Jesus, Igreja, Orar, Bíblia e Paz com respeito.',
+      descEn: 'God, Jesus, Church, Pray, Bible, and Peace.',
+      color: '#c084fc'
     }
   ];
 
@@ -457,6 +529,262 @@
       f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'forehead', motion: 'shake', face: 'negation',
       hsPt: 'Indicador na testa + expressão de dúvida/negação', hsEn: 'Index at forehead + puzzled/negative face',
       locPt: 'Testa / Têmpora', locEn: 'Forehead / Temple'
+    }),
+
+    // --- TRILHA 6: CORES (6) ---
+    s('VERMELHO', 'cores', 'Vermelho', 'Red', '🟥', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'down',
+      hsPt: 'Indicador tocando o lábio inferior descendo suavemente', hsEn: 'Index touching lower lip moving gently down',
+      locPt: 'Lábio inferior / Queixo', locEn: 'Lower lip / Chin'
+    }),
+    s('AZUL', 'cores', 'Azul', 'Blue', '🟦', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'arc', face: 'happy',
+      hsPt: 'Mão aberta em movimento lateral fluido (A para L)', hsEn: 'Open hand gliding sideways (A to L motion)',
+      movPt: 'Movimento lateral em arco', movEn: 'Sideways arc motion'
+    }),
+    s('AMARELO', 'cores', 'Amarelo', 'Yellow', '🟨', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'face', motion: 'down',
+      hsPt: 'Indicador deslizando suavemente na lateral do nariz', hsEn: 'Index sliding down along side of nose',
+      locPt: 'Lateral do nariz', locEn: 'Side of nose'
+    }),
+    s('VERDE', 'cores', 'Verde', 'Green', '🟩', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'forward', palm: 'in',
+      hsPt: 'Mão direita em V deslizando sobre o dorso da mão esquerda', hsEn: 'Right V-hand sliding over back of left hand',
+      locPt: 'Dorso da mão de apoio', locEn: 'Back of support hand'
+    }),
+    s('PRETO', 'cores', 'Preto', 'Black', '⬛', {
+      f: ['ext', 'curled', 'curled', 'curled', 'curled'], loc: 'forehead', motion: 'circle',
+      hsPt: 'Punho fechado com giro suave na têmpora/testa', hsEn: 'Closed fist rotating gently at temple/forehead',
+      locPt: 'Têmpora / Testa', locEn: 'Temple / Forehead'
+    }),
+    s('BRANCO', 'cores', 'Branco', 'White', '⬜', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'forward', palm: 'in',
+      hsPt: 'Mão aberta deslizando pelo antebraço em direção ao pulso', hsEn: 'Open hand sliding along forearm toward wrist',
+      locPt: 'Antebraço', locEn: 'Forearm'
+    }),
+
+    // --- TRILHA 7: DIAS DA SEMANA (6) ---
+    s('SEGUNDA', 'semana', 'Segunda-feira', 'Monday', '2️⃣', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'forehead', motion: 'tap',
+      hsPt: 'Configuração de 2 vibrando suavemente na têmpora', hsEn: 'Number 2 handshape tapping gently at temple',
+      locPt: 'Têmpora', locEn: 'Temple'
+    }),
+    s('TERCA', 'semana', 'Terça-feira', 'Tuesday', '3️⃣', {
+      f: ['curled', 'ext', 'ext', 'ext', 'curled'], loc: 'forehead', motion: 'tap',
+      hsPt: 'Configuração de 3 vibrando suavemente na têmpora', hsEn: 'Number 3 handshape tapping gently at temple',
+      locPt: 'Têmpora', locEn: 'Temple'
+    }),
+    s('QUARTA', 'semana', 'Quarta-feira', 'Wednesday', '4️⃣', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'tap',
+      hsPt: 'Configuração de 4 vibrando suavemente na têmpora', hsEn: 'Number 4 handshape tapping gently at temple',
+      locPt: 'Têmpora', locEn: 'Temple'
+    }),
+    s('QUINTA', 'semana', 'Quinta-feira', 'Thursday', '5️⃣', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'tap', spread: true,
+      hsPt: 'Mão aberta (5) vibrando suavemente na têmpora', hsEn: 'Open hand (5) tapping gently at temple',
+      locPt: 'Têmpora', locEn: 'Temple'
+    }),
+    s('SEXTA', 'semana', 'Sexta-feira', 'Friday', '📅', {
+      f: ['curled', 'bent', 'curled', 'curled', 'curled'], loc: 'face', motion: 'arc',
+      hsPt: 'Indicador em gancho (X) riscando a lateral da bochecha', hsEn: 'Hooked index (X) brushing along cheek',
+      locPt: 'Bochecha', locEn: 'Cheek'
+    }),
+    s('DOMINGO', 'semana', 'Domingo', 'Sunday', '☀️', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'circle',
+      hsPt: 'Mão em D/C fazendo movimento circular suave à frente', hsEn: 'D/C handshape making gentle circle in front',
+      movPt: 'Movimento circular', movEn: 'Circular motion'
+    }),
+
+    // --- TRILHA 8: ESCOLA & ESTUDOS (6) ---
+    s('ESCOLA', 'escola', 'Escola', 'School', '🏫', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'tap',
+      hsPt: 'Sinal de CASA seguido de palmas alternadas de ESTUDAR', hsEn: 'HOME roof sign followed by STUDY palm taps',
+      locPt: 'Espaço neutro (duas mãos)', locEn: 'Neutral space (two hands)'
+    }),
+    s('PROFESSOR', 'escola', 'Professor(a)', 'Teacher', '👩‍🏫', {
+      f: ['ext', 'ext', 'bent', 'curled', 'curled'], loc: 'forehead', motion: 'forward', face: 'happy',
+      hsPt: 'Mão em P próximo à têmpora movendo-se para frente', hsEn: 'P-hand near temple moving forward',
+      locPt: 'Têmpora', locEn: 'Temple'
+    }),
+    s('ALUNO', 'escola', 'Aluno(a)', 'Student', '🎓', {
+      f: ['ext', 'curled', 'curled', 'curled', 'curled'], loc: 'forehead', motion: 'down',
+      hsPt: 'Mão em A na têmpora seguida de palma descendo ao peito', hsEn: 'A-hand at temple followed by palm down to chest',
+      locPt: 'Têmpora / Peito', locEn: 'Temple / Chest'
+    }),
+    s('LIVRO', 'escola', 'Livro', 'Book', '📖', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'open', face: 'happy', palm: 'up',
+      hsPt: 'Duas palmas unidas abrindo-se como um livro', hsEn: 'Both palms together opening like a book',
+      movPt: 'Abertura bilateral', movEn: 'Bilateral opening'
+    }),
+    s('CADERNO', 'escola', 'Caderno', 'Notebook', '📓', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'down', palm: 'in',
+      hsPt: 'Palma esquerda plana e dedos direitos escrevendo sobre ela', hsEn: 'Flat left palm with right fingers writing down on it',
+      locPt: 'Palma de apoio', locEn: 'Support palm'
+    }),
+    s('PROVA', 'escola', 'Prova / Exame', 'Exam / Test', '📝', {
+      f: ['ext', 'bent', 'curled', 'curled', 'curled'], motion: 'alternate', pinch: true,
+      hsPt: 'Dedos em pinça alternando suavemente à frente', hsEn: 'Pinching fingers alternating gently in front',
+      movPt: 'Movimento alternado', movEn: 'Alternating motion'
+    }),
+
+    // --- TRILHA 9: ALIMENTOS & BEBIDAS (6) ---
+    s('CAFE', 'alimentos', 'Café', 'Coffee', '☕', {
+      f: ['ext', 'curled', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'arc', face: 'happy',
+      hsPt: 'Mão segurando xícara levando à boca em arco suave', hsEn: 'Hand holding cup curving toward mouth',
+      locPt: 'Boca', locEn: 'Mouth'
+    }),
+    s('LEITE', 'alimentos', 'Leite', 'Milk', '🥛', {
+      f: ['ext', 'curled', 'curled', 'curled', 'curled'], motion: 'down',
+      hsPt: 'Punho vertical abrindo e fechando em movimento de ordenha', hsEn: 'Vertical fist squeezing gently downward',
+      movPt: 'Vertical repetido', movEn: 'Repeated vertical motion'
+    }),
+    s('PAO', 'alimentos', 'Pão', 'Bread', '🍞', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chin', motion: 'arc',
+      hsPt: 'Mão em concha passando em arco próximo ao queixo/boca', hsEn: 'Cupped hand arcing gently near chin/mouth',
+      locPt: 'Boca / Queixo', locEn: 'Mouth / Chin'
+    }),
+    s('ARROZ', 'alimentos', 'Arroz', 'Rice', '🍚', {
+      f: ['ext', 'bent', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'arc', pinch: true,
+      hsPt: 'Mão em concha e pinça levando alimento à boca', hsEn: 'Cupped support hand and pinch bringing food to mouth',
+      locPt: 'Mão de apoio / Boca', locEn: 'Support hand / Mouth'
+    }),
+    s('FRUTA', 'alimentos', 'Fruta', 'Fruit', '🍎', {
+      f: ['ext', 'bent', 'bent', 'bent', 'bent'], loc: 'chin', motion: 'circle', face: 'happy',
+      hsPt: 'Dedos curvados girando suavemente próximo à boca', hsEn: 'Curved fingers rotating gently near mouth',
+      locPt: 'Boca', locEn: 'Mouth'
+    }),
+    s('SUCO', 'alimentos', 'Suco', 'Juice', '🧃', {
+      f: ['ext', 'curled', 'curled', 'curled', 'curled'], motion: 'arc',
+      hsPt: 'Mão em S girando (espremer) seguido de gesto de beber', hsEn: 'S-hand twisting then tipping toward mouth',
+      movPt: 'Giro + arco à boca', movEn: 'Twist + arc to mouth'
+    }),
+
+    // --- TRILHA 10: PAÍSES (6) ---
+    s('BRASIL', 'paises', 'Brasil', 'Brazil', '🇧🇷', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], motion: 'wave',
+      hsPt: 'Mão em B descendo em linha ondulada à frente do corpo', hsEn: 'B-hand moving down in a gentle wave',
+      movPt: 'Ondulado para baixo', movEn: 'Wavy downward motion'
+    }),
+    s('EUA', 'paises', 'Estados Unidos', 'United States', '🇺🇸', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'circle', face: 'happy',
+      hsPt: 'Dedos entrelaçados girando suavemente à frente do peito', hsEn: 'Interlaced fingers rotating gently at chest',
+      locPt: 'Peito (duas mãos)', locEn: 'Chest (two hands)'
+    }),
+    s('PORTUGAL', 'paises', 'Portugal', 'Portugal', '🇵🇹', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chin', motion: 'arc',
+      hsPt: 'Ponta dos dedos no queixo deslizando em arco para fora', hsEn: 'Fingertips at chin gliding outward in an arc',
+      locPt: 'Queixo', locEn: 'Chin'
+    }),
+    s('ARGENTINA', 'paises', 'Argentina', 'Argentina', '🇦🇷', {
+      f: ['ext', 'bent', 'bent', 'bent', 'bent'], motion: 'down',
+      hsPt: 'Dedos curvados descendo em arco elegante à frente', hsEn: 'Curved fingers sweeping downward in front',
+      movPt: 'Arco para baixo', movEn: 'Downward arc'
+    }),
+    s('JAPAO', 'paises', 'Japão', 'Japan', '🇯🇵', {
+      f: ['ext', 'ext', 'curled', 'curled', 'curled'], loc: 'face', motion: 'tap', face: 'happy',
+      hsPt: 'Indicador e polegar no canto do olho puxando suavemente', hsEn: 'Thumb and index gently at outer corner of eye',
+      locPt: 'Canto do olho', locEn: 'Corner of eye'
+    }),
+    s('FRANCA', 'paises', 'França', 'France', '🇫🇷', {
+      f: ['ext', 'bent', 'ext', 'ext', 'ext'], motion: 'circle', pinch: true,
+      hsPt: 'Mão em F girando suavemente o pulso à frente', hsEn: 'F-hand gently rotating wrist in front',
+      movPt: 'Giro suave de pulso', movEn: 'Gentle wrist turn'
+    }),
+
+    // --- TRILHA 11: ESTADOS DO BRASIL (6) ---
+    s('SAO_PAULO', 'estados', 'São Paulo', 'São Paulo', '🏙️', {
+      f: ['ext', 'ext', 'bent', 'curled', 'curled'], loc: 'forehead', motion: 'tap', face: 'happy',
+      hsPt: 'Mão em P tocando suavemente na têmpora e no peito', hsEn: 'P-hand tapping gently at temple and chest',
+      locPt: 'Têmpora / Peito', locEn: 'Temple / Chest'
+    }),
+    s('RIO_DE_JANEIRO', 'estados', 'Rio de Janeiro', 'Rio de Janeiro', '🏖️', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'face', motion: 'down', face: 'happy',
+      hsPt: 'Mão em R na lateral do rosto descendo em arco suave', hsEn: 'R-hand beside face sweeping gently down',
+      locPt: 'Lateral do rosto', locEn: 'Side of face'
+    }),
+    s('MINAS_GERAIS', 'estados', 'Minas Gerais', 'Minas Gerais', '⛰️', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chin', motion: 'down',
+      hsPt: 'Indicador e médio dobrados tocando o queixo descendo', hsEn: 'Index and middle touching chin moving down',
+      locPt: 'Queixo', locEn: 'Chin'
+    }),
+    s('BAHIA', 'estados', 'Bahia', 'Bahia', '🥁', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], motion: 'circle',
+      hsPt: 'Mão em B fazendo movimento circular próximo ao peito', hsEn: 'B-hand making circular motion near chest',
+      movPt: 'Circular suave', movEn: 'Gentle circular motion'
+    }),
+    s('PARANA', 'estados', 'Paraná', 'Paraná', '🌲', {
+      f: ['ext', 'ext', 'bent', 'curled', 'curled'], motion: 'circle', face: 'happy',
+      hsPt: 'Mão em P girando em círculo à frente do peito', hsEn: 'P-hand circling in front of chest',
+      movPt: 'Circular à frente', movEn: 'Circular in front'
+    }),
+    s('RIO_GRANDE_DO_SUL', 'estados', 'Rio Grande do Sul', 'Rio Grande do Sul', '🧉', {
+      f: ['ext', 'ext', 'curled', 'curled', 'curled'], motion: 'forward',
+      hsPt: 'Mão em L firme movendo-se lateralmente no peito', hsEn: 'L-hand moving firmly sideways across chest',
+      movPt: 'Lateral firme', movEn: 'Firm sideways motion'
+    }),
+
+    // --- TRILHA 12: PERSONALIDADES BRASILEIRAS (6) ---
+    s('PELE', 'famosos', 'Pelé', 'Pelé', '👑', {
+      f: ['ext', 'ext', 'bent', 'curled', 'curled'], loc: 'forehead', motion: 'arc', face: 'happy',
+      hsPt: 'Mão em P junto à cabeça fazendo arco triunfal para cima', hsEn: 'P-hand near head arcing triumphantly upward',
+      locPt: 'Cabeça / Coroa', locEn: 'Head / Crown'
+    }),
+    s('AYRTON_SENNA', 'famosos', 'Ayrton Senna', 'Ayrton Senna', '🏎️', {
+      f: ['ext', 'curled', 'curled', 'curled', 'curled'], motion: 'circle',
+      hsPt: 'Duas mãos segurando volante imaginário com capacete', hsEn: 'Both hands steering imaginary wheel with helmet',
+      locPt: 'Espaço neutro (duas mãos)', locEn: 'Neutral space (two hands)'
+    }),
+    s('SILVIO_SANTOS', 'famosos', 'Silvio Santos', 'Silvio Santos', '🎙️', {
+      f: ['ext', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'down', face: 'happy',
+      hsPt: 'Sinal característico do microfone no peito com sorriso largo', hsEn: 'Signature chest microphone gesture with big smile',
+      locPt: 'Peito', locEn: 'Chest'
+    }),
+    s('XUXA', 'famosos', 'Xuxa', 'Xuxa', '🌟', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'forehead', motion: 'arc', face: 'happy',
+      hsPt: 'Duas mãos na testa fazendo o sinal das chuquinhas', hsEn: 'Both hands at forehead showing signature pigtails',
+      locPt: 'Lateral da cabeça', locEn: 'Sides of head'
+    }),
+    s('NEYMAR', 'famosos', 'Neymar', 'Neymar', '⚽', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'arc',
+      hsPt: 'Mão deslizando no topo da cabeça (moicano característico)', hsEn: 'Hand sweeping over top of head (mohawk sign)',
+      locPt: 'Topo da cabeça', locEn: 'Top of head'
+    }),
+    s('LULA', 'famosos', 'Lula', 'Lula', '🧔', {
+      f: ['ext', 'curled', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'arc',
+      hsPt: 'Sinal próprio próximo ao queixo/barba com movimento curto', hsEn: 'Name sign near chin/beard with short motion',
+      locPt: 'Queixo', locEn: 'Chin'
+    }),
+
+    // --- TRILHA 13: RELIGIOSO & FÉ (6) ---
+    s('DEUS', 'fe', 'Deus', 'God', '✨', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'up', face: 'happy',
+      hsPt: 'Indicador apontado para cima subindo suavemente', hsEn: 'Index pointing straight up rising gently',
+      movPt: 'Subindo para o céu', movEn: 'Rising upward'
+    }),
+    s('JESUS', 'fe', 'Jesus', 'Jesus', '✝️', {
+      f: ['ext', 'ext', 'bent', 'ext', 'ext'], motion: 'tap',
+      hsPt: 'Dedo médio tocando suavemente o centro da palma oposta', hsEn: 'Middle finger touching center of opposite palm',
+      locPt: 'Palma da mão', locEn: 'Palm of hand'
+    }),
+    s('IGREJA', 'fe', 'Igreja', 'Church', '⛪', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'up',
+      hsPt: 'Mãos em telhado (/\\) com topo unido em torre/cruz', hsEn: 'Hands forming roof (/\\) with steeple peak',
+      locPt: 'Espaço neutro (duas mãos)', locEn: 'Neutral space (two hands)'
+    }),
+    s('ORAR', 'fe', 'Orar / Rezar', 'Pray', '🙏', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'up',
+      hsPt: 'Duas palmas unidas à frente do peito em prece serena', hsEn: 'Both palms pressed together at chest in prayer',
+      locPt: 'Peito', locEn: 'Chest'
+    }),
+    s('BIBLIA', 'fe', 'Bíblia', 'Bible', '📜', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'open', palm: 'up',
+      hsPt: 'Palmas unidas abrindo-se como livro sagrado com respeito', hsEn: 'Palms together opening like a sacred book',
+      movPt: 'Abertura suave', movEn: 'Gentle opening'
+    }),
+    s('PAZ', 'fe', 'Paz', 'Peace', '🕊️', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'down', palm: 'up',
+      hsPt: 'Duas mãos abertas descendo suavemente para os lados', hsEn: 'Both open hands descending gently outward',
+      movPt: 'Descendo aos lados', movEn: 'Descending outward'
     })
   ];
 
@@ -514,7 +842,11 @@
     { signId: 'AMANHA', promptPt: 'Qual marcador de tempo é este?', promptEn: 'Which time marker is this?', answer: 'AMANHÃ', options: ['HOJE', 'AMANHÃ', 'TRABALHAR', 'ESTUDAR'] },
     { signId: 'TUDO_BEM_Q', promptPt: 'Observe a expressão facial! O que esta frase pergunta?', promptEn: 'Watch the facial expression! What does this ask?', answer: 'TUDO BEM?', options: ['TUDO BEM?', 'NÃO QUERO', 'OBRIGADO', 'CASA'] },
     { signId: 'MEDICO', promptPt: 'Qual profissional este sinal representa?', promptEn: 'Which profession does this sign represent?', answer: 'MÉDICO', options: ['FILHO', 'MÉDICO', 'PAI', 'AMIGO'] },
-    { signId: 'POR_FAVOR', promptPt: 'Qual expressão de cortesia é esta?', promptEn: 'Which polite expression is this?', answer: 'POR FAVOR', options: ['POR FAVOR', 'NÃO ENTENDI', 'CANSADO', 'URGENTE'] }
+    { signId: 'POR_FAVOR', promptPt: 'Qual expressão de cortesia é esta?', promptEn: 'Which polite expression is this?', answer: 'POR FAVOR', options: ['POR FAVOR', 'NÃO ENTENDI', 'CANSADO', 'URGENTE'] },
+    { signId: 'BRASIL', promptPt: 'Qual país este sinal representa?', promptEn: 'Which country does this sign represent?', answer: 'BRASIL', options: ['BRASIL', 'PORTUGAL', 'ARGENTINA', 'FRANÇA'] },
+    { signId: 'ESCOLA', promptPt: 'Qual lugar este sinal indica?', promptEn: 'Which place does this sign indicate?', answer: 'ESCOLA', options: ['ESCOLA', 'IGREJA', 'CASA', 'HOSPITAL'] },
+    { signId: 'CAFE', promptPt: 'Qual bebida este sinal representa?', promptEn: 'Which drink does this sign represent?', answer: 'CAFÉ', options: ['CAFÉ', 'LEITE', 'SUCO', 'ÁGUA'] },
+    { signId: 'PAZ', promptPt: 'Qual sentimento ou valor este sinal expressa?', promptEn: 'Which value does this sign express?', answer: 'PAZ', options: ['PAZ', 'AMOR', 'AJUDA', 'DOR'] }
   ];
 
   const SIGN_MAP = Object.fromEntries(SIGNS.map((item) => [item.id, item]));

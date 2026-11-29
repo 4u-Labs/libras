@@ -10,7 +10,7 @@ $v = max(
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Libras Fácil — Aprenda Libras com a Bia e IA Local | 4u-Labs</title>
-  <meta name="description" content="Aprenda Libras grátis no navegador com a instrutora visual Bia e IA 100% local na webcam (MediaPipe): 75 ilustrações de alta clareza, correção dedo a dedo, Soletrador de Nomes em PNG, Jogo da Memória e Pôster A4." />
+  <meta name="description" content="Aprenda Libras grátis no navegador com a instrutora visual Bia e IA 100% local na webcam (MediaPipe): 123 ilustrações de alta clareza, correção dedo a dedo, Soletrador de Nomes em PNG, Jogo da Memória e Pôster A4." />
   <link rel="canonical" href="https://4u.ia.br/app/libras/landing.php" />
   <link rel="icon" type="image/x-icon" href="favicon.ico?v=<?php echo $v; ?>" />
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=<?php echo $v; ?>" />
@@ -21,7 +21,7 @@ $v = max(
   <meta property="og:site_name" content="4u-Labs" />
   <meta property="og:url" content="https://4u.ia.br/app/libras/landing.php" />
   <meta property="og:title" content="Libras Fácil — Aprenda Libras com a Bia e IA 100% Local" />
-  <meta property="og:description" content="75 sinais ilustrados pela Bia, IA local na webcam (MediaPipe) sem gravar vídeo, Soletrador de Nomes em PNG, Cartilha A4 e PWA offline de 3,8 MB." />
+  <meta property="og:description" content="123 sinais ilustrados pela Bia, IA local na webcam (MediaPipe) sem gravar vídeo, Soletrador de Nomes em PNG, Cartilha A4 e PWA offline de 5,2 MB." />
   <meta property="og:image" content="https://4u.ia.br/loja/uploads/libras-banner.webp" />
   <style>
     :root {
@@ -248,7 +248,7 @@ $v = max(
       <div>
         <span class="eyebrow" data-i18n="eyebrow">🤟 100% Gratuito • Com a Bia &amp; IA Local no Navegador</span>
         <h1 data-i18n-html="hero_title">Aprenda <span>Libras de verdade</span> com a Bia e IA local na sua webcam</h1>
-        <p class="hero-sub" data-i18n="hero_sub">Esqueça bonecos 3D confusos ou apps cheios de anúncios e assinaturas. A instrutora visual Bia ensina 75 sinais com expressões reais e alta nitidez, enquanto a nossa IA MediaPipe corrige seus dedos em tempo real direto no navegador — sem enviar nenhum vídeo para servidores.</p>
+        <p class="hero-sub" data-i18n="hero_sub">Esqueça bonecos 3D confusos ou apps cheios de anúncios e assinaturas. A instrutora visual Bia ensina 123 sinais com expressões reais e alta nitidez, enquanto a nossa IA MediaPipe corrige seus dedos em tempo real direto no navegador — sem enviar nenhum vídeo para servidores.</p>
         <div class="hero-ctas">
           <a href="./" class="btn-pill btn-cta" data-i18n="cta_main">🚀 Começar Agora — É Grátis</a>
           <a href="#ia-local" class="btn-pill" data-i18n="cta_ai">🤖 Como funciona a IA</a>
@@ -257,7 +257,7 @@ $v = max(
         <div class="trust-strip">
           <span class="trust-pill" data-i18n="t1">🔒 Zero envio de vídeo</span>
           <span class="trust-pill" data-i18n="t2">💸 100% Gratuito &amp; Sem Ads</span>
-          <span class="trust-pill" data-i18n="t3">📱 PWA Offline (3,8 MB)</span>
+          <span class="trust-pill" data-i18n="t3">📱 PWA Offline (5,2 MB)</span>
           <span class="trust-pill" data-i18n="t4">✋ Destro &amp; Canhoto</span>
         </div>
       </div>
@@ -288,7 +288,7 @@ $v = max(
         <div class="bia-copy">
           <span class="eyebrow" data-i18n="bia_eyebrow">👩‍🏫 Didática Visual Pensada para Pessoas Reais</span>
           <h2 data-i18n="bia_title">Conheça a Bia, sua instrutora visual de Libras</h2>
-          <p data-i18n="bia_desc">Em vez de robôs 3D frios e dedos difíceis de enxergar, a Bia guia você por todos os 75 sinais com postura natural, mãos limpas de alto contraste e expressões faciais que realmente comunicam.</p>
+          <p data-i18n="bia_desc">Em vez de robôs 3D frios e dedos difíceis de enxergar, a Bia guia você por todos os 123 sinais com postura natural, mãos limpas de alto contraste e expressões faciais que realmente comunicam.</p>
           <div class="bia-points">
             <div class="bia-point">
               <strong data-i18n="bia_p1_t">😊 Expressões faciais gramaticais</strong>
@@ -300,7 +300,7 @@ $v = max(
             </div>
             <div class="bia-point">
               <strong data-i18n="bia_p3_t">✋ 100% inclusiva: Destro e Canhoto</strong>
-              <span data-i18n="bia_p3_d">Com 1 toque no topo do app, a Bia espelha todos os 75 sinais, o Soletrador de Nomes e as cartilhas A4 para quem sinaliza com a mão esquerda.</span>
+              <span data-i18n="bia_p3_d">Com 1 toque no topo do app, a Bia espelha todos os 123 sinais, o Soletrador de Nomes e as cartilhas A4 para quem sinaliza com a mão esquerda.</span>
             </div>
           </div>
         </div>
@@ -364,7 +364,7 @@ $v = max(
             </tr>
             <tr>
               <td data-i18n="r2_k">Clareza das Mãos</td>
-              <td class="hi" data-i18n="r2_a">✅ 75 ilustrações didáticas + setas de movimento</td>
+              <td class="hi" data-i18n="r2_a">✅ 123 ilustrações didáticas + setas de movimento</td>
               <td data-i18n="r2_b">⚠️ Avatares 3D rígidos com dedos difíceis de ler</td>
             </tr>
             <tr>
@@ -384,7 +384,7 @@ $v = max(
             </tr>
             <tr>
               <td data-i18n="r6_k">Offline &amp; Leveza</td>
-              <td class="hi" data-i18n="r6_a">✅ PWA instalável (~3,8 MB totais)</td>
+              <td class="hi" data-i18n="r6_a">✅ PWA instalável (~5,2 MB totais)</td>
               <td data-i18n="r6_b">❌ Apps pesados (80–300 MB) dependentes de internet</td>
             </tr>
           </tbody>
@@ -433,7 +433,7 @@ $v = max(
         <div class="feat-card"><h3 data-i18n="w1_t">👨‍👩‍👧‍👦 Famílias</h3><p data-i18n="w1_d">Aprenda sinais do dia a dia junto com as crianças usando o Jogo da Memória e o Kit de Boas-Vindas.</p></div>
         <div class="feat-card"><h3 data-i18n="w2_t">🏫 Escolas</h3><p data-i18n="w2_d">Imprima o Pôster A4 do alfabeto, crie cartilhas da turma e use em qualquer Chromebook ou celular sem instalar nada.</p></div>
         <div class="feat-card"><h3 data-i18n="w3_t">🏥 Saúde &amp; Atendimento</h3><p data-i18n="w3_d">Trilha dedicada de Saúde &amp; Emergência + Ponte Rápida em tela cheia para atendimento imediato e humano.</p></div>
-        <div class="feat-card"><h3 data-i18n="w4_t">🎓 Estudantes</h3><p data-i18n="w4_d">Pratique datilologia, expressões faciais gramaticais e revise os 75 sinais offline no ônibus.</p></div>
+        <div class="feat-card"><h3 data-i18n="w4_t">🎓 Estudantes</h3><p data-i18n="w4_d">Pratique datilologia, expressões faciais gramaticais e revise os 123 sinais offline no ônibus.</p></div>
       </div>
     </section>
 
@@ -487,23 +487,23 @@ $v = max(
           nav_open: '🚀 Abrir App Grátis',
           eyebrow: '🤟 100% Gratuito • Com a Bia & IA Local no Navegador',
           hero_title: 'Aprenda <span>Libras de verdade</span> com a Bia e IA local na sua webcam',
-          hero_sub: 'Esqueça bonecos 3D confusos ou apps cheios de anúncios e assinaturas. A instrutora visual Bia ensina 75 sinais com expressões reais e alta nitidez, enquanto a nossa IA MediaPipe corrige seus dedos em tempo real direto no navegador — sem enviar nenhum vídeo para servidores.',
+          hero_sub: 'Esqueça bonecos 3D confusos ou apps cheios de anúncios e assinaturas. A instrutora visual Bia ensina 123 sinais com expressões reais e alta nitidez, enquanto a nossa IA MediaPipe corrige seus dedos em tempo real direto no navegador — sem enviar nenhum vídeo para servidores.',
           cta_main: '🚀 Começar Agora — É Grátis',
           cta_ai: '🤖 Como funciona a IA',
           cta_cmp: '⚡ Ver Comparativo',
-          t1: '🔒 Zero envio de vídeo', t2: '💸 100% Gratuito & Sem Ads', t3: '📱 PWA Offline (3,8 MB)', t4: '✋ Destro & Canhoto',
+          t1: '🔒 Zero envio de vídeo', t2: '💸 100% Gratuito & Sem Ads', t3: '📱 PWA Offline (5,2 MB)', t4: '✋ Destro & Canhoto',
           s_oi: 'Oi / Olá', s_casa: 'Casa', s_amor: 'Amor / Amar', s_obg: 'Obrigado(a)', s_ajuda: 'Ajuda / Ajudar', s_entendi: 'Entendi!',
           bia_badge: '✨ Bia • Instrutora Oficial do Libras Fácil',
           bia_m1: 'Gratidão', bia_m2: 'Empatia', bia_m3: 'Clareza',
           bia_eyebrow: '👩‍🏫 Didática Visual Pensada para Pessoas Reais',
           bia_title: 'Conheça a Bia, sua instrutora visual de Libras',
-          bia_desc: 'Em vez de robôs 3D frios e dedos difíceis de enxergar, a Bia guia você por todos os 75 sinais com postura natural, mãos limpas de alto contraste e expressões faciais que realmente comunicam.',
+          bia_desc: 'Em vez de robôs 3D frios e dedos difíceis de enxergar, a Bia guia você por todos os 123 sinais com postura natural, mãos limpas de alto contraste e expressões faciais que realmente comunicam.',
           bia_p1_t: '😊 Expressões faciais gramaticais',
           bia_p1_d: 'Na Libras, o rosto faz parte da gramática. A Bia mostra exatamente como unir olhar, sobrancelhas e sorriso em pedidos, perguntas e emoções.',
           bia_p2_t: '🖐️ Dedos nítidos + setas de movimento',
           bia_p2_d: 'Cada ilustração destaca a posição exata dos dedos e a direção do gesto para crianças, famílias e iniciantes aprenderem sem dúvida.',
           bia_p3_t: '✋ 100% inclusiva: Destro e Canhoto',
-          bia_p3_d: 'Com 1 toque no topo do app, a Bia espelha todos os 75 sinais, o Soletrador de Nomes e as cartilhas A4 para quem sinaliza com a mão esquerda.',
+          bia_p3_d: 'Com 1 toque no topo do app, a Bia espelha todos os 123 sinais, o Soletrador de Nomes e as cartilhas A4 para quem sinaliza com a mão esquerda.',
           ai_eyebrow: '🤖 Visão Computacional MediaPipe • Zero Nuvem',
           ai_title: 'Inteligência Artificial 100% Local na Webcam',
           ai_sub: 'Sua câmera nunca sai do seu dispositivo. O navegador analisa seus movimentos em tempo real e orienta dedo por dedo com privacidade absoluta.',
@@ -523,11 +523,11 @@ $v = max(
           cmp_sub: 'Compare lado a lado antes de escolher onde estudar ou ensinar Libras.',
           c_crit: 'Recurso', c_trad: 'Apps Tradicionais / Avatares 3D',
           r1_k: 'Preço & Cadastro', r1_a: '✅ 100% Gratuito, sem conta e sem anúncios', r1_b: '❌ Planos pagos, limites diários e propagandas',
-          r2_k: 'Clareza das Mãos', r2_a: '✅ 75 ilustrações didáticas + setas de movimento', r2_b: '⚠️ Avatares 3D rígidos com dedos difíceis de ler',
+          r2_k: 'Clareza das Mãos', r2_a: '✅ 123 ilustrações didáticas + setas de movimento', r2_b: '⚠️ Avatares 3D rígidos com dedos difíceis de ler',
           r3_k: 'Correção por Câmera', r3_a: '✅ MediaPipe IA 100% local (esqueleto dedo a dedo)', r3_b: '❌ Só vídeo passivo ou envio de câmera para nuvem',
           r4_k: 'Destro & Canhoto', r4_a: '✅ Espelhamento instantâneo (visual + webcam)', r4_b: '❌ Quase sempre fixo apenas para destros',
           r5_k: 'Ferramentas Extras', r5_a: '✅ Soletrador PNG, Voz, Kit WhatsApp, Memória e A4', r5_b: '❌ Apenas dicionário ou lições lineares',
-          r6_k: 'Offline & Leveza', r6_a: '✅ PWA instalável (~3,8 MB totais)', r6_b: '❌ Apps pesados (80–300 MB) dependentes de internet',
+          r6_k: 'Offline & Leveza', r6_a: '✅ PWA instalável (~5,2 MB totais)', r6_b: '❌ Apps pesados (80–300 MB) dependentes de internet',
           feat_title: 'Tudo em um único lugar, pronto para usar',
           feat_sub: 'Projetado para ser simples para iniciantes e poderoso para famílias e escolas.',
           f1_t: '📷 Estúdio + Webcam IA Local', f1_d: 'Veja os 5 parâmetros da Libras e treine com feedback dedo a dedo em tempo real ou no modo Sem Câmera.',
@@ -540,7 +540,7 @@ $v = max(
           w1_t: '👨‍👩‍👧‍👦 Famílias', w1_d: 'Aprenda sinais do dia a dia junto com as crianças usando o Jogo da Memória e o Kit de Boas-Vindas.',
           w2_t: '🏫 Escolas', w2_d: 'Imprima o Pôster A4 do alfabeto, crie cartilhas da turma e use em qualquer Chromebook ou celular sem instalar nada.',
           w3_t: '🏥 Saúde & Atendimento', w3_d: 'Trilha dedicada de Saúde & Emergência + Ponte Rápida em tela cheia para atendimento imediato e humano.',
-          w4_t: '🎓 Estudantes', w4_d: 'Pratique datilologia, expressões faciais gramaticais e revise os 75 sinais offline no ônibus.',
+          w4_t: '🎓 Estudantes', w4_d: 'Pratique datilologia, expressões faciais gramaticais e revise os 123 sinais offline no ônibus.',
           faq_title: 'Perguntas Frequentes',
           q1: 'O app é realmente gratuito? Precisa criar conta?', a1: 'Sim! 100% gratuito, código aberto (GNU AGPL-3.0), sem cadastro, sem anúncios e sem limites de lições.',
           q2: 'Minha câmera é gravada ou enviada para algum servidor?', a2: 'Nunca. A inteligência artificial (MediaPipe) roda integralmente dentro do seu próprio navegador.',
@@ -555,23 +555,23 @@ $v = max(
           nav_open: '🚀 Open Free App',
           eyebrow: '🤟 100% Free • With Bia & On-Device Browser AI',
           hero_title: 'Learn <span>Brazilian Sign Language</span> with Bia &amp; local webcam AI',
-          hero_sub: 'Skip stiff 3D avatars and ad-heavy subscriptions. Visual instructor Bia teaches 75 high-clarity signs with real expressions, while our local MediaPipe AI coaches your fingers in real time right inside your browser — with zero video uploads.',
+          hero_sub: 'Skip stiff 3D avatars and ad-heavy subscriptions. Visual instructor Bia teaches 123 high-clarity signs with real expressions, while our local MediaPipe AI coaches your fingers in real time right inside your browser — with zero video uploads.',
           cta_main: '🚀 Start Learning Free',
           cta_ai: '🤖 How the AI Works',
           cta_cmp: '⚡ See Comparison',
-          t1: '🔒 Zero video uploads', t2: '💸 100% Free & Ad-Free', t3: '📱 Offline PWA (3.8 MB)', t4: '✋ Right & Left-Handed',
+          t1: '🔒 Zero video uploads', t2: '💸 100% Free & Ad-Free', t3: '📱 Offline PWA (5.2 MB)', t4: '✋ Right & Left-Handed',
           s_oi: 'Hi / Hello', s_casa: 'Home', s_amor: 'Love', s_obg: 'Thank you', s_ajuda: 'Help', s_entendi: 'Got it!',
           bia_badge: '✨ Bia • Official Libras Fácil Instructor',
           bia_m1: 'Gratitude', bia_m2: 'Empathy', bia_m3: 'Clarity',
           bia_eyebrow: '👩‍🏫 Visual Pedagogy Built for Real People',
           bia_title: 'Meet Bia, your visual Libras instructor',
-          bia_desc: 'Instead of cold 3D bots with hard-to-read fingers, Bia guides you through all 75 signs with natural posture, crisp high-contrast hands, and expressive facial grammar.',
+          bia_desc: 'Instead of cold 3D bots with hard-to-read fingers, Bia guides you through all 123 signs with natural posture, crisp high-contrast hands, and expressive facial grammar.',
           bia_p1_t: '😊 Grammatical facial expressions',
           bia_p1_d: 'In Libras, facial expressions are part of grammar. Bia clearly demonstrates eye gaze, eyebrows, and warmth across questions, requests, and feelings.',
           bia_p2_t: '🖐️ Crisp fingers + motion arrows',
           bia_p2_d: 'Every illustration highlights exact finger shapes and gesture direction so kids, families, and beginners learn without guesswork.',
           bia_p3_t: '✋ 100% inclusive: Right & Left-Handed',
-          bia_p3_d: 'With one tap at the top, Bia mirrors all 75 signs, the Name Speller, and printable A4 sheets for left-handed signers.',
+          bia_p3_d: 'With one tap at the top, Bia mirrors all 123 signs, the Name Speller, and printable A4 sheets for left-handed signers.',
           ai_eyebrow: '🤖 MediaPipe Computer Vision • Zero Cloud',
           ai_title: '100% On-Device Webcam Artificial Intelligence',
           ai_sub: 'Your camera never leaves your device. Your browser analyzes hand poses in real time and guides you finger by finger with complete privacy.',
@@ -591,11 +591,11 @@ $v = max(
           cmp_sub: 'Compare side by side before choosing where to learn or teach Libras.',
           c_crit: 'Feature', c_trad: 'Typical Apps / 3D Avatars',
           r1_k: 'Price & Account', r1_a: '✅ 100% Free, no sign-up, zero ads', r1_b: '❌ Paid tiers, daily limits, and ads',
-          r2_k: 'Hand Clarity', r2_a: '✅ 75 didactic illustrations + motion arrows', r2_b: '⚠️ Stiff 3D rigs with hard-to-read fingers',
+          r2_k: 'Hand Clarity', r2_a: '✅ 123 didactic illustrations + motion arrows', r2_b: '⚠️ Stiff 3D rigs with hard-to-read fingers',
           r3_k: 'Camera Coaching', r3_a: '✅ 100% local MediaPipe AI (finger-by-finger)', r3_b: '❌ Passive video only or cloud uploads',
           r4_k: 'Right / Left-Handed', r4_a: '✅ Instant mirroring (visuals + webcam AI)', r4_b: '❌ Usually fixed right-handed only',
           r5_k: 'Extra Tools', r5_a: '✅ Name Speller PNG, Voice, Kits, Memory & A4', r5_b: '❌ Basic dictionary or linear lessons only',
-          r6_k: 'Offline & Size', r6_a: '✅ Installable PWA (~3.8 MB total)', r6_b: '❌ Heavy 80–300 MB apps needing constant data',
+          r6_k: 'Offline & Size', r6_a: '✅ Installable PWA (~5.2 MB total)', r6_b: '❌ Heavy 80–300 MB apps needing constant data',
           feat_title: 'Everything in one clean, fast web app',
           feat_sub: 'Built to be effortless for beginners and powerful for families and schools.',
           f1_t: '📷 Studio + Local Webcam AI', f1_d: 'Study all 5 Libras parameters and practice with real-time finger coaching or No-Camera visual quizzes.',
@@ -608,7 +608,7 @@ $v = max(
           w1_t: '👨‍👩‍👧‍👦 Families', w1_d: 'Learn everyday signs together with kids using the Memory Game and Welcome Kits.',
           w2_t: '🏫 Schools', w2_d: 'Print A4 alphabet posters, share class kits, and run on any Chromebook or phone with zero setup.',
           w3_t: '🏥 Healthcare & Service', w3_d: 'Dedicated Health & Emergency trail plus fullscreen Quick Bridge phrases for immediate communication.',
-          w4_t: '🎓 Students', w4_d: 'Practice fingerspelling, grammatical facial expressions, and all 75 signs offline on the go.',
+          w4_t: '🎓 Students', w4_d: 'Practice fingerspelling, grammatical facial expressions, and all 123 signs offline on the go.',
           faq_title: 'Frequently Asked Questions',
           q1: 'Is it really free? Do I need an account?', a1: 'Yes! 100% free, open-source (GNU AGPL-3.0), no registration, no ads, and no lesson caps.',
           q2: 'Is my webcam recorded or sent to a server?', a2: 'Never. MediaPipe AI runs strictly inside your browser on your own device.',
