@@ -5440,6 +5440,366 @@
     s('BROCOLIS', 'supermercado', 'Brócolis', 'Broccoli', '🥦', {
       f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'open', face: 'happy',
       hsPt: 'Mão esquerda em tronco com a direita em copa acima', hsEn: 'Left trunk fist with right hand opening broccoli top'
+    }),
+    s('GELADEIRA', 'casa_objetos', 'Geladeira', 'Refrigerator', '🧊', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'open',
+      hsPt: 'Mão puxando porta vertical abrindo com sinal de frio', hsEn: 'Hand pulling vertical fridge door open with cold'
+    }),
+    s('FOGAO', 'casa_objetos', 'Fogão', 'Stove', '🔥', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'circle', face: 'happy',
+      hsPt: 'Mão girando botão frontal com chamas subindo', hsEn: 'Hand turning stove knob while flames rise'
+    }),
+    s('MICRO_ONDAS', 'casa_objetos', 'Micro-ondas', 'Microwave', '🍲', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'circle', face: 'happy',
+      hsPt: 'Mãos abrindo portinha com prato girando rápido', hsEn: 'Hands opening door with rotating plate inside'
+    }),
+    s('MAQUINA_LAVAR', 'casa_objetos', 'Máquina de lavar', 'Washing machine', '🫧', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'circle', face: 'happy',
+      hsPt: 'Duas mãos em garra girando em círculo como tambor', hsEn: 'Claw hands rotating in continuous drum circle'
+    }),
+    s('LIQUIDIFICADOR', 'casa_objetos', 'Liquidificador', 'Blender', '🥤', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'circle',
+      hsPt: 'Mão esquerda em copo com dedo girando em espiral', hsEn: 'Left cup hand with index spinning at base'
+    }),
+    s('FERRO_PASSAR', 'casa_objetos', 'Ferro de passar', 'Iron', '👕', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'slide', face: 'happy',
+      hsPt: 'Mão fechada deslizando horizontal sobre a palma', hsEn: 'Closed hand gliding flat across left palm'
+    }),
+    s('VENTILADOR', 'casa_objetos', 'Ventilador', 'Fan', '💨', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'face', motion: 'circle', face: 'happy',
+      hsPt: 'Mão aberta girando rápido diante do rosto soprando', hsEn: 'Open hand spinning quickly before face blowing'
+    }),
+    s('AR_CONDICIONADO', 'casa_objetos', 'Ar-condicionado', 'Air conditioner', '❄️', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'down', face: 'happy',
+      hsPt: 'Mãos no alto soprando ar frio descendo suave', hsEn: 'Hands overhead blowing cool air gently down'
+    }),
+    s('LAMPADA', 'casa_objetos', 'Lâmpada', 'Light bulb', '💡', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'open', face: 'happy',
+      hsPt: 'Mão em garra para cima abrindo dedos em brilho', hsEn: 'Upward claw hand opening fingers in light burst'
+    }),
+    s('TOMADA', 'casa_objetos', 'Tomada', 'Power outlet', '🔌', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'tap',
+      hsPt: 'Dedos em V encaixando firmemente na palma esquerda', hsEn: 'V-fingers plugging firmly into left palm'
+    }),
+    s('CHUVEIRO', 'casa_objetos', 'Chuveiro', 'Shower', '🚿', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'forehead', motion: 'down', face: 'happy',
+      hsPt: 'Mão acima da cabeça abrindo em jato de água', hsEn: 'Hand overhead opening into falling shower spray'
+    }),
+    s('TORNEIRA', 'casa_objetos', 'Torneira', 'Faucet / Tap', '🚰', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'down', face: 'happy',
+      hsPt: 'Mão girando registro com dedos em fio de água', hsEn: 'Hand turning tap with fingers streaming water'
+    }),
+    s('TRAVESSEIRO', 'casa_objetos', 'Travesseiro', 'Pillow', '🛏️', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'cheek', motion: 'tap', face: 'happy',
+      hsPt: 'Duas mãos unidas apoiando sob a cabeça inclinada', hsEn: 'Both hands joined supporting tilted head'
+    }),
+    s('LENCOL', 'casa_objetos', 'Lençol', 'Bed sheet', '🛏️', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'open', face: 'happy',
+      hsPt: 'Duas mãos segurando pontas estendendo pano largo', hsEn: 'Hands holding sheet corners spreading wide'
+    }),
+    s('COBERTOR', 'casa_objetos', 'Cobertor', 'Blanket', '🛌', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'up', face: 'happy',
+      hsPt: 'Mãos puxando manta até cobrir o peito e ombros', hsEn: 'Hands pulling cozy blanket up to shoulders'
+    }),
+    s('ARMARIO', 'casa_objetos', 'Armário / Guarda-roupa', 'Closet / Wardrobe', '🚪', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'open', face: 'happy',
+      hsPt: 'Mãos segurando puxadores abrindo duas portas', hsEn: 'Hands pulling two tall closet doors open'
+    }),
+    s('TAPETE', 'casa_objetos', 'Tapete', 'Rug / Carpet', '🧶', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'open',
+      hsPt: 'Palmas para baixo alisando retângulo plano', hsEn: 'Downward palms smoothing flat rectangular rug'
+    }),
+    s('CORTINA', 'casa_objetos', 'Cortina', 'Curtain', '🪟', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'face', motion: 'open', face: 'happy',
+      hsPt: 'Mãos no alto puxando e abrindo cortinas aos lados', hsEn: 'Hands overhead drawing curtains open sideways'
+    }),
+    s('BALDE', 'casa_objetos', 'Balde', 'Bucket', '🪣', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'arc', face: 'happy',
+      hsPt: 'Mão desenhando cilindro e segurando alça curva', hsEn: 'Hand outlining bucket and holding curved handle'
+    }),
+    s('VASSOURA', 'casa_objetos', 'Vassoura', 'Broom', '🧹', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'oscillate', face: 'happy',
+      hsPt: 'Mãos segurando cabo longo varrendo lado a lado', hsEn: 'Hands holding long broom handle sweeping'
+    }),
+    s('RODO', 'casa_objetos', 'Rodo', 'Squeegee', '🧽', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'oscillate',
+      hsPt: 'Mãos segurando cabo longo puxando água em linha', hsEn: 'Hands pulling long squeegee handle straight'
+    }),
+    s('MARTELO', 'casa_objetos', 'Martelo', 'Hammer', '🔨', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'down', face: 'negation',
+      hsPt: 'Mão fechada batendo firme como martelando prego', hsEn: 'Closed fist hammering downward firmly'
+    }),
+    s('ESCADA', 'casa_objetos', 'Escada', 'Ladder', '🪜', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'up',
+      hsPt: 'Mãos alternando subida de degraus à frente', hsEn: 'Hands alternating climbing ladder rungs upward'
+    }),
+    s('CADEADO', 'casa_objetos', 'Cadeado', 'Padlock', '🔒', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'down', face: 'happy',
+      hsPt: 'Mão em gancho encaixando e travando no punho', hsEn: 'Hooked hand locking into closed left fist'
+    }),
+    s('SHAMPOO', 'rotina_diaria', 'Shampoo', 'Shampoo', '🧴', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'forehead', motion: 'circle', face: 'happy',
+      hsPt: 'Mãos esfregando espuma suavemente sobre o cabelo', hsEn: 'Hands rubbing shampoo foam gently on hair'
+    }),
+    s('CONDICIONADOR', 'rotina_diaria', 'Condicionador', 'Conditioner', '💆', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'face', motion: 'down', face: 'happy',
+      hsPt: 'Mãos deslizando pelo comprimento alisando os fios', hsEn: 'Hands gliding down length smoothing hair'
+    }),
+    s('PASTA_DENTE', 'rotina_diaria', 'Pasta de dente', 'Toothpaste', '🪥', {
+      f: ['ext', 'curled', 'curled', 'curled', 'curled'], motion: 'slide',
+      hsPt: 'Polegar espremendo creme sobre o indicador', hsEn: 'Thumb squeezing toothpaste onto index finger'
+    }),
+    s('FIO_DENTAL', 'rotina_diaria', 'Fio dental', 'Dental floss', '🦷', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'oscillate', face: 'happy',
+      hsPt: 'Indicadores passando fio entre os dentes frontais', hsEn: 'Index fingers flossing gently between front teeth'
+    }),
+    s('PAPEL_HIGIENICO', 'rotina_diaria', 'Papel higiênico', 'Toilet paper', '🧻', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'arc',
+      hsPt: 'Mão puxando papel de rolo giratório na esquerda', hsEn: 'Hand unrolling toilet paper from roll'
+    }),
+    s('DESODORANTE', 'rotina_diaria', 'Desodorante', 'Deodorant', '🧴', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'arm', motion: 'up', face: 'happy',
+      hsPt: 'Mão fechada passando roll-on sob o braço esquerdo', hsEn: 'Closed hand applying deodorant under arm'
+    }),
+    s('PERFUME', 'rotina_diaria', 'Perfume', 'Perfume', '🌸', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'neck', motion: 'tap', face: 'happy',
+      hsPt: 'Mão pressionando borrifador perto do pescoço', hsEn: 'Hand spraying perfume bottle near neck'
+    }),
+    s('PENTE', 'rotina_diaria', 'Pente', 'Comb', '💇', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'forehead', motion: 'arc',
+      hsPt: 'Mão em garra penteando suavemente para trás', hsEn: 'Claw hand combing hair back gently'
+    }),
+    s('PENTEAR', 'rotina_diaria', 'Pentear cabelo', 'Comb hair', '🪮', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'down', face: 'happy',
+      hsPt: 'Mão deslizando da testa para a lateral dos fios', hsEn: 'Hand sliding from forehead down hair side'
+    }),
+    s('FAZER_BARBA', 'rotina_diaria', 'Fazer a barba', 'Shave', '🪒', {
+      f: ['ext', 'ext', 'curled', 'curled', 'curled'], loc: 'cheek', motion: 'down',
+      hsPt: 'Mão em lâmina deslizando pelas bochechas e queixo', hsEn: 'L-hand gliding smoothly down cheek and chin'
+    }),
+    s('ALCOOL_GEL', 'rotina_diaria', 'Álcool em gel', 'Hand sanitizer', '🧴', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'circle', face: 'happy',
+      hsPt: 'Mãos esfregando juntas higienizando as palmas', hsEn: 'Hands rubbing together sanitizing palms'
+    }),
+    s('LIXEIRA', 'rotina_diaria', 'Lixeira / Lixo', 'Trash can', '🗑️', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'down',
+      hsPt: 'Mão jogando algo dentro de cesto cilíndrico', hsEn: 'Hand tossing item into cylindrical trash bin'
+    }),
+    s('SALARIO', 'trabalho_financas', 'Salário', 'Salary', '💵', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'arc', face: 'happy',
+      hsPt: 'Sinal de trabalho seguido de dinheiro na palma', hsEn: 'Work sign followed by money entering palm'
+    }),
+    s('ECONOMIZAR', 'trabalho_financas', 'Economizar / Poupar', 'Save money', '🐷', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'down', face: 'happy',
+      hsPt: 'Mão guardando dinheiro dentro da mão em cofre', hsEn: 'Hand saving money neatly into closed fist bank'
+    }),
+    s('INVESTIR', 'trabalho_financas', 'Investir', 'Invest', '📈', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'up', face: 'happy',
+      hsPt: 'Mão colocando dinheiro que cresce subindo', hsEn: 'Hand placing money growing upward in chart'
+    }),
+    s('JUROS', 'trabalho_financas', 'Juros', 'Interest', '📊', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'up', face: 'question',
+      hsPt: 'Mão girando e aumentando rápido para cima', hsEn: 'Hand circling and rising steeply upward'
+    }),
+    s('IMPOSTO', 'trabalho_financas', 'Imposto', 'Tax', '🧾', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'slide', face: 'negation',
+      hsPt: 'Mão em I retirando parte do dinheiro da palma', hsEn: 'I-hand taking tax share from open palm'
+    }),
+    s('DIVIDA', 'trabalho_financas', 'Dívida', 'Debt', '💸', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'down', face: 'sad',
+      hsPt: 'Mão em D pesando sobre a palma com preocupação', hsEn: 'D-hand weighing heavily onto open palm'
+    }),
+    s('EMPRESTIMO', 'trabalho_financas', 'Empréstimo', 'Loan', '🏦', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'oscillate',
+      hsPt: 'Mãos passando dinheiro à frente e devolvendo', hsEn: 'Hands lending money forward and returning'
+    }),
+    s('DESCONTO', 'trabalho_financas', 'Desconto', 'Discount', '🏷️', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'down', face: 'happy',
+      hsPt: 'Mão cortando e baixando o preço para baixo', hsEn: 'Hand cutting and lowering price downward'
+    }),
+    s('TROCO', 'trabalho_financas', 'Troco', 'Change (money)', '🪙', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'arc',
+      hsPt: 'Mão pagando e recebendo moedas na palma', hsEn: 'Hand paying and receiving coins back in palm'
+    }),
+    s('LUCRO', 'trabalho_financas', 'Lucro', 'Profit', '🤑', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'up', face: 'happy',
+      hsPt: 'Mão pegando dinheiro excedente subindo alegre', hsEn: 'Hand lifting surplus profit joyfully upward'
+    }),
+    s('PREJUIZO', 'trabalho_financas', 'Prejuízo', 'Financial loss', '📉', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'down', face: 'sad',
+      hsPt: 'Mão mostrando dinheiro caindo rápido para baixo', hsEn: 'Hand dropping downward showing financial loss'
+    }),
+    s('BOLETO', 'trabalho_financas', 'Boleto', 'Payment slip', '📄', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'slide',
+      hsPt: 'Mão desenhando papel com código de barras', hsEn: 'Hand tracing barcode line across payment slip'
+    }),
+    s('PRACA', 'clima_casa_cidade', 'Praça', 'Town square / Plaza', '🌳', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'circle', face: 'happy',
+      hsPt: 'Mãos desenhando espaço aberto circular arborizado', hsEn: 'Hands outlining open circular town square'
+    }),
+    s('BIBLIOTECA', 'clima_casa_cidade', 'Biblioteca', 'Library', '📚', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'slide', face: 'happy',
+      hsPt: 'Mãos mostrando livros enfileirados em prateleiras', hsEn: 'Hands showing books lined up on shelves'
+    }),
+    s('TEATRO', 'clima_casa_cidade', 'Teatro', 'Theater', '🎭', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'oscillate', face: 'happy',
+      hsPt: 'Mãos em T alternando em arco diante do peito', hsEn: 'T-hands alternating dramatically before chest'
+    }),
+    s('ESTADIO', 'clima_casa_cidade', 'Estádio', 'Stadium', '🏟️', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'circle', face: 'happy',
+      hsPt: 'Mãos em garra desenhando arquibancadas circulares', hsEn: 'Claw hands tracing circular stadium stands'
+    }),
+    s('DELEGACIA', 'clima_casa_cidade', 'Delegacia', 'Police station', '🚓', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'down', face: 'negation',
+      hsPt: 'Sinal de polícia seguido de mãos em casa firme', hsEn: 'Police sign followed by firm building roof'
+    }),
+    s('PREFEITURA', 'clima_casa_cidade', 'Prefeitura', 'City hall', '🏛️', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'down', face: 'happy',
+      hsPt: 'Mão em P seguida de prédio oficial municipal', hsEn: 'P-hand followed by official city building roof'
+    }),
+    s('RODOVIARIA', 'clima_casa_cidade', 'Rodoviária', 'Bus station', '🚌', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'push', face: 'happy',
+      hsPt: 'Sinal de ônibus com volante seguido de embarque', hsEn: 'Bus steering wheel sign moving forward'
+    }),
+    s('POSTO_GASOLINA', 'clima_casa_cidade', 'Posto de gasolina', 'Gas station', '⛽', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'arc', face: 'happy',
+      hsPt: 'Mão em mangueira abastecendo tanque em O', hsEn: 'Hand fueling hose into O-shaped tank'
+    }),
+    s('UNIVERSIDADE', 'clima_casa_cidade', 'Universidade / Faculdade', 'University', '🎓', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'forehead', motion: 'circle', face: 'happy',
+      hsPt: 'Mão em U girando perto da testa em formatura', hsEn: 'U-hand circling near forehead for university'
+    }),
+    s('CEMITERIO', 'clima_casa_cidade', 'Cemitério', 'Cemetery', '🪦', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'down', face: 'sad',
+      hsPt: 'Mãos desenhando cruz vertical em terreno sereno', hsEn: 'Hands outlining vertical cross gently'
+    }),
+    s('FEIRA', 'clima_casa_cidade', 'Feira', 'Street market', '🥕', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'slide', face: 'happy',
+      hsPt: 'Mãos mostrando barracas alinhadas em fila', hsEn: 'Hands showing market stalls aligned in row'
+    }),
+    s('CARTORIO', 'clima_casa_cidade', 'Cartório', 'Notary office', '🖋️', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'down',
+      hsPt: 'Mão carimbando firme documento na palma esquerda', hsEn: 'Hand stamping official document onto left palm'
+    }),
+    s('FORUM', 'clima_casa_cidade', 'Fórum', 'Courthouse', '⚖️', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'oscillate',
+      hsPt: 'Sinal de balança da justiça seguido de prédio', hsEn: 'Justice scale palms balancing at courthouse'
+    }),
+    s('LANCHONETE', 'clima_casa_cidade', 'Lanchonete', 'Snack bar', '🍔', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'tap', face: 'happy',
+      hsPt: 'Sinal de sanduíche à boca seguido de balcão', hsEn: 'Sandwich gesture to mouth at snack counter'
+    }),
+    s('ACOUGUE', 'clima_casa_cidade', 'Açougue', 'Butcher shop', '🥩', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'down',
+      hsPt: 'Mão cortando carne sobre tábua na palma esquerda', hsEn: 'Hand slicing meat over cutting board palm'
+    }),
+    s('SALAO_BELEZA', 'clima_casa_cidade', 'Salão de beleza', 'Beauty salon', '💇‍♀️', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'cheek', motion: 'close', face: 'happy',
+      hsPt: 'Dedos em tesoura cortando pontas perto do cabelo', hsEn: 'Scissors fingers trimming hair near cheek'
+    }),
+    s('PET_SHOP', 'clima_casa_cidade', 'Pet shop', 'Pet shop', '🐾', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'down', face: 'happy',
+      hsPt: 'Sinal de animal com patas fofas em cuidados', hsEn: 'Cute animal paws sign for pet shop'
+    }),
+    s('PRISAO', 'clima_casa_cidade', 'Prisão / Cadeia', 'Prison', '⛓️', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'face', motion: 'oscillate', face: 'negation',
+      hsPt: 'Mãos com dedos abertos cruzando em grades', hsEn: 'Open hands crossing like prison bars'
+    }),
+    s('CARRO', 'veiculos', 'Carro', 'Car', '🚗', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'oscillate', face: 'happy',
+      hsPt: 'Duas mãos em S segurando e girando o volante', hsEn: 'Both S-hands steering car wheel smoothly'
+    }),
+    s('TREM_TRANSPORTE', 'veiculos', 'Trem', 'Train', '🚆', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'oscillate', face: 'happy',
+      hsPt: 'Dedos deslizando em vai-e-vem sobre o trilho', hsEn: 'Fingers gliding back and forth on train track'
+    }),
+    s('NAVIO', 'veiculos', 'Navio', 'Ship', '🚢', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'arc', face: 'happy',
+      hsPt: 'Mãos unidas em proa balançando sobre ondas', hsEn: 'Hands joined like ship bow riding waves'
+    }),
+    s('HELICOPTERO', 'veiculos', 'Helicóptero', 'Helicopter', '🚁', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'circle', face: 'happy',
+      hsPt: 'Mão aberta girando como hélice sobre o indicador', hsEn: 'Open hand spinning like rotor over index'
+    }),
+    s('VAN', 'veiculos', 'Van / Kombi', 'Van', '🚐', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'slide', face: 'happy',
+      hsPt: 'Mão abrindo porta lateral corrediça para trás', hsEn: 'Hand sliding van side door backward'
+    }),
+    s('UBER', 'veiculos', 'Carro de aplicativo (Uber)', 'Rideshare', '📱', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'push', face: 'happy',
+      hsPt: 'Mão chamando carro pelo celular no volante', hsEn: 'Hands calling rideshare car at steering wheel'
+    }),
+    s('PATINETE', 'veiculos', 'Patinete', 'Scooter', '🛴', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'push', face: 'happy',
+      hsPt: 'Mãos segurando guidão alto impulsionando à frente', hsEn: 'Hands holding scooter handlebar pushing forward'
+    }),
+    s('SKATE', 'veiculos', 'Skate', 'Skateboard', '🛹', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'arc', face: 'happy',
+      hsPt: 'Dois dedos de pé sobre a palma inclinando em curvas', hsEn: 'Two fingers standing on palm curving like skate'
+    }),
+    s('CANOA', 'veiculos', 'Canoa / Caiaque', 'Canoe / Kayak', '🛶', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'oscillate',
+      hsPt: 'Mãos segurando remo inclinado remando dos lados', hsEn: 'Hands paddling oar alternately on both sides'
+    }),
+    s('SUBMARINO', 'veiculos', 'Submarino', 'Submarine', '🚤', {
+      f: ['ext', 'curled', 'curled', 'curled', 'curled'], motion: 'down',
+      hsPt: 'Polegar em periscópio mergulhando sob a outra mão', hsEn: 'Thumb periscope diving beneath flat left hand'
+    }),
+    s('FOGUETE', 'veiculos', 'Foguete', 'Rocket', '🚀', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'up', face: 'happy',
+      hsPt: 'Mão em R decolando rápido vertical para o alto', hsEn: 'R-hand launching straight upward like rocket'
+    }),
+    s('TELEFERICO', 'veiculos', 'Teleférico', 'Cable car', '🚡', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'forehead', motion: 'up', face: 'happy',
+      hsPt: 'Mão pendurada deslizando em cabo diagonal acima', hsEn: 'Closed hand gliding diagonally up cable'
+    }),
+    s('TURISMO', 'natureza_viagem', 'Turismo / Turista', 'Tourism / Tourist', '📸', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'face', motion: 'circle', face: 'happy',
+      hsPt: 'Mão em T girando perto dos olhos observando ao redor', hsEn: 'T-hand circling near eyes sightseeing'
+    }),
+    s('MALA', 'natureza_viagem', 'Mala', 'Suitcase', '🧳', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'up',
+      hsPt: 'Mão em S segurando alça carregando mala ao lado', hsEn: 'S-hand lifting suitcase handle at side'
+    }),
+    s('MAPA', 'natureza_viagem', 'Mapa', 'Map', '🗺️', {
+      f: ['ext', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'open',
+      hsPt: 'Mãos em L abrindo folha larga horizontal', hsEn: 'L-hands unfolding wide horizontal map'
+    }),
+    s('PASSAGEM', 'natureza_viagem', 'Passagem / Bilhete', 'Ticket', '🎫', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'down', face: 'happy',
+      hsPt: 'Mão em V picotando bilhete sobre a palma esquerda', hsEn: 'V-hand punching ticket over left palm'
+    }),
+    s('GUIA_TURISTICO', 'natureza_viagem', 'Guia turístico', 'Tour guide', '🧭', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'arc', face: 'happy',
+      hsPt: 'Mão conduzindo grupo mostrando pontos turísticos', hsEn: 'Hand pointing and guiding tourists ahead'
+    }),
+    s('PASSEIO', 'natureza_viagem', 'Passeio / Excursão', 'Tour / Outing', '🚶', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chest', motion: 'oscillate', face: 'happy',
+      hsPt: 'Mãos em P balançando em caminhada leve', hsEn: 'Hands swinging gently in relaxed stroll'
+    }),
+    s('POUSADA', 'natureza_viagem', 'Pousada', 'Inn / Guesthouse', '🏡', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'close', face: 'happy',
+      hsPt: 'Mãos formando telhado acolhedor de casa pequena', hsEn: 'Hands forming cozy small guesthouse roof'
+    }),
+    s('CAMERA', 'natureza_viagem', 'Câmera fotográfica', 'Camera', '📷', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'face', motion: 'tap', face: 'happy',
+      hsPt: 'Mãos segurando câmera com indicador clicando', hsEn: 'Hands holding camera with index clicking shutter'
+    }),
+    s('ILHA', 'natureza_viagem', 'Ilha', 'Island', '🏝️', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'circle', face: 'happy',
+      hsPt: 'Indicador circulando punho fechado como água ao redor', hsEn: 'Index circling closed fist like water around island'
+    }),
+    s('TRILHA', 'natureza_viagem', 'Trilha', 'Trail / Hike', '🥾', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'slide', face: 'happy',
+      hsPt: 'Dois dedos caminhando em zigue-zague sobre a palma', hsEn: 'Two fingers hiking zigzag trail across palm'
+    }),
+    s('ESTRANGEIRO', 'natureza_viagem', 'Estrangeiro', 'Foreigner', '🌍', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'forehead', motion: 'arc', face: 'happy',
+      hsPt: 'Mão saindo da têmpora apontando para fora/longe', hsEn: 'Hand sweeping outward from temple for foreign'
+    }),
+    s('FRONTEIRA', 'natureza_viagem', 'Fronteira', 'Border', '🛂', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'down',
+      hsPt: 'Palmas paralelas descendo marcando linha divisória', hsEn: 'Parallel flat palms lowering along border line'
     })
   ];
 

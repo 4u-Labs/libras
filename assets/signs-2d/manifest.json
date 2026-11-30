@@ -4570,5 +4570,365 @@
   "BROCOLIS": {
     "file": "BROCOLIS.webp",
     "bytes": 31634
+  },
+  "GELADEIRA": {
+    "file": "GELADEIRA.webp",
+    "bytes": 30970
+  },
+  "FOGAO": {
+    "file": "FOGAO.webp",
+    "bytes": 33158
+  },
+  "MICRO_ONDAS": {
+    "file": "MICRO_ONDAS.webp",
+    "bytes": 33482
+  },
+  "MAQUINA_LAVAR": {
+    "file": "MAQUINA_LAVAR.webp",
+    "bytes": 34178
+  },
+  "LIQUIDIFICADOR": {
+    "file": "LIQUIDIFICADOR.webp",
+    "bytes": 32576
+  },
+  "FERRO_PASSAR": {
+    "file": "FERRO_PASSAR.webp",
+    "bytes": 31468
+  },
+  "VENTILADOR": {
+    "file": "VENTILADOR.webp",
+    "bytes": 32418
+  },
+  "AR_CONDICIONADO": {
+    "file": "AR_CONDICIONADO.webp",
+    "bytes": 32230
+  },
+  "LAMPADA": {
+    "file": "LAMPADA.webp",
+    "bytes": 31646
+  },
+  "TOMADA": {
+    "file": "TOMADA.webp",
+    "bytes": 30136
+  },
+  "CHUVEIRO": {
+    "file": "CHUVEIRO.webp",
+    "bytes": 28444
+  },
+  "TORNEIRA": {
+    "file": "TORNEIRA.webp",
+    "bytes": 29734
+  },
+  "TRAVESSEIRO": {
+    "file": "TRAVESSEIRO.webp",
+    "bytes": 28002
+  },
+  "LENCOL": {
+    "file": "LENCOL.webp",
+    "bytes": 31214
+  },
+  "COBERTOR": {
+    "file": "COBERTOR.webp",
+    "bytes": 30280
+  },
+  "ARMARIO": {
+    "file": "ARMARIO.webp",
+    "bytes": 30830
+  },
+  "TAPETE": {
+    "file": "TAPETE.webp",
+    "bytes": 30612
+  },
+  "CORTINA": {
+    "file": "CORTINA.webp",
+    "bytes": 33182
+  },
+  "BALDE": {
+    "file": "BALDE.webp",
+    "bytes": 31320
+  },
+  "VASSOURA": {
+    "file": "VASSOURA.webp",
+    "bytes": 30844
+  },
+  "RODO": {
+    "file": "RODO.webp",
+    "bytes": 30202
+  },
+  "MARTELO": {
+    "file": "MARTELO.webp",
+    "bytes": 30880
+  },
+  "ESCADA": {
+    "file": "ESCADA.webp",
+    "bytes": 32318
+  },
+  "CADEADO": {
+    "file": "CADEADO.webp",
+    "bytes": 31404
+  },
+  "SHAMPOO": {
+    "file": "SHAMPOO.webp",
+    "bytes": 34116
+  },
+  "CONDICIONADOR": {
+    "file": "CONDICIONADOR.webp",
+    "bytes": 35222
+  },
+  "PASTA_DENTE": {
+    "file": "PASTA_DENTE.webp",
+    "bytes": 31768
+  },
+  "FIO_DENTAL": {
+    "file": "FIO_DENTAL.webp",
+    "bytes": 30402
+  },
+  "PAPEL_HIGIENICO": {
+    "file": "PAPEL_HIGIENICO.webp",
+    "bytes": 30448
+  },
+  "DESODORANTE": {
+    "file": "DESODORANTE.webp",
+    "bytes": 35628
+  },
+  "PERFUME": {
+    "file": "PERFUME.webp",
+    "bytes": 28228
+  },
+  "PENTE": {
+    "file": "PENTE.webp",
+    "bytes": 29766
+  },
+  "PENTEAR": {
+    "file": "PENTEAR.webp",
+    "bytes": 27396
+  },
+  "FAZER_BARBA": {
+    "file": "FAZER_BARBA.webp",
+    "bytes": 27492
+  },
+  "ALCOOL_GEL": {
+    "file": "ALCOOL_GEL.webp",
+    "bytes": 30458
+  },
+  "LIXEIRA": {
+    "file": "LIXEIRA.webp",
+    "bytes": 29282
+  },
+  "SALARIO": {
+    "file": "SALARIO.webp",
+    "bytes": 32284
+  },
+  "ECONOMIZAR": {
+    "file": "ECONOMIZAR.webp",
+    "bytes": 31420
+  },
+  "INVESTIR": {
+    "file": "INVESTIR.webp",
+    "bytes": 32776
+  },
+  "JUROS": {
+    "file": "JUROS.webp",
+    "bytes": 31684
+  },
+  "IMPOSTO": {
+    "file": "IMPOSTO.webp",
+    "bytes": 32148
+  },
+  "DIVIDA": {
+    "file": "DIVIDA.webp",
+    "bytes": 33076
+  },
+  "EMPRESTIMO": {
+    "file": "EMPRESTIMO.webp",
+    "bytes": 30622
+  },
+  "DESCONTO": {
+    "file": "DESCONTO.webp",
+    "bytes": 30070
+  },
+  "TROCO": {
+    "file": "TROCO.webp",
+    "bytes": 32038
+  },
+  "LUCRO": {
+    "file": "LUCRO.webp",
+    "bytes": 30492
+  },
+  "PREJUIZO": {
+    "file": "PREJUIZO.webp",
+    "bytes": 28894
+  },
+  "BOLETO": {
+    "file": "BOLETO.webp",
+    "bytes": 29980
+  },
+  "PRACA": {
+    "file": "PRACA.webp",
+    "bytes": 35208
+  },
+  "BIBLIOTECA": {
+    "file": "BIBLIOTECA.webp",
+    "bytes": 31344
+  },
+  "TEATRO": {
+    "file": "TEATRO.webp",
+    "bytes": 32152
+  },
+  "ESTADIO": {
+    "file": "ESTADIO.webp",
+    "bytes": 34456
+  },
+  "DELEGACIA": {
+    "file": "DELEGACIA.webp",
+    "bytes": 31648
+  },
+  "PREFEITURA": {
+    "file": "PREFEITURA.webp",
+    "bytes": 32130
+  },
+  "RODOVIARIA": {
+    "file": "RODOVIARIA.webp",
+    "bytes": 30088
+  },
+  "POSTO_GASOLINA": {
+    "file": "POSTO_GASOLINA.webp",
+    "bytes": 31316
+  },
+  "UNIVERSIDADE": {
+    "file": "UNIVERSIDADE.webp",
+    "bytes": 31408
+  },
+  "CEMITERIO": {
+    "file": "CEMITERIO.webp",
+    "bytes": 30570
+  },
+  "FEIRA": {
+    "file": "FEIRA.webp",
+    "bytes": 31762
+  },
+  "CARTORIO": {
+    "file": "CARTORIO.webp",
+    "bytes": 30768
+  },
+  "FORUM": {
+    "file": "FORUM.webp",
+    "bytes": 29358
+  },
+  "LANCHONETE": {
+    "file": "LANCHONETE.webp",
+    "bytes": 28362
+  },
+  "ACOUGUE": {
+    "file": "ACOUGUE.webp",
+    "bytes": 31256
+  },
+  "SALAO_BELEZA": {
+    "file": "SALAO_BELEZA.webp",
+    "bytes": 30144
+  },
+  "PET_SHOP": {
+    "file": "PET_SHOP.webp",
+    "bytes": 32058
+  },
+  "PRISAO": {
+    "file": "PRISAO.webp",
+    "bytes": 29322
+  },
+  "CARRO": {
+    "file": "CARRO.webp",
+    "bytes": 31026
+  },
+  "TREM_TRANSPORTE": {
+    "file": "TREM_TRANSPORTE.webp",
+    "bytes": 32730
+  },
+  "NAVIO": {
+    "file": "NAVIO.webp",
+    "bytes": 33902
+  },
+  "HELICOPTERO": {
+    "file": "HELICOPTERO.webp",
+    "bytes": 31366
+  },
+  "VAN": {
+    "file": "VAN.webp",
+    "bytes": 30174
+  },
+  "UBER": {
+    "file": "UBER.webp",
+    "bytes": 30800
+  },
+  "PATINETE": {
+    "file": "PATINETE.webp",
+    "bytes": 30220
+  },
+  "SKATE": {
+    "file": "SKATE.webp",
+    "bytes": 30514
+  },
+  "CANOA": {
+    "file": "CANOA.webp",
+    "bytes": 30038
+  },
+  "SUBMARINO": {
+    "file": "SUBMARINO.webp",
+    "bytes": 29390
+  },
+  "FOGUETE": {
+    "file": "FOGUETE.webp",
+    "bytes": 30674
+  },
+  "TELEFERICO": {
+    "file": "TELEFERICO.webp",
+    "bytes": 29692
+  },
+  "TURISMO": {
+    "file": "TURISMO.webp",
+    "bytes": 28390
+  },
+  "MALA": {
+    "file": "MALA.webp",
+    "bytes": 27548
+  },
+  "MAPA": {
+    "file": "MAPA.webp",
+    "bytes": 31516
+  },
+  "PASSAGEM": {
+    "file": "PASSAGEM.webp",
+    "bytes": 29718
+  },
+  "GUIA_TURISTICO": {
+    "file": "GUIA_TURISTICO.webp",
+    "bytes": 29842
+  },
+  "PASSEIO": {
+    "file": "PASSEIO.webp",
+    "bytes": 31428
+  },
+  "POUSADA": {
+    "file": "POUSADA.webp",
+    "bytes": 30578
+  },
+  "CAMERA": {
+    "file": "CAMERA.webp",
+    "bytes": 29148
+  },
+  "ILHA": {
+    "file": "ILHA.webp",
+    "bytes": 31946
+  },
+  "TRILHA": {
+    "file": "TRILHA.webp",
+    "bytes": 31442
+  },
+  "ESTRANGEIRO": {
+    "file": "ESTRANGEIRO.webp",
+    "bytes": 30526
+  },
+  "FRONTEIRA": {
+    "file": "FRONTEIRA.webp",
+    "bytes": 30728
   }
 }
