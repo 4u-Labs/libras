@@ -475,6 +475,33 @@
       descEn: 'ID, signature, password, basketball, volleyball, guitar, big numbers, and Brazilian holidays.',
       color: '#8b5cf6'
     }
+    ,{
+      id: 'inclusao_direitos',
+      icon: '💙',
+      titlePt: 'Inclusão & Direitos',
+      titleEn: 'Inclusion & Rights',
+      descPt: 'Inclusão, direito, cultura, sociedade, comunicação, identidade, pessoa, deficiência, luta e tradutor.',
+      descEn: 'Inclusion, rights, culture, society, communication, identity, disability, and sign language advocacy.',
+      color: '#38bdf8'
+    },
+    {
+      id: 'educacao_acao',
+      icon: '🎯',
+      titlePt: 'Educação & Ação',
+      titleEn: 'Education & Action',
+      descPt: 'Conhecimento, objetivo, incentivar, compreender, acreditar, apresentar, demonstrar e contribuir.',
+      descEn: 'Knowledge, goal, encourage, understand, believe, present, demonstrate, and contribute.',
+      color: '#10b981'
+    },
+    {
+      id: 'tech_digital',
+      icon: '💻',
+      titlePt: 'Tecnologia & Acesso Web',
+      titleEn: 'Technology & Web Access',
+      descPt: 'Tecnologia, aplicativo, navegador, baixar, instalar, site, gratuito, acessar, equipe e redes sociais.',
+      descEn: 'Technology, app, browser, download, install, website, free access, team, and social media.',
+      color: '#6366f1'
+    }
   ];
 
   // Compact builder for sign entries
@@ -3829,6 +3856,270 @@
     s('FLORIANOPOLIS', 'estados', 'Florianópolis', 'Florianópolis', '🌉', {
       f: ['bent', 'bent', 'ext', 'ext', 'ext'], motion: 'arc', face: 'happy',
       hsPt: 'Mão em F desenhando o arco da ponte sobre a ilha', hsEn: 'F-hand tracing bridge arc over the island'
+    }),
+    s('INCLUSAO', 'inclusao_direitos', 'Inclusão', 'Inclusion', '💙', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'close', face: 'happy',
+      hsPt: 'Duas mãos abertas unindo-se de fora para dentro diante do peito', hsEn: 'Both open hands coming together at chest'
+    }),
+    s('DIREITO', 'inclusao_direitos', 'Direito (Lei)', 'Right / Law', '⚖️', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'down',
+      hsPt: 'Mão direita deslizando de cima para baixo sobre a palma esquerda vertical', hsEn: 'Right hand sliding down vertical left palm'
+    }),
+    s('CULTURA', 'inclusao_direitos', 'Cultura', 'Culture', '🎭', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'forehead', motion: 'circle', face: 'happy',
+      hsPt: 'Mão em C girando suavemente perto da lateral da cabeça', hsEn: 'C-hand circling gently beside head/temple'
+    }),
+    s('SOCIEDADE', 'inclusao_direitos', 'Sociedade', 'Society', '🌐', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'circle', face: 'happy',
+      hsPt: 'Duas mãos em C/S desenhando círculo amplo horizontal diante do peito', hsEn: 'Hands tracing wide horizontal circle before chest'
+    }),
+    s('COMUNICACAO', 'inclusao_direitos', 'Comunicação', 'Communication', '💬', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chin', motion: 'oscillate', face: 'happy',
+      hsPt: 'Duas mãos em C alternando movimento da boca para frente em diálogo', hsEn: 'C-hands alternating forward from mouth in dialogue'
+    }),
+    s('IDENTIDADE', 'inclusao_direitos', 'Identidade', 'Identity', '🪪', {
+      f: ['ext', 'curled', 'curled', 'curled', 'curled'], motion: 'tap', face: 'happy',
+      hsPt: 'Polegar direito pressionando suavemente a palma esquerda aberta', hsEn: 'Right thumb pressing onto open left palm'
+    }),
+    s('PESSOA', 'inclusao_direitos', 'Pessoa', 'Person', '🧑', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'forehead', motion: 'down', face: 'happy',
+      hsPt: 'Mão em P tocando a testa e descendo diante do corpo', hsEn: 'P-hand touching forehead and lowering'
+    }),
+    s('DEFICIENCIA', 'inclusao_direitos', 'Deficiência', 'Disability', '♿', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'slide',
+      hsPt: 'Mão em D deslizando suavemente diante do peito', hsEn: 'D-hand sliding gently across chest'
+    }),
+    s('LUTA', 'inclusao_direitos', 'Luta / Lutar', 'Struggle / Fight', '✊', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'oscillate', face: 'negation',
+      hsPt: 'Dois punhos fechados alternando movimento firme para frente', hsEn: 'Closed fists alternating firmly forward'
+    }),
+    s('VISIBILIDADE', 'inclusao_direitos', 'Visibilidade', 'Visibility', '👁️', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'face', motion: 'open', face: 'happy',
+      hsPt: 'Duas mãos partindo dos olhos abrindo-se amplamente para frente', hsEn: 'Hands opening wide forward from eyes'
+    }),
+    s('VALORIZAR', 'inclusao_direitos', 'Valorizar', 'Value / Appreciate', '🌟', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'up', face: 'happy',
+      hsPt: 'Dedos em pinça tocando o peito e erguendo-se em destaque', hsEn: 'Pinching fingers lifting from chest with respect'
+    }),
+    s('CONSCIENTIZAR', 'inclusao_direitos', 'Conscientizar', 'Raise Awareness', '💡', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'forehead', motion: 'open',
+      hsPt: 'Indicador na têmpora abrindo a mão em direção ao interlocutor', hsEn: 'Index at temple opening toward listener'
+    }),
+    s('DATA', 'inclusao_direitos', 'Data', 'Date', '📅', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'tap', face: 'happy',
+      hsPt: 'Mão em D tocando suavemente a palma esquerda como calendário', hsEn: 'D-hand tapping open left palm like calendar'
+    }),
+    s('COMEMORAR', 'inclusao_direitos', 'Comemorar', 'Celebrate', '🎉', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'forehead', motion: 'shake', face: 'happy',
+      hsPt: 'Mãos abertas/em C balançando alegres no alto ao lado da cabeça', hsEn: 'Hands waving cheerfully overhead in celebration'
+    }),
+    s('HOMENAGEM', 'inclusao_direitos', 'Homenagem', 'Tribute / Honor', '🏅', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'arc', face: 'happy',
+      hsPt: 'Mão aberta saindo da testa em arco elegante para frente', hsEn: 'Open hand sweeping forward from forehead in tribute'
+    }),
+    s('NACIONAL', 'inclusao_direitos', 'Nacional', 'National', '🇧🇷', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'circle', face: 'happy',
+      hsPt: 'Mão em N fazendo movimento circular diante do peito', hsEn: 'N-hand circling neatly before chest'
+    }),
+    s('INTERNACIONAL_MUNDO', 'inclusao_direitos', 'Internacional / Mundial', 'International / World', '🌍', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'circle', face: 'happy',
+      hsPt: 'Duas mãos desenhando globo redondo à frente do peito', hsEn: 'Both hands outlining round globe before chest'
+    }),
+    s('TRADUTOR', 'inclusao_direitos', 'Tradutor', 'Translator / Interpreter', '🤟', {
+      f: ['curled', 'ext', 'ext', 'curled', 'ext'], motion: 'oscillate', face: 'happy',
+      hsPt: 'Duas mãos em V/abertas alternando giro no centro traduzindo', hsEn: 'Hands rotating alternately at center translating'
+    }),
+    s('CONHECIMENTO', 'educacao_acao', 'Conhecimento', 'Knowledge', '🧠', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'tap', face: 'happy',
+      hsPt: 'Mão aberta tocando a testa e recolhendo com firmeza', hsEn: 'Open hand tapping forehead with wisdom'
+    }),
+    s('OBJETIVO', 'educacao_acao', 'Objetivo / Meta', 'Goal / Objective', '🎯', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'straight',
+      hsPt: 'Indicador direito encontrando a ponta do indicador esquerdo firme', hsEn: 'Right index meeting left index tip firmly'
+    }),
+    s('INCENTIVAR', 'educacao_acao', 'Incentivar', 'Encourage', '🙌', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'up', face: 'happy',
+      hsPt: 'Duas mãos empurrando suavemente para cima apoiando alguém', hsEn: 'Both hands lifting gently upward in encouragement'
+    }),
+    s('COMPREENDER', 'educacao_acao', 'Compreender', 'Comprehend / Understand', '💡', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'forehead', motion: 'close', face: 'happy',
+      hsPt: 'Mão fechando-se suavemente junto à testa assimilando ideia', hsEn: 'Hand closing gently by forehead grasping idea'
+    }),
+    s('ACREDITAR', 'educacao_acao', 'Acreditar', 'Believe', '🤝', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'forehead', motion: 'down', face: 'happy',
+      hsPt: 'Indicador tocando a testa e descendo firme sobre a palma esquerda', hsEn: 'Index touching forehead and landing on left palm'
+    }),
+    s('OPORTUNIDADE', 'educacao_acao', 'Oportunidade', 'Opportunity', '🚪', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'arc', face: 'happy',
+      hsPt: 'Mão em O avançando rapidamente em arco aproveitando momento', hsEn: 'O-hand sweeping forward in arc'
+    }),
+    s('APRESENTAR', 'educacao_acao', 'Apresentar', 'Present / Introduce', '🎤', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'push', face: 'happy',
+      hsPt: 'Duas mãos abertas com palmas para cima estendendo ao público', hsEn: 'Open upward palms presenting forward'
+    }),
+    s('DEMONSTRAR', 'educacao_acao', 'Demonstrar', 'Demonstrate / Show', '👀', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'push', face: 'happy',
+      hsPt: 'Mão exibindo e apontando sobre a palma esquerda aberta', hsEn: 'Hand pointing and showing over open left palm'
+    }),
+    s('FUNCIONAR', 'educacao_acao', 'Funcionar', 'Work / Operate', '⚙️', {
+      f: ['ext', 'curled', 'curled', 'curled', 'curled'], motion: 'push', face: 'happy',
+      hsPt: 'Dois polegares para cima movendo-se juntos para frente', hsEn: 'Both thumbs-up moving forward together'
+    }),
+    s('CRIAR', 'educacao_acao', 'Criar', 'Create', '✨', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'forehead', motion: 'up', face: 'happy',
+      hsPt: 'Mão saindo da testa girando e abrindo em espiral criativa', hsEn: 'Hand spiraling upward from forehead'
+    }),
+    s('USAR', 'educacao_acao', 'Usar / Utilizar', 'Use / Utilize', '🛠️', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'circle', face: 'happy',
+      hsPt: 'Mão em U tocando e girando suavemente na palma', hsEn: 'U-hand circling gently against palm'
+    }),
+    s('DESENVOLVER', 'educacao_acao', 'Desenvolver', 'Develop', '📈', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'up', face: 'happy',
+      hsPt: 'Punhos fechados girando e subindo em espiral crescente', hsEn: 'Closed fists spiraling upward before chest'
+    }),
+    s('PRATICA', 'educacao_acao', 'Prática / Na Prática', 'Practice', '⚡', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'circle', face: 'happy',
+      hsPt: 'Dois punhos girando em movimento contínuo de execução', hsEn: 'Fists rotating continuously in execution'
+    }),
+    s('IMEDIATO', 'educacao_acao', 'Imediato / Imediatamente', 'Immediate', '⏱️', {
+      f: ['ext', 'curled', 'curled', 'curled', 'ext'], motion: 'down', face: 'happy',
+      hsPt: 'Mão em Y descendo rápido em um único toque firme', hsEn: 'Y-hand dropping in one quick firm tap'
+    }),
+    s('ALEM', 'educacao_acao', 'Além', 'Beyond / Furthermore', '🔭', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'arc', face: 'happy',
+      hsPt: 'Mão passando por cima da mão esquerda indo mais longe', hsEn: 'Hand arcing over left hand going farther'
+    }),
+    s('REPRESENTAR', 'educacao_acao', 'Representar', 'Represent', '🏛️', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'down', face: 'happy',
+      hsPt: 'Mão em R apoiando-se firmemente sobre a palma esquerda', hsEn: 'R-hand resting firmly onto open left palm'
+    }),
+    s('CONTRIBUIR', 'educacao_acao', 'Contribuir', 'Contribute', '🤲', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'close', face: 'happy',
+      hsPt: 'Duas mãos colocando algo juntas no centro compartilhado', hsEn: 'Both hands placing together at shared center'
+    }),
+    s('AMPLIAR', 'educacao_acao', 'Ampliar / Expandir', 'Expand / Broaden', '📐', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'open', face: 'happy',
+      hsPt: 'Mãos abrindo-se bem largo para os lados expandindo', hsEn: 'Hands spreading wide apart expanding'
+    }),
+    s('TECNOLOGIA', 'tech_digital', 'Tecnologia', 'Technology', '🔬', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'tap', face: 'happy',
+      hsPt: 'Dedo médio tocando com precisão a palma de apoio', hsEn: 'Middle finger tapping precisely on support palm'
+    }),
+    s('APLICATIVO', 'tech_digital', 'Aplicativo', 'App / Application', '📱', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'circle', face: 'happy',
+      hsPt: 'Mão em A desenhando quadrado de ícone sobre a palma esquerda', hsEn: 'A-hand tracing app icon square by left palm'
+    }),
+    s('NAVEGADOR', 'tech_digital', 'Navegador', 'Browser', '🌐', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'slide', face: 'happy',
+      hsPt: 'Duas mãos abertas deslizando sobre tela imaginária', hsEn: 'Open hands sliding across imaginary browser screen'
+    }),
+    s('BAIXAR', 'tech_digital', 'Baixar (Download)', 'Download', '⬇️', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'down', face: 'happy',
+      hsPt: 'Mão aberta descendo verticalmente para a palma esquerda', hsEn: 'Open hand moving downward to left palm'
+    }),
+    s('INSTALAR', 'tech_digital', 'Instalar', 'Install', '📲', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'down', face: 'happy',
+      hsPt: 'Mão encaixando firmemente de cima para baixo na palma esquerda', hsEn: 'Hand fitting firmly downward onto left palm'
+    }),
+    s('SITE', 'tech_digital', 'Site / Plataforma', 'Website / Platform', '💻', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'circle', face: 'happy',
+      hsPt: 'Indicador traçando contorno de página retangular à frente', hsEn: 'Index tracing rectangular web page outline'
+    }),
+    s('GRATUITO', 'tech_digital', 'Gratuito / Grátis', 'Free (No Cost)', '🆓', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'push', face: 'happy',
+      hsPt: 'Mão deslizando livremente para fora a partir do peito', hsEn: 'Hand gliding freely outward from chest'
+    }),
+    s('ACESSAR', 'tech_digital', 'Acessar / Acesso', 'Access', '🔓', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'slide', face: 'happy',
+      hsPt: 'Mão deslizando suavemente entrando por passagem na mão esquerda', hsEn: 'Hand sliding inward past upright left hand'
+    }),
+    s('CADASTRO', 'tech_digital', 'Cadastro / Login', 'Sign Up / Login', '📝', {
+      f: ['ext', 'curled', 'curled', 'curled', 'curled'], motion: 'tap', face: 'happy',
+      hsPt: 'Polegar anotando dados na palma esquerda aberta', hsEn: 'Thumb tapping entries onto open left palm'
+    }),
+    s('CONTA', 'tech_digital', 'Conta (Perfil)', 'Account', '👤', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'arc', face: 'happy',
+      hsPt: 'Mão em C tocando o peito identificando a própria conta', hsEn: 'C-hand tapping chest for personal account'
+    }),
+    s('SISTEMA', 'tech_digital', 'Sistema', 'System', '🖥️', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'oscillate', face: 'happy',
+      hsPt: 'Duas mãos em S alternando movimentos paralelos estruturados', hsEn: 'S-hands moving in structured parallel motion'
+    }),
+    s('TABLET', 'tech_digital', 'Tablet', 'Tablet', '📱', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'tap', face: 'happy',
+      hsPt: 'Duas mãos segurando tablet largo com polegar tocando a tela', hsEn: 'Hands holding wide tablet tapping screen'
+    }),
+    s('EQUIPE', 'tech_digital', 'Equipe', 'Team', '👥', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'circle', face: 'happy',
+      hsPt: 'Duas mãos em E desenhando círculo de grupo unido diante do peito', hsEn: 'E-hands tracing united team circle'
+    }),
+    s('EMPRESA', 'tech_digital', 'Empresa', 'Company / Business', '🏢', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'circle',
+      hsPt: 'Mão em E circulando firmemente diante do peito', hsEn: 'E-hand circling firmly before chest'
+    }),
+    s('IMPRENSA', 'tech_digital', 'Imprensa / Mídia', 'Press / Media', '📰', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'open', face: 'happy',
+      hsPt: 'Mãos em pinça abrindo a partir da boca divulgando notícias', hsEn: 'Pinching hands opening from mouth sharing news'
+    }),
+    s('PROFISSIONAL', 'tech_digital', 'Profissional', 'Professional', '💼', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chest', motion: 'tap', face: 'happy',
+      hsPt: 'Mão em P tocando o ombro/peito com postura profissional', hsEn: 'P-hand tapping shoulder/chest professionally'
+    }),
+    s('REDES_SOCIAIS', 'tech_digital', 'Redes Sociais', 'Social Media', '🌐', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'open', face: 'happy',
+      hsPt: 'Mãos com dedos entrelaçando em rede e expandindo para os lados', hsEn: 'Fingers interlocking like network and expanding'
+    }),
+    s('DIVULGAR', 'tech_digital', 'Divulgar', 'Promote / Share', '📢', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'open', face: 'happy',
+      hsPt: 'Mãos fechadas diante do peito abrindo-se amplamente ao público', hsEn: 'Hands opening wide outward from chest'
+    }),
+    s('TRANSFORMAR', 'verbos', 'Transformar', 'Transform', '🔄', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'circle', face: 'happy',
+      hsPt: 'Duas mãos girando uma ao redor da outra invertendo posição', hsEn: 'Both hands rotating around each other transforming'
+    }),
+    s('ELIMINAR', 'verbos', 'Eliminar', 'Eliminate / Remove', '🧹', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'slide', face: 'negation',
+      hsPt: 'Palma direita varrendo para fora por cima da palma esquerda', hsEn: 'Right palm sweeping outward over left palm'
+    }),
+    s('CONECTAR', 'verbos', 'Conectar', 'Connect', '🔗', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'close', face: 'happy',
+      hsPt: 'Polegares e indicadores engatando-se em elo firme ao centro', hsEn: 'Thumbs and index fingers linking at center'
+    }),
+    s('APROXIMAR', 'verbos', 'Aproximar', 'Bring Closer', '🫂', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'close', face: 'happy',
+      hsPt: 'Duas mãos abertas separadas aproximando-se suavemente ao centro', hsEn: 'Open hands moving closer together at center'
+    }),
+    s('ACONTECER', 'verbos', 'Acontecer', 'Happen / Occur', '✨', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'arc', face: 'happy',
+      hsPt: 'Palmas para baixo virando juntas para cima no centro', hsEn: 'Downward palms flipping upward together'
+    }),
+    s('FERRAMENTA', 'conectivos', 'Ferramenta', 'Tool', '🛠️', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'tap', face: 'happy',
+      hsPt: 'Punho direito batendo suavemente sobre o esquerdo em uso', hsEn: 'Right fist tapping left fist like tool'
+    }),
+    s('BARREIRA', 'conectivos', 'Barreira', 'Barrier / Obstacle', '🧱', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'close', face: 'negation',
+      hsPt: 'Mãos verticais erguidas formando muro diante do peito', hsEn: 'Vertical hands forming wall barrier before chest'
+    }),
+    s('QUALQUER', 'conectivos', 'Qualquer', 'Any / Whichever', '🤷', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'wave', face: 'happy',
+      hsPt: 'Mão com palma para cima balançando livremente lado a lado', hsEn: 'Upward palm waving side to side freely'
+    }),
+    s('AINDA', 'conectivos', 'Ainda', 'Still / Yet', '⏳', {
+      f: ['ext', 'curled', 'curled', 'curled', 'curled'], motion: 'straight',
+      hsPt: 'Dois polegares apontando para frente deslizando em linha contínua', hsEn: 'Thumbs sliding forward in continuous line'
+    }),
+    s('POSSIVEL', 'conectivos', 'Possível', 'Possible', '✅', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'down', face: 'happy',
+      hsPt: 'Duas mãos em S balançando para baixo juntas positivamente', hsEn: 'S-hands nodding downward together'
+    }),
+    s('ESPECIAL', 'conectivos', 'Especial', 'Special', '⭐', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'up', face: 'happy',
+      hsPt: 'Mão pinçando o indicador esquerdo e erguendo em destaque', hsEn: 'Hand lifting left index upward in distinction'
+    }),
+    s('OU', 'conectivos', 'Ou', 'Or', '🔀', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'oscillate', face: 'question',
+      hsPt: 'Indicador alternando apontamento entre esquerda e direita', hsEn: 'Index alternating left and right for choice'
     })
   ];
 
@@ -3907,6 +4198,8 @@
     { signId: 'UAI', promptPt: 'Qual expressão regional mineira é esta?', promptEn: 'Which Minas Gerais regional expression is this?', answer: 'UAI', options: ['UAI', 'OXENTE', 'BAH / TCHÊ', 'EITA'] },
     { signId: 'CAPOEIRA', promptPt: 'Qual arte marcial/luta brasileira é esta?', promptEn: 'Which Brazilian martial art is this?', answer: 'CAPOEIRA', options: ['CAPOEIRA', 'JUDÔ', 'CARATÊ', 'JIU-JÍTSU'] },
     { signId: 'ZOOLOGICO', promptPt: 'Qual lugar este sinal representa?', promptEn: 'Which place does this sign represent?', answer: 'ZOOLÓGICO', options: ['ZOOLÓGICO', 'SUPERMERCADO', 'ACADEMIA', 'PARQUE'] }
+    ,{ signId: 'INCLUSAO', promptPt: 'Qual conceito social este sinal representa?', promptEn: 'Which social concept does this sign represent?', answer: 'INCLUSÃO', options: ['INCLUSÃO', 'BARREIRA', 'CADASTRO', 'SISTEMA'] },
+    { signId: 'COMUNICACAO', promptPt: 'Qual ação fundamental este sinal expressa?', promptEn: 'Which fundamental action does this sign express?', answer: 'COMUNICAÇÃO', options: ['COMUNICAÇÃO', 'IMPRENSA', 'SITE', 'TABLET'] }
   ];
 
   const SIGN_MAP = Object.fromEntries(SIGNS.map((item) => [item.id, item]));
