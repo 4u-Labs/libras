@@ -722,6 +722,27 @@ canvas { max-width: 100%; }
 .help-list li { margin-bottom: 4px; }
 .help-list li:last-child { margin-bottom: 0; }
 .help-list strong { color: #f8fafc; }
+.help-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-size: 0.82rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.help-table th, .help-table td {
+  padding: 7px 10px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+.help-table thead th {
+  background: rgba(20, 184, 166, 0.14);
+  color: var(--teal-bright);
+  font-weight: 700;
+}
+.help-table tbody tr:last-child td { border-bottom: none; }
+.help-table td strong { color: #f8fafc; white-space: nowrap; }
 .pocket-sign-chips { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 12px; }
 
 /* Featured Bridge Tab, Home Bridge Bar, Textarea Speller, Infinite Dict & Sequence Player */

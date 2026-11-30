@@ -968,14 +968,33 @@
         ]
       },
       {
-        title: '🧭 Guide to the 5 Libras Fácil Tabs',
+        title: '🧭 Guide to the 6 Libras Fácil Tabs',
         items: [
-          '<strong>🎓 Learn:</strong> 5 themed trails (Alphabet & Numbers, Family & Home, Friends & Daily Life, Health & Emergency, Expressions & Dialogs) with local XP and streak.',
+          '<strong>🎓 Learn:</strong> 53 themed categories (771 signs) with local XP and daily streak.',
+          '<strong>✍️ Translator & Voice:</strong> Type or paste up to 3,000 characters (or speak into the mic), watch the <strong>Sequence Playback</strong> fullscreen, export a PNG card, or use <strong>Quick Pocket Bridge</strong>.',
+          '<strong>📖 Dictionary:</strong> Search all 771 signs with category filter, instant scroll loading, and compare Portuguese vs. Libras grammar.',
           '<strong>🤝 Welcome Kit:</strong> Pick 3–12 essential signs, generate a custom link, and share via WhatsApp with family, school, or coworkers.',
           '<strong>⚡ Arcade (60s):</strong> Match as many signs as possible in 60 seconds and send a WhatsApp family challenge.',
-          '<strong>📖 Dictionary & Bridge:</strong> Search all 771 signs, open fullscreen <strong>Quick Pocket Bridge</strong> phrases for instant communication, and compare Portuguese vs. Libras grammar.',
           '<strong>🔄 Portuguese L2:</strong> Bilingual mode (Libras ➔ written Portuguese) designed to support Deaf learners.'
         ]
+      },
+      {
+        title: '💙 National Deaf Day (Brazil) & Blue September',
+        items: [
+          '<strong>National Deaf Day (September 26):</strong> Celebrates Brazilian Deaf identity, culture, and community while raising awareness of accessibility, inclusion, rights, and the importance of Libras.',
+          'Officialized by <strong>Federal Law No. 11.796 (October 29, 2008)</strong>, honoring the founding of the <strong>National Institute for the Education of the Deaf (INES)</strong> in 1857.',
+          '<strong>Blue September 💙:</strong> The entire month of September is dedicated to visibility, valuing Deaf culture, and advocating for the rights of the Deaf community.'
+        ],
+        table: {
+          headers: ['Date', 'Celebration'],
+          rows: [
+            ['April 24', 'National Libras Day (Brazil)'],
+            ['September 21', 'National Day of Struggle for Persons with Disabilities'],
+            ['September 23', 'International Day of Sign Languages'],
+            ['September 26', 'National Deaf Day (Brazil)'],
+            ['September 30', 'International Sign Language Translator & Interpreter Day']
+          ]
+        }
       },
       {
         title: '🔒 100% Local Privacy & Offline App (PWA)',
@@ -1015,14 +1034,33 @@
         ]
       },
       {
-        title: '🧭 Guia das 5 Abas do Libras Fácil',
+        title: '🧭 Guia das 6 Abas do Libras Fácil',
         items: [
-          '<strong>🎓 Aprender:</strong> 5 trilhas afetivas (Alfabeto & Números, Família & Casa, Amigos & Dia a Dia, Saúde & Emergência, Expressões & Diálogos) com XP e sequência diária.',
+          '<strong>🎓 Aprender:</strong> 53 categorias temáticas (771 sinais) com XP e sequência diária.',
+          '<strong>✍️ Tradutor & Voz:</strong> digite ou cole textos longos (até 3.000 caracteres), fale no microfone, reproduza em sequência na tela cheia, baixe o cartão PNG ou use a <strong>Ponte Rápida de Bolso</strong>.',
+          '<strong>📖 Dicionário:</strong> pesquise os 771 sinais com filtro por categoria e compare Português vs. Gramática da Libras.',
           '<strong>🤝 Kit Boas-Vindas:</strong> selecione de 3 a 12 sinais essenciais, gere um link personalizado e envie no WhatsApp para família, escola ou colegas.',
           '<strong>⚡ Arcade (60s):</strong> acerte o máximo de sinais em 60 segundos com combo e desafie sua família no WhatsApp.',
-          '<strong>📖 Dicionário & Ponte:</strong> pesquise os 771 sinais, use frases prontas na <strong>Ponte Rápida de Bolso</strong> em tela cheia e compare Português vs. Gramática da Libras.',
           '<strong>🔄 Português L2:</strong> modo bilíngue (Libras ➔ Português escrito) para apoiar alunos surdos.'
         ]
+      },
+      {
+        title: '💙 Dia Nacional dos Surdos & Setembro Azul',
+        items: [
+          '<strong>Dia Nacional dos Surdos (26 de setembro):</strong> celebra a identidade, a cultura e a comunidade surda brasileira, além de promover a conscientização sobre acessibilidade, inclusão, direitos e a importância da Língua Brasileira de Sinais (Libras).',
+          'A data foi oficializada pela <strong>Lei Federal nº 11.796, de 29 de outubro de 2008</strong>, em homenagem à fundação do <strong>Instituto Nacional de Educação de Surdos (INES)</strong>, em 1857.',
+          '<strong>Setembro Azul 💙:</strong> todo o mês de setembro é dedicado à visibilidade, à valorização da cultura surda e à luta pelos direitos da comunidade surda.'
+        ],
+        table: {
+          headers: ['Data', 'Celebração'],
+          rows: [
+            ['24 de abril', 'Dia Nacional da Libras'],
+            ['21 de setembro', 'Dia Nacional de Luta da Pessoa com Deficiência'],
+            ['23 de setembro', 'Dia Internacional das Línguas de Sinais'],
+            ['26 de setembro', 'Dia Nacional dos Surdos'],
+            ['30 de setembro', 'Dia Internacional do Tradutor e Intérprete de Línguas de Sinais']
+          ]
+        }
       },
       {
         title: '🔒 Privacidade 100% Local & App Offline (PWA)',
@@ -1045,6 +1083,12 @@
         <ul class="help-list">
           ${sec.items.map((it) => `<li>${it}</li>`).join('')}
         </ul>
+        ${sec.table ? `
+          <table class="help-table">
+            <thead><tr>${sec.table.headers.map((h) => `<th>${h}</th>`).join('')}</tr></thead>
+            <tbody>${sec.table.rows.map((r) => `<tr><td><strong>${r[0]}</strong></td><td>${r[1]}</td></tr>`).join('')}</tbody>
+          </table>
+        ` : ''}
       </div>
     `).join('');
   }
