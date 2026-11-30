@@ -74,8 +74,8 @@
       pocket_desc: 'Precisa se comunicar agora? Toque em uma frase pronta para exibir os sinais em tela cheia.',
       grammar_title: '🧩 Português vs. Gramática da Libras',
       grammar_desc: 'Veja por que Libras não é "Português sinalizado" — tempo e tópico vêm primeiro.',
-      dict_title: '📖 Dicionário Visual (1.293 Sinais)',
-      trails_badge: '✨ 55 Categorias • 1.293 Sinais',
+      dict_title: '📖 Dicionário Visual (1.401 Sinais)',
+      trails_badge: '✨ 55 Categorias • 1.401 Sinais',
       trails_hint: 'Escolha um tema e explore Libras com a Bia',
       trails_all: 'Ver Todas (55)',
       trails_collapse: 'Recolher',
@@ -167,8 +167,8 @@
       pocket_desc: 'Need to communicate right now? Tap a phrase to display its animated signs fullscreen.',
       grammar_title: '🧩 Portuguese vs. Libras Grammar',
       grammar_desc: 'See why Libras is not "signed Portuguese" — time and topic come first.',
-      dict_title: '📖 Visual Dictionary (1,293 Signs)',
-      trails_badge: '✨ 55 Categories • 1,293 Signs',
+      dict_title: '📖 Visual Dictionary (1,401 Signs)',
+      trails_badge: '✨ 55 Categories • 1,401 Signs',
       trails_hint: 'Pick a topic and explore Libras with Bia',
       trails_all: 'View All (55)',
       trails_collapse: 'Collapse',
@@ -571,7 +571,7 @@
 
   // --- Tab 2: Kit de Boas-Vindas ---
   function getSignThumb(id) {
-    return `assets/signs-2d/${id === 'Ç' ? 'CEDILHA' : id}.webp?v=29`;
+    return `assets/signs-2d/${id === 'Ç' ? 'CEDILHA' : id}.webp?v=30`;
   }
   function mirrorCls() {
     return prog.handedness === 'left' ? 'mirror-left' : '';
@@ -970,9 +970,9 @@
       {
         title: '🧭 Guide to the 6 Libras Fácil Tabs',
         items: [
-          '<strong>🎓 Learn:</strong> 55 themed categories (1,293 signs) with local XP and daily streak.',
+          '<strong>🎓 Learn:</strong> 55 themed categories (1,401 signs) with local XP and daily streak.',
           '<strong>✍️ Translator & Voice:</strong> Type or paste up to 3,000 characters (or speak into the mic), watch the <strong>Sequence Playback</strong> fullscreen, export a PNG card, or use <strong>Quick Pocket Bridge</strong>.',
-          '<strong>📖 Dictionary:</strong> Search all 1,293 signs with category filter, instant scroll loading, and compare Portuguese vs. Libras grammar.',
+          '<strong>📖 Dictionary:</strong> Search all 1,401 signs with category filter, instant scroll loading, and compare Portuguese vs. Libras grammar.',
           '<strong>🤝 Welcome Kit:</strong> Pick 3–12 essential signs, generate a custom link, and share via WhatsApp with family, school, or coworkers.',
           '<strong>⚡ Arcade (60s):</strong> Match as many signs as possible in 60 seconds and send a WhatsApp family challenge.',
           '<strong>🔄 Portuguese L2:</strong> Bilingual mode (Libras ➔ written Portuguese) designed to support Deaf learners.'
@@ -1036,9 +1036,9 @@
       {
         title: '🧭 Guia das 6 Abas do Libras Fácil',
         items: [
-          '<strong>🎓 Aprender:</strong> 55 categorias temáticas (1.293 sinais) com XP e sequência diária.',
+          '<strong>🎓 Aprender:</strong> 55 categorias temáticas (1.401 sinais) com XP e sequência diária.',
           '<strong>✍️ Tradutor & Voz:</strong> digite ou cole textos longos (até 3.000 caracteres), fale no microfone, reproduza em sequência na tela cheia, baixe o cartão PNG ou use a <strong>Ponte Rápida de Bolso</strong>.',
-          '<strong>📖 Dicionário:</strong> pesquise os 1.293 sinais com filtro por categoria e compare Português vs. Gramática da Libras.',
+          '<strong>📖 Dicionário:</strong> pesquise os 1.401 sinais com filtro por categoria e compare Português vs. Gramática da Libras.',
           '<strong>🤝 Kit Boas-Vindas:</strong> selecione de 3 a 12 sinais essenciais, gere um link personalizado e envie no WhatsApp para família, escola ou colegas.',
           '<strong>⚡ Arcade (60s):</strong> acerte o máximo de sinais em 60 segundos com combo e desafie sua família no WhatsApp.',
           '<strong>🔄 Português L2:</strong> modo bilíngue (Libras ➔ Português escrito) para apoiar alunos surdos.'
@@ -1376,7 +1376,18 @@
       'AUTISTA':'AUTISMO','TEA':'AUTISMO','SINDROME DE DOWN':'SINDROME_DOWN',
       'DEFICIENCIA FISICA':'DEFICIENCIA_FISICA','DEFICIENCIA INTELECTUAL':'DEFICIENCIA_INTELECTUAL',
       'APARELHO AUDITIVO':'APARELHO_AUDITIVO','IMPLANTE COCLEAR':'IMPLANTE_COCLEAR',
-      'LEGENDAS':'LEGENDA','BILINGUE':'BILINGUISMO','GUIA INTERPRETE':'GUIA_INTERPRETE','PREFERENCIAL':'PRIORIDADE'
+      'LEGENDAS':'LEGENDA','BILINGUE':'BILINGUISMO','GUIA INTERPRETE':'GUIA_INTERPRETE','PREFERENCIAL':'PRIORIDADE',
+      'PLANO DE SAUDE':'PLANO_SAUDE','VITAMINAS':'VITAMINA',
+      'DIA NACIONAL DA LIBRAS':'DIA_LIBRAS','DIA DA LIBRAS':'DIA_LIBRAS',
+      'DIA NACIONAL DOS SURDOS':'DIA_SURDOS','DIA DOS SURDOS':'DIA_SURDOS',
+      'SETEMBRO AZUL':'SETEMBRO_AZUL','ESCOLA BILINGUE':'ESCOLA_BILINGUE','SINALIZAR':'SINALIZACAO',
+      'EDUCACAO FISICA':'EDUCACAO_FISICA','LAPIS DE COR':'LAPIS_DE_COR','GIZ DE CERA':'GIZ_DE_CERA','QUADRO':'LOUSA',
+      'ATRIZ':'ATOR','CANTOR':'MUSICO','CANTORA':'MUSICO','BARBEIRO':'CABELEIREIRO','COSTUREIRA':'COSTUREIRO','SOLDADO':'MILITAR',
+      'LAPTOP':'NOTEBOOK','TELA':'MONITOR','FONE DE OUVIDO':'FONE_OUVIDO','FONES':'FONE_OUVIDO',
+      'PEN DRIVE':'PEN_DRIVE','USB':'PEN_DRIVE','WI FI':'WIFI','BATERIA':'BATERIA_CARGA','PASTA':'ARQUIVO',
+      'DELETAR':'APAGAR','CONFIGURACOES':'CONFIGURACAO','INSTA':'INSTAGRAM','FACE':'FACEBOOK',
+      'LIVE':'LIVE_AO_VIVO','AO VIVO':'LIVE_AO_VIVO','VIRUS':'VIRUS_DIGITAL','NUVEM':'NUVEM_CLOUD','CLOUD':'NUVEM_CLOUD',
+      'BUSCAR':'PESQUISAR','CHAMADA DE VIDEO':'CHAMADA_VIDEO','VIDEOCHAMADA':'CHAMADA_VIDEO','COLAR TEXTO':'COLAR_DIGITAL'
     };
     Object.entries(ALIASES_PT).forEach(([k, sid]) => { WORD_MAP_PT[k] = sid; });
     const ALIASES_EN = {
@@ -1431,7 +1442,13 @@
       'INJECTION':'INJECAO','PRESCRIPTION':'RECEITA_MEDICA','XRAY':'RAIO_X','PILL':'COMPRIMIDO',
       'BLIND':'CEGO','BRAILLE':'BRAILLE','AUTISM':'AUTISMO','DEAFBLIND':'SURDOCEGO',
       'SUBTITLES':'LEGENDA','CAPTIONS':'LEGENDA','RAMP':'RAMPA','ELEVATOR':'ELEVADOR',
-      'EMPATHY':'EMPATIA','EQUALITY':'IGUALDADE'
+      'EMPATHY':'EMPATIA','EQUALITY':'IGUALDADE',
+      'BLUE SEPTEMBER':'SETEMBRO_AZUL','LIBRAS DAY':'DIA_LIBRAS','DEAF DAY':'DIA_SURDOS',
+      'MATH':'MATEMATICA','HISTORY':'HISTORIA','SCIENCE':'CIENCIAS','BIOLOGY':'BIOLOGIA','PHYSICS':'FISICA','CHEMISTRY':'QUIMICA',
+      'PENCIL':'LAPIS','ERASER':'BORRACHA','SCISSORS':'TESOURA','CALCULATOR':'CALCULADORA','DICTIONARY':'DICIONARIO',
+      'ARCHITECT':'ARQUITETO','SCIENTIST':'CIENTISTA','PILOT':'PILOTO','LAPTOP':'NOTEBOOK','KEYBOARD':'TECLADO',
+      'HEADPHONES':'FONE_OUVIDO','MICROPHONE':'MICROFONE','PRINTER':'IMPRESSORA','SEARCH':'PESQUISAR',
+      'BLOCK':'BLOQUEAR','VIDEO CALL':'CHAMADA_VIDEO'
     };
     Object.entries(ALIASES_EN).forEach(([k, sid]) => { WORD_MAP_EN[k] = sid; });
   })();

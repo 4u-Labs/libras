@@ -5170,5 +5170,437 @@
   "IGUALDADE": {
     "file": "IGUALDADE.webp",
     "bytes": 31630
+  },
+  "PARTO": {
+    "file": "PARTO.webp",
+    "bytes": 33740
+  },
+  "AMAMENTAR": {
+    "file": "AMAMENTAR.webp",
+    "bytes": 32864
+  },
+  "UTI": {
+    "file": "UTI.webp",
+    "bytes": 32090
+  },
+  "PLANO_SAUDE": {
+    "file": "PLANO_SAUDE.webp",
+    "bytes": 33240
+  },
+  "CARDIOLOGISTA": {
+    "file": "CARDIOLOGISTA.webp",
+    "bytes": 31578
+  },
+  "VITAMINA": {
+    "file": "VITAMINA.webp",
+    "bytes": 33056
+  },
+  "FENEIS": {
+    "file": "FENEIS.webp",
+    "bytes": 34286
+  },
+  "DIA_LIBRAS": {
+    "file": "DIA_LIBRAS.webp",
+    "bytes": 34828
+  },
+  "DIA_SURDOS": {
+    "file": "DIA_SURDOS.webp",
+    "bytes": 31584
+  },
+  "SETEMBRO_AZUL": {
+    "file": "SETEMBRO_AZUL.webp",
+    "bytes": 33260
+  },
+  "ESCOLA_BILINGUE": {
+    "file": "ESCOLA_BILINGUE.webp",
+    "bytes": 33394
+  },
+  "SINALIZACAO": {
+    "file": "SINALIZACAO.webp",
+    "bytes": 33972
+  },
+  "MATEMATICA": {
+    "file": "MATEMATICA.webp",
+    "bytes": 31608
+  },
+  "GEOGRAFIA": {
+    "file": "GEOGRAFIA.webp",
+    "bytes": 32722
+  },
+  "HISTORIA": {
+    "file": "HISTORIA.webp",
+    "bytes": 28800
+  },
+  "CIENCIAS": {
+    "file": "CIENCIAS.webp",
+    "bytes": 31494
+  },
+  "BIOLOGIA": {
+    "file": "BIOLOGIA.webp",
+    "bytes": 31674
+  },
+  "FISICA": {
+    "file": "FISICA.webp",
+    "bytes": 31406
+  },
+  "QUIMICA": {
+    "file": "QUIMICA.webp",
+    "bytes": 33154
+  },
+  "ARTES": {
+    "file": "ARTES.webp",
+    "bytes": 32370
+  },
+  "EDUCACAO_FISICA": {
+    "file": "EDUCACAO_FISICA.webp",
+    "bytes": 32492
+  },
+  "FILOSOFIA": {
+    "file": "FILOSOFIA.webp",
+    "bytes": 28198
+  },
+  "SOCIOLOGIA": {
+    "file": "SOCIOLOGIA.webp",
+    "bytes": 31402
+  },
+  "LITERATURA": {
+    "file": "LITERATURA.webp",
+    "bytes": 31290
+  },
+  "LAPIS": {
+    "file": "LAPIS.webp",
+    "bytes": 31902
+  },
+  "BORRACHA": {
+    "file": "BORRACHA.webp",
+    "bytes": 31754
+  },
+  "APONTADOR": {
+    "file": "APONTADOR.webp",
+    "bytes": 34760
+  },
+  "REGUA": {
+    "file": "REGUA.webp",
+    "bytes": 31810
+  },
+  "TESOURA": {
+    "file": "TESOURA.webp",
+    "bytes": 30820
+  },
+  "COLA": {
+    "file": "COLA.webp",
+    "bytes": 31438
+  },
+  "LAPIS_DE_COR": {
+    "file": "LAPIS_DE_COR.webp",
+    "bytes": 33538
+  },
+  "CANETINHA": {
+    "file": "CANETINHA.webp",
+    "bytes": 35280
+  },
+  "GIZ_DE_CERA": {
+    "file": "GIZ_DE_CERA.webp",
+    "bytes": 34126
+  },
+  "PINCEL": {
+    "file": "PINCEL.webp",
+    "bytes": 32048
+  },
+  "ESTOJO": {
+    "file": "ESTOJO.webp",
+    "bytes": 31590
+  },
+  "AGENDA": {
+    "file": "AGENDA.webp",
+    "bytes": 32970
+  },
+  "LOUSA": {
+    "file": "LOUSA.webp",
+    "bytes": 33316
+  },
+  "GIZ": {
+    "file": "GIZ.webp",
+    "bytes": 32870
+  },
+  "CALCULADORA": {
+    "file": "CALCULADORA.webp",
+    "bytes": 31612
+  },
+  "DICIONARIO": {
+    "file": "DICIONARIO.webp",
+    "bytes": 32328
+  },
+  "GRAMPEADOR": {
+    "file": "GRAMPEADOR.webp",
+    "bytes": 31242
+  },
+  "REDACAO": {
+    "file": "REDACAO.webp",
+    "bytes": 33128
+  },
+  "ARQUITETO": {
+    "file": "ARQUITETO.webp",
+    "bytes": 32752
+  },
+  "VETERINARIO": {
+    "file": "VETERINARIO.webp",
+    "bytes": 30910
+  },
+  "FARMACEUTICO": {
+    "file": "FARMACEUTICO.webp",
+    "bytes": 33454
+  },
+  "CONTADOR": {
+    "file": "CONTADOR.webp",
+    "bytes": 32750
+  },
+  "ADMINISTRADOR": {
+    "file": "ADMINISTRADOR.webp",
+    "bytes": 31418
+  },
+  "ECONOMISTA": {
+    "file": "ECONOMISTA.webp",
+    "bytes": 32588
+  },
+  "DESIGNER": {
+    "file": "DESIGNER.webp",
+    "bytes": 32676
+  },
+  "FOTOGRAFO": {
+    "file": "FOTOGRAFO.webp",
+    "bytes": 32222
+  },
+  "ARTISTA": {
+    "file": "ARTISTA.webp",
+    "bytes": 34128
+  },
+  "MUSICO": {
+    "file": "MUSICO.webp",
+    "bytes": 32134
+  },
+  "ATOR": {
+    "file": "ATOR.webp",
+    "bytes": 32170
+  },
+  "ESCRITOR": {
+    "file": "ESCRITOR.webp",
+    "bytes": 33806
+  },
+  "CIENTISTA": {
+    "file": "CIENTISTA.webp",
+    "bytes": 32700
+  },
+  "ASTRONAUTA": {
+    "file": "ASTRONAUTA.webp",
+    "bytes": 35224
+  },
+  "PILOTO": {
+    "file": "PILOTO.webp",
+    "bytes": 29868
+  },
+  "ELETRICISTA": {
+    "file": "ELETRICISTA.webp",
+    "bytes": 32510
+  },
+  "ENCANADOR": {
+    "file": "ENCANADOR.webp",
+    "bytes": 31442
+  },
+  "PEDREIRO": {
+    "file": "PEDREIRO.webp",
+    "bytes": 29760
+  },
+  "MARCENEIRO": {
+    "file": "MARCENEIRO.webp",
+    "bytes": 32108
+  },
+  "JARDINEIRO": {
+    "file": "JARDINEIRO.webp",
+    "bytes": 31256
+  },
+  "PADEIRO": {
+    "file": "PADEIRO.webp",
+    "bytes": 33980
+  },
+  "ACOUGUEIRO": {
+    "file": "ACOUGUEIRO.webp",
+    "bytes": 32266
+  },
+  "CABELEIREIRO": {
+    "file": "CABELEIREIRO.webp",
+    "bytes": 31362
+  },
+  "COSTUREIRO": {
+    "file": "COSTUREIRO.webp",
+    "bytes": 32176
+  },
+  "CARTEIRO": {
+    "file": "CARTEIRO.webp",
+    "bytes": 31672
+  },
+  "PORTEIRO": {
+    "file": "PORTEIRO.webp",
+    "bytes": 32438
+  },
+  "SEGURANCA": {
+    "file": "SEGURANCA.webp",
+    "bytes": 32246
+  },
+  "RECEPCIONISTA": {
+    "file": "RECEPCIONISTA.webp",
+    "bytes": 31106
+  },
+  "AGRICULTOR": {
+    "file": "AGRICULTOR.webp",
+    "bytes": 30460
+  },
+  "MILITAR": {
+    "file": "MILITAR.webp",
+    "bytes": 28812
+  },
+  "NOTEBOOK": {
+    "file": "NOTEBOOK.webp",
+    "bytes": 31810
+  },
+  "TECLADO": {
+    "file": "TECLADO.webp",
+    "bytes": 32110
+  },
+  "MOUSE": {
+    "file": "MOUSE.webp",
+    "bytes": 31658
+  },
+  "MONITOR": {
+    "file": "MONITOR.webp",
+    "bytes": 34220
+  },
+  "IMPRESSORA": {
+    "file": "IMPRESSORA.webp",
+    "bytes": 31016
+  },
+  "FONE_OUVIDO": {
+    "file": "FONE_OUVIDO.webp",
+    "bytes": 27050
+  },
+  "MICROFONE": {
+    "file": "MICROFONE.webp",
+    "bytes": 30606
+  },
+  "PEN_DRIVE": {
+    "file": "PEN_DRIVE.webp",
+    "bytes": 31594
+  },
+  "WIFI": {
+    "file": "WIFI.webp",
+    "bytes": 34388
+  },
+  "BLUETOOTH": {
+    "file": "BLUETOOTH.webp",
+    "bytes": 32426
+  },
+  "BATERIA_CARGA": {
+    "file": "BATERIA_CARGA.webp",
+    "bytes": 31910
+  },
+  "ARQUIVO": {
+    "file": "ARQUIVO.webp",
+    "bytes": 33638
+  },
+  "COPIAR": {
+    "file": "COPIAR.webp",
+    "bytes": 31988
+  },
+  "COLAR_DIGITAL": {
+    "file": "COLAR_DIGITAL.webp",
+    "bytes": 30216
+  },
+  "SALVAR": {
+    "file": "SALVAR.webp",
+    "bytes": 29854
+  },
+  "APAGAR": {
+    "file": "APAGAR.webp",
+    "bytes": 30254
+  },
+  "ATUALIZAR": {
+    "file": "ATUALIZAR.webp",
+    "bytes": 32058
+  },
+  "CONFIGURACAO": {
+    "file": "CONFIGURACAO.webp",
+    "bytes": 32078
+  },
+  "INSTAGRAM": {
+    "file": "INSTAGRAM.webp",
+    "bytes": 30786
+  },
+  "TIKTOK": {
+    "file": "TIKTOK.webp",
+    "bytes": 31862
+  },
+  "FACEBOOK": {
+    "file": "FACEBOOK.webp",
+    "bytes": 29560
+  },
+  "LINKEDIN": {
+    "file": "LINKEDIN.webp",
+    "bytes": 30942
+  },
+  "TELEGRAM": {
+    "file": "TELEGRAM.webp",
+    "bytes": 31974
+  },
+  "SPOTIFY": {
+    "file": "SPOTIFY.webp",
+    "bytes": 29694
+  },
+  "COMENTAR": {
+    "file": "COMENTAR.webp",
+    "bytes": 34856
+  },
+  "POSTAR": {
+    "file": "POSTAR.webp",
+    "bytes": 36512
+  },
+  "PERFIL": {
+    "file": "PERFIL.webp",
+    "bytes": 34754
+  },
+  "NOTIFICACAO": {
+    "file": "NOTIFICACAO.webp",
+    "bytes": 35392
+  },
+  "LIVE_AO_VIVO": {
+    "file": "LIVE_AO_VIVO.webp",
+    "bytes": 38320
+  },
+  "PODCAST": {
+    "file": "PODCAST.webp",
+    "bytes": 32386
+  },
+  "VIRUS_DIGITAL": {
+    "file": "VIRUS_DIGITAL.webp",
+    "bytes": 33738
+  },
+  "NUVEM_CLOUD": {
+    "file": "NUVEM_CLOUD.webp",
+    "bytes": 34864
+  },
+  "LINK": {
+    "file": "LINK.webp",
+    "bytes": 33390
+  },
+  "PESQUISAR": {
+    "file": "PESQUISAR.webp",
+    "bytes": 29616
+  },
+  "BLOQUEAR": {
+    "file": "BLOQUEAR.webp",
+    "bytes": 30492
+  },
+  "CHAMADA_VIDEO": {
+    "file": "CHAMADA_VIDEO.webp",
+    "bytes": 37896
   }
 }

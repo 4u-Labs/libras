@@ -6040,6 +6040,438 @@
     s('IGUALDADE', 'inclusao_direitos', 'Igualdade', 'Equality', '⚖️', {
       f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'close', face: 'happy',
       hsPt: 'Indicadores paralelos alinhados na mesma altura', hsEn: 'Parallel index fingers aligned at equal level'
+    }),
+    s('PARTO', 'saude', 'Parto / Dar à luz', 'Childbirth', '👶', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'open', face: 'happy',
+      hsPt: 'Mãos abertas saindo em gesto acolhedor de receber', hsEn: 'Open hands sweeping forward welcoming newborn'
+    }),
+    s('AMAMENTAR', 'saude', 'Amamentar', 'Breastfeed', '🤱', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'oscillate', face: 'happy',
+      hsPt: 'Braços cruzados balançando suaves diante do peito', hsEn: 'Crossed arms cradling gently before chest'
+    }),
+    s('UTI', 'saude', 'UTI', 'ICU', '🏥', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'arm', motion: 'tap', face: 'negation',
+      hsPt: 'Mão direita tocando o pulso esquerdo em cuidado urgente', hsEn: 'Right hand tapping left wrist in urgent care'
+    }),
+    s('PLANO_SAUDE', 'saude', 'Plano de saúde', 'Health insurance', '💳', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'arc', face: 'happy',
+      hsPt: 'Dedos desenhando retângulo pequeno diante do peito', hsEn: 'Fingers outlining small card rectangle at chest'
+    }),
+    s('CARDIOLOGISTA', 'saude', 'Cardiologista', 'Cardiologist', '🫀', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'tap',
+      hsPt: 'Mão tocando coração seguida de sinal de médico', hsEn: 'Hand tapping heart followed by doctor pulse sign'
+    }),
+    s('VITAMINA', 'saude', 'Vitamina', 'Vitamin', '💪', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chin', motion: 'up', face: 'happy',
+      hsPt: 'Mão em V nos lábios seguida de força no braço', hsEn: 'V-hand at lips followed by strong arm flex'
+    }),
+    s('FENEIS', 'inclusao_direitos', 'FENEIS', 'FENEIS', '🏛️', {
+      f: ['bent', 'bent', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'arc', face: 'happy',
+      hsPt: 'Mãos em F realizando movimento da federação', hsEn: 'F-hands performing federation motion at chest'
+    }),
+    s('DIA_LIBRAS', 'inclusao_direitos', 'Dia da Libras (24/04)', 'Libras Day', '🤟', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chest', motion: 'circle', face: 'happy',
+      hsPt: 'Sinal de dia combinado com mãos girando em Libras', hsEn: 'Day sign combined with hands circling for Libras'
+    }),
+    s('DIA_SURDOS', 'inclusao_direitos', 'Dia dos Surdos (26/09)', 'Deaf Day', '💙', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'face', motion: 'arc', face: 'happy',
+      hsPt: 'Sinal de dia combinado com sinal de surdo', hsEn: 'Day sign combined with Deaf sign ear to mouth'
+    }),
+    s('SETEMBRO_AZUL', 'inclusao_direitos', 'Setembro Azul', 'Blue September', '💙', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'up', face: 'happy',
+      hsPt: 'Mão direita deslizando sobre a palma em destaque azul', hsEn: 'Open hand gliding over palm in Blue September'
+    }),
+    s('ESCOLA_BILINGUE', 'inclusao_direitos', 'Escola bilíngue', 'Bilingual school', '🏫', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chest', motion: 'oscillate', face: 'happy',
+      hsPt: 'Duas mãos erguidas em V paralelo diante do peito', hsEn: 'Both hands raised in parallel V before chest'
+    }),
+    s('SINALIZACAO', 'inclusao_direitos', 'Sinalização', 'Signage / Signing', '🙌', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'oscillate', face: 'happy',
+      hsPt: 'Duas mãos alternando movimentos fluidos de Libras', hsEn: 'Both hands alternating fluid signing motion'
+    }),
+    s('MATEMATICA', 'educacao_acao', 'Matemática', 'Mathematics', '➗', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'circle',
+      hsPt: 'Mão em M girando sobre a palma esquerda aberta', hsEn: 'M-hand circling over open left palm'
+    }),
+    s('GEOGRAFIA', 'educacao_acao', 'Geografia', 'Geography', '🌍', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'circle',
+      hsPt: 'Mãos em G desenhando globo terrestre no centro', hsEn: 'G-hands outlining round Earth globe at chest'
+    }),
+    s('HISTORIA', 'educacao_acao', 'História', 'History', '📜', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chest', motion: 'arc',
+      hsPt: 'Mão em H girando para trás sobre o ombro', hsEn: 'H-hand sweeping backward over shoulder'
+    }),
+    s('CIENCIAS', 'educacao_acao', 'Ciências', 'Science', '🧪', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'oscillate',
+      hsPt: 'Mãos em C alternando movimento de tubos de ensaio', hsEn: 'C-hands alternating pouring test tubes'
+    }),
+    s('BIOLOGIA', 'educacao_acao', 'Biologia', 'Biology', '🧬', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'circle', face: 'happy',
+      hsPt: 'Mão em B repetindo círculo diante do peito', hsEn: 'B-hand circling gently before chest'
+    }),
+    s('FISICA', 'educacao_acao', 'Física', 'Physics', '⚛️', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'tap',
+      hsPt: 'Indicadores chocando em movimento de energia', hsEn: 'Index fingers colliding in energy impact'
+    }),
+    s('QUIMICA', 'educacao_acao', 'Química', 'Chemistry', '⚗️', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'oscillate',
+      hsPt: 'Mãos em Q alternando mistura de líquidos', hsEn: 'Q-hands alternating mixing lab liquids'
+    }),
+    s('ARTES', 'educacao_acao', 'Artes', 'Arts', '🎨', {
+      f: ['curled', 'curled', 'curled', 'curled', 'ext'], motion: 'slide', face: 'happy',
+      hsPt: 'Dedo mínimo desenhando ondas livres na palma', hsEn: 'Pinky tracing wavy brush strokes on palm'
+    }),
+    s('EDUCACAO_FISICA', 'educacao_acao', 'Educação Física', 'Physical Education', '🏃', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'oscillate', face: 'happy',
+      hsPt: 'Mãos alternando movimento esportivo nos braços', hsEn: 'Hands alternating athletic exercise motion'
+    }),
+    s('FILOSOFIA', 'educacao_acao', 'Filosofia', 'Philosophy', '🦉', {
+      f: ['bent', 'bent', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'circle',
+      hsPt: 'Mão em F girando lentamente perto da testa', hsEn: 'F-hand circling slowly near forehead'
+    }),
+    s('SOCIOLOGIA', 'educacao_acao', 'Sociologia', 'Sociology', '👥', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'circle',
+      hsPt: 'Mão em S desenhando círculo de sociedade', hsEn: 'S-hand tracing circle of society at chest'
+    }),
+    s('LITERATURA', 'educacao_acao', 'Literatura', 'Literature', '📖', {
+      f: ['ext', 'ext', 'curled', 'curled', 'curled'], motion: 'slide', face: 'happy',
+      hsPt: 'Mão em L deslizando sobre a palma em livro', hsEn: 'L-hand sliding across open book palm'
+    }),
+    s('LAPIS', 'escola', 'Lápis', 'Pencil', '✏️', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'down',
+      hsPt: 'Indicador nos lábios escrevendo na palma esquerda', hsEn: 'Index from lips writing onto left palm'
+    }),
+    s('BORRACHA', 'escola', 'Borracha', 'Eraser', '🧽', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'oscillate',
+      hsPt: 'Mão fechada esfregando em vai-e-vem na palma', hsEn: 'Closed hand rubbing back and forth erasing'
+    }),
+    s('APONTADOR', 'escola', 'Apontador', 'Sharpener', '✏️', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'circle', face: 'happy',
+      hsPt: 'Indicador esquerdo girando dentro da mão em C', hsEn: 'Left index twisting inside right C-hand'
+    }),
+    s('REGUA', 'escola', 'Régua', 'Ruler', '📏', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'straight',
+      hsPt: 'Indicador riscando linha reta ao longo da palma', hsEn: 'Index drawing straight line along flat hand'
+    }),
+    s('TESOURA', 'escola', 'Tesoura', 'Scissors', '✂️', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'oscillate',
+      hsPt: 'Indicador e médio abrindo e fechando em corte', hsEn: 'Index and middle snipping like scissors'
+    }),
+    s('COLA', 'escola', 'Cola', 'Glue', '🧴', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'down', face: 'happy',
+      hsPt: 'Mão pingando cola e unindo na palma esquerda', hsEn: 'Hand squeezing glue onto left palm'
+    }),
+    s('LAPIS_DE_COR', 'escola', 'Lápis de cor', 'Colored pencil', '🖍️', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chin', motion: 'oscillate', face: 'happy',
+      hsPt: 'Sinal de lápis combinado com cor no queixo', hsEn: 'Pencil sign combined with color flutter'
+    }),
+    s('CANETINHA', 'escola', 'Canetinha', 'Marker pen', '🖊️', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'arc', face: 'happy',
+      hsPt: 'Mão tirando tampa e colorindo traços largos', hsEn: 'Hand uncapping marker and drawing broad strokes'
+    }),
+    s('GIZ_DE_CERA', 'escola', 'Giz de cera', 'Crayon', '🖍️', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'oscillate', face: 'happy',
+      hsPt: 'Mão segurando bastão curto colorindo forte', hsEn: 'Hand gripping short crayon coloring firmly'
+    }),
+    s('PINCEL', 'escola', 'Pincel', 'Paintbrush', '🖌️', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'slide', face: 'happy',
+      hsPt: 'Mão deslizando pinceladas suaves no ar', hsEn: 'Hand sweeping soft paintbrush strokes'
+    }),
+    s('ESTOJO', 'escola', 'Estojo', 'Pencil case', '🎒', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'slide', face: 'happy',
+      hsPt: 'Mão puxando zíper horizontal abrindo estojo', hsEn: 'Hand zipping open horizontal pencil case'
+    }),
+    s('AGENDA', 'escola', 'Agenda', 'Planner / Agenda', '📔', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'tap', face: 'happy',
+      hsPt: 'Mãos abrindo caderninho anotando compromissos', hsEn: 'Hands opening planner and jotting notes'
+    }),
+    s('LOUSA', 'escola', 'Quadro / Lousa', 'Blackboard', '🟩', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'open', face: 'happy',
+      hsPt: 'Mãos desenhando retângulo largo de quadro à frente', hsEn: 'Hands outlining wide wall blackboard'
+    }),
+    s('GIZ', 'escola', 'Giz', 'Chalk', '✏️', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'forehead', motion: 'slide',
+      hsPt: 'Dedos escrevendo no alto da lousa imaginária', hsEn: 'Fingers writing high on imaginary board'
+    }),
+    s('CALCULADORA', 'escola', 'Calculadora', 'Calculator', '🧮', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'tap',
+      hsPt: 'Dedos digitando teclas rápidas sobre a palma', hsEn: 'Fingers tapping calculator keys on palm'
+    }),
+    s('DICIONARIO', 'escola', 'Dicionário', 'Dictionary', '📚', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'down',
+      hsPt: 'Mãos abrindo livro grosso procurando palavras', hsEn: 'Hands opening thick book scanning words down'
+    }),
+    s('GRAMPEADOR', 'escola', 'Grampeador', 'Stapler', '📎', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'down',
+      hsPt: 'Mão batendo firme grampeando sobre a esquerda', hsEn: 'Hand pressing down stapling onto left hand'
+    }),
+    s('REDACAO', 'escola', 'Redação', 'Essay', '📝', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'slide',
+      hsPt: 'Mão escrevendo linhas seguidas na palma esquerda', hsEn: 'Hand writing organized essay lines on palm'
+    }),
+    s('ARQUITETO', 'profissoes', 'Arquiteto', 'Architect', '📐', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'down', face: 'happy',
+      hsPt: 'Mão em A desenhando planta e projeto', hsEn: 'A-hand drafting architectural plan on palm'
+    }),
+    s('VETERINARIO', 'profissoes', 'Veterinário', 'Veterinarian', '🐾', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'arm', motion: 'tap', face: 'happy',
+      hsPt: 'Mão em V combinada com cuidado médico animal', hsEn: 'V-hand combined with animal medical care'
+    }),
+    s('FARMACEUTICO', 'profissoes', 'Farmacêutico', 'Pharmacist', '💊', {
+      f: ['bent', 'bent', 'ext', 'ext', 'ext'], motion: 'circle',
+      hsPt: 'Mão em F misturando remédio no pilão', hsEn: 'F-hand grinding medicine in mortar palm'
+    }),
+    s('CONTADOR', 'profissoes', 'Contador', 'Accountant', '📊', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'tap',
+      hsPt: 'Dedos contando valores e digitando planilha', hsEn: 'Fingers counting figures in spreadsheet'
+    }),
+    s('ADMINISTRADOR', 'profissoes', 'Administrador', 'Administrator', '💼', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'oscillate',
+      hsPt: 'Mãos em A dirigindo processos à frente', hsEn: 'A-hands managing processes ahead'
+    }),
+    s('ECONOMISTA', 'profissoes', 'Economista', 'Economist', '📈', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'arc',
+      hsPt: 'Mão em E com gráfico financeiro em curva', hsEn: 'E-hand tracing financial chart curve'
+    }),
+    s('DESIGNER', 'profissoes', 'Designer', 'Designer', '🎨', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'arc', face: 'happy',
+      hsPt: 'Mão em D desenhando traços criativos modernos', hsEn: 'D-hand drawing sleek design curve'
+    }),
+    s('FOTOGRAFO', 'profissoes', 'Fotógrafo', 'Photographer', '📷', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'face', motion: 'tap', face: 'happy',
+      hsPt: 'Indicador clicando câmera seguido de pessoa', hsEn: 'Index clicking shutter followed by person'
+    }),
+    s('ARTISTA', 'profissoes', 'Artista', 'Artist', '🎭', {
+      f: ['curled', 'curled', 'curled', 'curled', 'ext'], loc: 'chest', motion: 'up', face: 'happy',
+      hsPt: 'Dedo mínimo desenhando no ar com beleza', hsEn: 'Pinky sketching artistically upward'
+    }),
+    s('MUSICO', 'profissoes', 'Músico', 'Musician', '🎵', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'oscillate', face: 'happy',
+      hsPt: 'Mão regendo ritmo musical no ar', hsEn: 'Hand conducting musical rhythm gently'
+    }),
+    s('ATOR', 'profissoes', 'Ator / Atriz', 'Actor / Actress', '🎭', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'circle', face: 'happy',
+      hsPt: 'Mãos em A alternando movimentos teatrais', hsEn: 'A-hands alternating theatrical motion'
+    }),
+    s('ESCRITOR', 'profissoes', 'Escritor', 'Writer', '✍️', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'slide', face: 'happy',
+      hsPt: 'Mão escrevendo continuamente com fluidez', hsEn: 'Hand writing fluidly across left palm'
+    }),
+    s('CIENTISTA', 'profissoes', 'Cientista', 'Scientist', '🔬', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'oscillate',
+      hsPt: 'Mãos despejando tubos de ensaio alternados', hsEn: 'Hands pouring alternating lab test tubes'
+    }),
+    s('ASTRONAUTA', 'profissoes', 'Astronauta', 'Astronaut', '🧑‍🚀', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'forehead', motion: 'arc', face: 'happy',
+      hsPt: 'Mãos colocando capacete redondo na cabeça', hsEn: 'Hands placing round astronaut helmet'
+    }),
+    s('PILOTO', 'profissoes', 'Piloto', 'Pilot', '✈️', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'push',
+      hsPt: 'Mãos segurando manche de avião à frente', hsEn: 'Hands gripping airplane control yoke forward'
+    }),
+    s('ELETRICISTA', 'profissoes', 'Eletricista', 'Electrician', '⚡', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'tap',
+      hsPt: 'Indicadores tocando em faísca elétrica', hsEn: 'Index fingers sparking like electricity'
+    }),
+    s('ENCANADOR', 'profissoes', 'Encanador', 'Plumber', '🔧', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'circle',
+      hsPt: 'Mão em C segurando cano com chave girando', hsEn: 'C-hand holding pipe while wrench turns'
+    }),
+    s('PEDREIRO', 'profissoes', 'Pedreiro', 'Bricklayer', '🧱', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'arc', face: 'happy',
+      hsPt: 'Mão assentando tijolos com colher de pedreiro', hsEn: 'Hand troweling mortar onto bricks'
+    }),
+    s('MARCENEIRO', 'profissoes', 'Marceneiro', 'Carpenter', '🪚', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'arm', motion: 'oscillate',
+      hsPt: 'Mão em serrote cortando madeira em vai-e-vem', hsEn: 'Hand sawing wood back and forth on arm'
+    }),
+    s('JARDINEIRO', 'profissoes', 'Jardineiro', 'Gardener', '🌿', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'down', face: 'happy',
+      hsPt: 'Mãos podando flores e plantas com tesoura', hsEn: 'Hands trimming garden plants gently'
+    }),
+    s('PADEIRO', 'profissoes', 'Padeiro', 'Baker', '🥖', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'down', face: 'happy',
+      hsPt: 'Duas mãos sovando massa de pão na mesa', hsEn: 'Both hands kneading bread dough firmly'
+    }),
+    s('ACOUGUEIRO', 'profissoes', 'Açougueiro', 'Butcher', '🥩', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'down',
+      hsPt: 'Mão fatiando peças sobre balcão esquerdo', hsEn: 'Hand slicing meat cuts onto left palm'
+    }),
+    s('CABELEIREIRO', 'profissoes', 'Cabeleireiro', 'Hairdresser', '💇', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'cheek', motion: 'oscillate', face: 'happy',
+      hsPt: 'Dedos em tesoura cortando mechas perto do rosto', hsEn: 'Scissors fingers trimming hair near cheek'
+    }),
+    s('COSTUREIRO', 'profissoes', 'Costureiro', 'Tailor / Seamstress', '🪡', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'arc',
+      hsPt: 'Pinça puxando agulha e linha em pontos', hsEn: 'Pinch stitching needle and thread'
+    }),
+    s('CARTEIRO', 'profissoes', 'Carteiro', 'Mail carrier', '📬', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'push', face: 'happy',
+      hsPt: 'Mão selando e entregando carta para frente', hsEn: 'Hand stamping and delivering letter forward'
+    }),
+    s('PORTEIRO', 'profissoes', 'Porteiro', 'Doorman', '🚪', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'circle', face: 'happy',
+      hsPt: 'Mão girando chave recebendo visitantes', hsEn: 'Hand turning key welcoming visitors'
+    }),
+    s('SEGURANCA', 'profissoes', 'Segurança', 'Security guard', '🛡️', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'push', face: 'negation',
+      hsPt: 'Postura alerta observando ambiente com firmeza', hsEn: 'Alert guard posture scanning surroundings'
+    }),
+    s('RECEPCIONISTA', 'profissoes', 'Recepcionista', 'Receptionist', '🛎️', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'push', face: 'happy',
+      hsPt: 'Mão cumprimentando e atendendo no balcão', hsEn: 'Hand greeting and assisting at desk'
+    }),
+    s('AGRICULTOR', 'profissoes', 'Agricultor', 'Farmer', '🌾', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'down', face: 'happy',
+      hsPt: 'Mão semeando sementes no solo da plantação', hsEn: 'Hand sowing seeds downward on farm'
+    }),
+    s('MILITAR', 'profissoes', 'Militar / Soldado', 'Soldier / Military', '🎖️', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'tap',
+      hsPt: 'Mão plana em continência firme na testa', hsEn: 'Flat hand saluting firmly at forehead'
+    }),
+    s('NOTEBOOK', 'tech_digital', 'Notebook / Laptop', 'Laptop', '💻', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'open', face: 'happy',
+      hsPt: 'Palmas abrindo em L como tela articulada', hsEn: 'Palms hinging open like laptop screen'
+    }),
+    s('TECLADO', 'tech_digital', 'Teclado', 'Keyboard', '⌨️', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'tap',
+      hsPt: 'Dedos das duas mãos digitando em fileira', hsEn: 'Both hands typing keys along row'
+    }),
+    s('MOUSE', 'tech_digital', 'Mouse', 'Mouse (computer)', '🖱️', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'tap',
+      hsPt: 'Mão curvada clicando botão esquerdo do mouse', hsEn: 'Curved hand sliding and clicking mouse'
+    }),
+    s('MONITOR', 'tech_digital', 'Monitor / Tela', 'Monitor / Screen', '🖥️', {
+      f: ['ext', 'ext', 'curled', 'curled', 'curled'], loc: 'face', motion: 'open', face: 'happy',
+      hsPt: 'Indicadores desenhando retângulo largo de tela', hsEn: 'Index fingers framing wide monitor screen'
+    }),
+    s('IMPRESSORA', 'tech_digital', 'Impressora', 'Printer', '🖨️', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'slide',
+      hsPt: 'Mão deslizando folhas impressas para frente', hsEn: 'Hand sliding printed sheet outward'
+    }),
+    s('FONE_OUVIDO', 'tech_digital', 'Fone de ouvido', 'Headphones', '🎧', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'face', motion: 'close', face: 'happy',
+      hsPt: 'Mãos em concha encaixando sobre as orelhas', hsEn: 'Cupped hands fitting over both ears'
+    }),
+    s('MICROFONE', 'tech_digital', 'Microfone', 'Microphone', '🎙️', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'tap', face: 'happy',
+      hsPt: 'Mão em S segurando microfone diante da boca', hsEn: 'S-hand holding microphone before mouth'
+    }),
+    s('PEN_DRIVE', 'tech_digital', 'Pen drive / USB', 'USB flash drive', '💾', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'slide',
+      hsPt: 'Pinça encaixando conector na lateral esquerda', hsEn: 'Pinch plugging USB stick into left hand'
+    }),
+    s('WIFI', 'tech_digital', 'Wi-Fi', 'Wi-Fi', '📶', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'open', face: 'happy',
+      hsPt: 'Mão abrindo ondas em leque irradiando acima', hsEn: 'Hand radiating Wi-Fi wave arcs upward'
+    }),
+    s('BLUETOOTH', 'tech_digital', 'Bluetooth', 'Bluetooth', '📡', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'tap',
+      hsPt: 'Mão em B conectando sem fio no ar', hsEn: 'B-hand pairing wirelessly in air'
+    }),
+    s('BATERIA_CARGA', 'tech_digital', 'Bateria (carga)', 'Battery', '🔋', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'up', face: 'happy',
+      hsPt: 'Mão indicando nível de carga subindo na barra', hsEn: 'Hand showing rising battery charge level'
+    }),
+    s('ARQUIVO', 'tech_digital', 'Arquivo / Pasta', 'File / Folder', '📁', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'close', face: 'happy',
+      hsPt: 'Mãos formando pasta guardando documento dentro', hsEn: 'Hands folding folder storing file inside'
+    }),
+    s('COPIAR', 'tech_digital', 'Copiar', 'Copy', '📋', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'close', face: 'happy',
+      hsPt: 'Mão em garra puxando dado da palma e fechando', hsEn: 'Claw hand grabbing copy from left palm'
+    }),
+    s('COLAR_DIGITAL', 'tech_digital', 'Colar (digital)', 'Paste', '📋', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'down', face: 'happy',
+      hsPt: 'Mão fechada abrindo e fixando dado na palma', hsEn: 'Closed hand opening and pasting onto palm'
+    }),
+    s('SALVAR', 'tech_digital', 'Salvar', 'Save', '💾', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'down', face: 'happy',
+      hsPt: 'Mão guardando dado na palma com firmeza', hsEn: 'Hand saving file firmly onto left palm'
+    }),
+    s('APAGAR', 'tech_digital', 'Apagar / Deletar', 'Delete', '🗑️', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'slide', face: 'negation',
+      hsPt: 'Mão varrendo conteúdo da palma para o lado', hsEn: 'Hand sweeping content off left palm'
+    }),
+    s('ATUALIZAR', 'tech_digital', 'Atualizar', 'Update / Refresh', '🔄', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'circle', face: 'happy',
+      hsPt: 'Duas mãos girando em setas circulares de refresh', hsEn: 'Both hands rotating in refresh loop'
+    }),
+    s('CONFIGURACAO', 'tech_digital', 'Configuração', 'Settings', '⚙️', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'circle',
+      hsPt: 'Mãos em engrenagem girando e ajustando opções', hsEn: 'Hands rotating gears adjusting settings'
+    }),
+    s('INSTAGRAM', 'tech_digital', 'Instagram', 'Instagram', '📸', {
+      f: ['ext', 'ext', 'curled', 'curled', 'curled'], loc: 'face', motion: 'tap', face: 'happy',
+      hsPt: 'Mãos fazendo câmera clicando diante do rosto', hsEn: 'Hands framing Instagram camera click'
+    }),
+    s('TIKTOK', 'tech_digital', 'TikTok', 'TikTok', '🎵', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'oscillate', face: 'happy',
+      hsPt: 'Mãos alternando batida rítmica de vídeo curto', hsEn: 'Hands tapping rhythmic short-video beat'
+    }),
+    s('FACEBOOK', 'tech_digital', 'Facebook', 'Facebook', '📘', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'cheek', motion: 'tap', face: 'happy',
+      hsPt: 'Mão em F tocando levemente a bochecha', hsEn: 'F-hand tapping cheek for Facebook'
+    }),
+    s('LINKEDIN', 'tech_digital', 'LinkedIn', 'LinkedIn', '💼', {
+      f: ['ext', 'ext', 'curled', 'curled', 'curled'], motion: 'down', face: 'happy',
+      hsPt: 'Mão em L conectando com trabalho em rede', hsEn: 'L-hand connecting with professional network'
+    }),
+    s('TELEGRAM', 'tech_digital', 'Telegram', 'Telegram', '✈️', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chest', motion: 'push', face: 'happy',
+      hsPt: 'Mão em aviãozinho lançando mensagem rápido', hsEn: 'Paper-plane hand sending message forward'
+    }),
+    s('SPOTIFY', 'tech_digital', 'Spotify', 'Spotify', '🎧', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'face', motion: 'oscillate', face: 'happy',
+      hsPt: 'Fones no ouvido com ondas musicais subindo', hsEn: 'Headphones on ears with rising music waves'
+    }),
+    s('COMENTAR', 'tech_digital', 'Comentar', 'Comment', '💬', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'push', face: 'happy',
+      hsPt: 'Dedos digitando e enviando comentário abaixo', hsEn: 'Fingers typing and sending comment'
+    }),
+    s('POSTAR', 'tech_digital', 'Postar / Publicar', 'Post / Publish', '📤', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'up', face: 'happy',
+      hsPt: 'Mão lançando foto/texto para cima na tela', hsEn: 'Hand posting content upward to feed'
+    }),
+    s('PERFIL', 'tech_digital', 'Perfil', 'Profile', '👤', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'face', motion: 'circle', face: 'happy',
+      hsPt: 'Dedo contornando retrato pequeno de perfil', hsEn: 'Index circling small profile avatar'
+    }),
+    s('NOTIFICACAO', 'tech_digital', 'Notificação', 'Notification', '🔔', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'forehead', motion: 'oscillate', face: 'surprise',
+      hsPt: 'Mão em sino balançando no alto chamando atenção', hsEn: 'Bell hand ringing overhead for alert'
+    }),
+    s('LIVE_AO_VIVO', 'tech_digital', 'Live (ao vivo)', 'Livestream', '🔴', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'open', face: 'happy',
+      hsPt: 'Ondas saindo para todos em transmissão ao vivo', hsEn: 'Waves broadcasting live to everyone'
+    }),
+    s('PODCAST', 'tech_digital', 'Podcast', 'Podcast', '🎙️', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'face', motion: 'oscillate', face: 'happy',
+      hsPt: 'Fones de ouvido com bate-papo ao microfone', hsEn: 'Headphones on during podcast conversation'
+    }),
+    s('VIRUS_DIGITAL', 'tech_digital', 'Vírus (digital)', 'Computer virus', '🦠', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'push', face: 'surprise',
+      hsPt: 'Mão em garra atacando a tela na mão esquerda', hsEn: 'Claw hand attacking left screen palm'
+    }),
+    s('NUVEM_CLOUD', 'tech_digital', 'Nuvem (Cloud)', 'Cloud storage', '☁️', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'forehead', motion: 'up', face: 'happy',
+      hsPt: 'Mãos desenhando nuvem alta recebendo arquivos', hsEn: 'Hands outlining high cloud storage'
+    }),
+    s('LINK', 'tech_digital', 'Link', 'Link / URL', '🔗', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'close', face: 'happy',
+      hsPt: 'Indicadores em gancho engatando elo ligado', hsEn: 'Hooked index fingers linking URL chain'
+    }),
+    s('PESQUISAR', 'tech_digital', 'Pesquisar / Buscar', 'Search', '🔍', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'face', motion: 'circle', face: 'question',
+      hsPt: 'Mão em C como lupa circulando diante dos olhos', hsEn: 'C-hand magnifying glass circling before eyes'
+    }),
+    s('BLOQUEAR', 'tech_digital', 'Bloquear', 'Block', '🚫', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'push', face: 'negation',
+      hsPt: 'Palma vertical levantada barrando contato firme', hsEn: 'Vertical palm raised firmly blocking access'
+    }),
+    s('CHAMADA_VIDEO', 'tech_digital', 'Chamada de vídeo', 'Video call', '📹', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'face', motion: 'oscillate', face: 'happy',
+      hsPt: 'Mão em tela enquanto a outra sinaliza vídeo', hsEn: 'Hand holding screen while signing video call'
     })
   ];
 
