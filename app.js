@@ -74,8 +74,8 @@
       pocket_desc: 'Precisa se comunicar agora? Toque em uma frase pronta para exibir os sinais em tela cheia.',
       grammar_title: '🧩 Português vs. Gramática da Libras',
       grammar_desc: 'Veja por que Libras não é "Português sinalizado" — tempo e tópico vêm primeiro.',
-      dict_title: '📖 Dicionário Visual (1.053 Sinais)',
-      trails_badge: '✨ 55 Categorias • 1.053 Sinais',
+      dict_title: '📖 Dicionário Visual (1.143 Sinais)',
+      trails_badge: '✨ 55 Categorias • 1.143 Sinais',
       trails_hint: 'Escolha um tema e explore Libras com a Bia',
       trails_all: 'Ver Todas (55)',
       trails_collapse: 'Recolher',
@@ -167,8 +167,8 @@
       pocket_desc: 'Need to communicate right now? Tap a phrase to display its animated signs fullscreen.',
       grammar_title: '🧩 Portuguese vs. Libras Grammar',
       grammar_desc: 'See why Libras is not "signed Portuguese" — time and topic come first.',
-      dict_title: '📖 Visual Dictionary (1,053 Signs)',
-      trails_badge: '✨ 55 Categories • 1,053 Signs',
+      dict_title: '📖 Visual Dictionary (1,143 Signs)',
+      trails_badge: '✨ 55 Categories • 1,143 Signs',
       trails_hint: 'Pick a topic and explore Libras with Bia',
       trails_all: 'View All (55)',
       trails_collapse: 'Collapse',
@@ -571,7 +571,7 @@
 
   // --- Tab 2: Kit de Boas-Vindas ---
   function getSignThumb(id) {
-    return `assets/signs-2d/${id === 'Ç' ? 'CEDILHA' : id}.webp?v=26`;
+    return `assets/signs-2d/${id === 'Ç' ? 'CEDILHA' : id}.webp?v=27`;
   }
   function mirrorCls() {
     return prog.handedness === 'left' ? 'mirror-left' : '';
@@ -970,9 +970,9 @@
       {
         title: '🧭 Guide to the 6 Libras Fácil Tabs',
         items: [
-          '<strong>🎓 Learn:</strong> 55 themed categories (1,053 signs) with local XP and daily streak.',
+          '<strong>🎓 Learn:</strong> 55 themed categories (1,143 signs) with local XP and daily streak.',
           '<strong>✍️ Translator & Voice:</strong> Type or paste up to 3,000 characters (or speak into the mic), watch the <strong>Sequence Playback</strong> fullscreen, export a PNG card, or use <strong>Quick Pocket Bridge</strong>.',
-          '<strong>📖 Dictionary:</strong> Search all 1,053 signs with category filter, instant scroll loading, and compare Portuguese vs. Libras grammar.',
+          '<strong>📖 Dictionary:</strong> Search all 1,143 signs with category filter, instant scroll loading, and compare Portuguese vs. Libras grammar.',
           '<strong>🤝 Welcome Kit:</strong> Pick 3–12 essential signs, generate a custom link, and share via WhatsApp with family, school, or coworkers.',
           '<strong>⚡ Arcade (60s):</strong> Match as many signs as possible in 60 seconds and send a WhatsApp family challenge.',
           '<strong>🔄 Portuguese L2:</strong> Bilingual mode (Libras ➔ written Portuguese) designed to support Deaf learners.'
@@ -1036,9 +1036,9 @@
       {
         title: '🧭 Guia das 6 Abas do Libras Fácil',
         items: [
-          '<strong>🎓 Aprender:</strong> 55 categorias temáticas (1.053 sinais) com XP e sequência diária.',
+          '<strong>🎓 Aprender:</strong> 55 categorias temáticas (1.143 sinais) com XP e sequência diária.',
           '<strong>✍️ Tradutor & Voz:</strong> digite ou cole textos longos (até 3.000 caracteres), fale no microfone, reproduza em sequência na tela cheia, baixe o cartão PNG ou use a <strong>Ponte Rápida de Bolso</strong>.',
-          '<strong>📖 Dicionário:</strong> pesquise os 1.053 sinais com filtro por categoria e compare Português vs. Gramática da Libras.',
+          '<strong>📖 Dicionário:</strong> pesquise os 1.143 sinais com filtro por categoria e compare Português vs. Gramática da Libras.',
           '<strong>🤝 Kit Boas-Vindas:</strong> selecione de 3 a 12 sinais essenciais, gere um link personalizado e envie no WhatsApp para família, escola ou colegas.',
           '<strong>⚡ Arcade (60s):</strong> acerte o máximo de sinais em 60 segundos com combo e desafie sua família no WhatsApp.',
           '<strong>🔄 Português L2:</strong> modo bilíngue (Libras ➔ Português escrito) para apoiar alunos surdos.'
@@ -1350,7 +1350,14 @@
       '11':'ONZE','12':'DOZE','30':'TRINTA','50':'CINQUENTA','1000000':'MILHAO','MILHOES':'MILHAO','PORCENTO':'PORCENTAGEM',
       'SEGUNDO':'SEGUNDO_ORDINAL','TERCEIRO':'TERCEIRO_ORDINAL','PAR':'PAR_NUM','IMPAR':'IMPAR_NUM',
       'FIM DE SEMANA':'FIM_DE_SEMANA','FDS':'FIM_DE_SEMANA','DE MADRUGADA':'MADRUGADA',
-      'CORES':'COR','PELE DO CORPO':'PELE_CORPO','TENIS CALCADO':'TENIS_CALCADO'
+      'CORES':'COR','PELE DO CORPO':'PELE_CORPO','TENIS CALCADO':'TENIS_CALCADO',
+      'REFRI':'REFRIGERANTE','AGUA DE COCO':'AGUA_DE_COCO','CACHORRO QUENTE':'CACHORRO_QUENTE','HOT DOG':'CACHORRO_QUENTE',
+      'BOLACHA':'BISCOITO','BOLACHAS':'BISCOITO','BISCOITOS':'BISCOITO',
+      'AIPIM':'MANDIOCA','MACAXEIRA':'MANDIOCA','MEXERICA':'TANGERINA','BERGAMOTA':'TANGERINA','PONKAN':'TANGERINA',
+      'MENU':'CARDAPIO','SELF SERVICE':'BUFFET','CARRINHO DE COMPRAS':'CARRINHO_COMPRAS',
+      'CAIXA':'CAIXA_MERCADO','OFERTA':'PROMOCAO','OFERTAS':'PROMOCAO','KG':'QUILO','QUILOGRAMA':'QUILO',
+      'AZEITE':'OLEO','CALDO':'SOPA','PASTELAO':'PASTEL','PASTEIS':'PASTEL','COXINHAS':'COXINHA',
+      'LIMOES':'LIMAO','MANGAS':'MANGA','PERAS':'PERA'
     };
     Object.entries(ALIASES_PT).forEach(([k, sid]) => { WORD_MAP_PT[k] = sid; });
     const ALIASES_EN = {
@@ -1387,7 +1394,13 @@
       'HUSBAND':'MARIDO','WIFE':'ESPOSA','BABY':'BEBE','CHILD':'CRIANCA','KIDS':'CRIANCA','TEEN':'ADOLESCENTE',
       'SHIRT':'CAMISA','DRESS':'VESTIDO','JACKET':'CASACO','SNEAKERS':'TENIS_CALCADO','SUNGLASSES':'OCULOS_SOL',
       'SILVER':'PRATEADO','WEEKEND':'FIM_DE_SEMANA','ELEVEN':'ONZE','TWELVE':'DOZE','THIRTY':'TRINTA',
-      'FIFTY':'CINQUENTA','MILLION':'MILHAO','PERCENT':'PORCENTAGEM'
+      'FIFTY':'CINQUENTA','MILLION':'MILHAO','PERCENT':'PORCENTAGEM',
+      'SODA':'REFRIGERANTE','TEA':'CHA','BEER':'CERVEJA','WINE':'VINHO','ICE':'GELO',
+      'SALAD':'SALADA','SOUP':'SOPA','POPCORN':'PIPOCA','SHRIMP':'CAMARAO','COOKIE':'BISCOITO',
+      'HONEY':'MEL','BUTTER':'MANTEIGA','LEMON':'LIMAO','LIME':'LIMAO','MANGO':'MANGA',
+      'AVOCADO':'ABACATE','COCONUT':'COCO','MENU':'CARDAPIO','DESSERT':'SOBREMESA','TIP':'GORJETA',
+      'NAPKIN':'GUARDANAPO','SHOPPING CART':'CARRINHO_COMPRAS','QUEUE':'FILA','SALE':'PROMOCAO',
+      'PRICE':'PRECO','BOTTLE':'GARRAFA','OIL':'OLEO','YOGURT':'IOGURTE'
     };
     Object.entries(ALIASES_EN).forEach(([k, sid]) => { WORD_MAP_EN[k] = sid; });
   })();

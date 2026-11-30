@@ -4210,5 +4210,365 @@
   "MADRUGADA": {
     "file": "MADRUGADA.webp",
     "bytes": 29900
+  },
+  "REFRIGERANTE": {
+    "file": "REFRIGERANTE.webp",
+    "bytes": 28576
+  },
+  "CHA": {
+    "file": "CHA.webp",
+    "bytes": 30386
+  },
+  "CERVEJA": {
+    "file": "CERVEJA.webp",
+    "bytes": 32162
+  },
+  "VINHO": {
+    "file": "VINHO.webp",
+    "bytes": 27890
+  },
+  "AGUA_DE_COCO": {
+    "file": "AGUA_DE_COCO.webp",
+    "bytes": 32468
+  },
+  "GELO": {
+    "file": "GELO.webp",
+    "bytes": 28982
+  },
+  "SALADA": {
+    "file": "SALADA.webp",
+    "bytes": 33926
+  },
+  "SOPA": {
+    "file": "SOPA.webp",
+    "bytes": 30020
+  },
+  "LASANHA": {
+    "file": "LASANHA.webp",
+    "bytes": 33340
+  },
+  "PASTEL": {
+    "file": "PASTEL.webp",
+    "bytes": 31694
+  },
+  "COXINHA": {
+    "file": "COXINHA.webp",
+    "bytes": 31436
+  },
+  "SANDUICHE": {
+    "file": "SANDUICHE.webp",
+    "bytes": 30088
+  },
+  "CACHORRO_QUENTE": {
+    "file": "CACHORRO_QUENTE.webp",
+    "bytes": 29426
+  },
+  "TAPIOCA": {
+    "file": "TAPIOCA.webp",
+    "bytes": 31078
+  },
+  "CUSCUZ": {
+    "file": "CUSCUZ.webp",
+    "bytes": 33372
+  },
+  "PIPOCA": {
+    "file": "PIPOCA.webp",
+    "bytes": 32196
+  },
+  "CAMARAO": {
+    "file": "CAMARAO.webp",
+    "bytes": 31390
+  },
+  "SUSHI": {
+    "file": "SUSHI.webp",
+    "bytes": 29812
+  },
+  "BRIGADEIRO": {
+    "file": "BRIGADEIRO.webp",
+    "bytes": 32484
+  },
+  "PUDIM": {
+    "file": "PUDIM.webp",
+    "bytes": 31280
+  },
+  "TORTA": {
+    "file": "TORTA.webp",
+    "bytes": 32212
+  },
+  "BISCOITO": {
+    "file": "BISCOITO.webp",
+    "bytes": 28224
+  },
+  "MEL": {
+    "file": "MEL.webp",
+    "bytes": 27924
+  },
+  "PICOLE": {
+    "file": "PICOLE.webp",
+    "bytes": 29460
+  },
+  "ALFACE": {
+    "file": "ALFACE.webp",
+    "bytes": 34294
+  },
+  "CENOURA": {
+    "file": "CENOURA.webp",
+    "bytes": 30366
+  },
+  "CEBOLA": {
+    "file": "CEBOLA.webp",
+    "bytes": 28094
+  },
+  "ALHO": {
+    "file": "ALHO.webp",
+    "bytes": 29410
+  },
+  "MILHO": {
+    "file": "MILHO.webp",
+    "bytes": 29724
+  },
+  "MANDIOCA": {
+    "file": "MANDIOCA.webp",
+    "bytes": 30804
+  },
+  "MANTEIGA": {
+    "file": "MANTEIGA.webp",
+    "bytes": 30932
+  },
+  "PRESUNTO": {
+    "file": "PRESUNTO.webp",
+    "bytes": 31066
+  },
+  "LINGUICA": {
+    "file": "LINGUICA.webp",
+    "bytes": 32850
+  },
+  "PIMENTA": {
+    "file": "PIMENTA.webp",
+    "bytes": 27760
+  },
+  "KETCHUP": {
+    "file": "KETCHUP.webp",
+    "bytes": 31388
+  },
+  "MAIONESE": {
+    "file": "MAIONESE.webp",
+    "bytes": 31978
+  },
+  "LIMAO": {
+    "file": "LIMAO.webp",
+    "bytes": 31536
+  },
+  "MANGA": {
+    "file": "MANGA.webp",
+    "bytes": 30930
+  },
+  "MAMAO": {
+    "file": "MAMAO.webp",
+    "bytes": 34008
+  },
+  "MELAO": {
+    "file": "MELAO.webp",
+    "bytes": 31796
+  },
+  "PERA": {
+    "file": "PERA.webp",
+    "bytes": 31072
+  },
+  "PESSEGO": {
+    "file": "PESSEGO.webp",
+    "bytes": 28448
+  },
+  "AMEIXA": {
+    "file": "AMEIXA.webp",
+    "bytes": 29906
+  },
+  "CEREJA": {
+    "file": "CEREJA.webp",
+    "bytes": 30996
+  },
+  "KIWI": {
+    "file": "KIWI.webp",
+    "bytes": 32954
+  },
+  "MARACUJA": {
+    "file": "MARACUJA.webp",
+    "bytes": 31918
+  },
+  "GOIABA": {
+    "file": "GOIABA.webp",
+    "bytes": 28296
+  },
+  "CAJU": {
+    "file": "CAJU.webp",
+    "bytes": 32076
+  },
+  "JABUTICABA": {
+    "file": "JABUTICABA.webp",
+    "bytes": 32940
+  },
+  "ABACATE": {
+    "file": "ABACATE.webp",
+    "bytes": 31258
+  },
+  "COCO": {
+    "file": "COCO.webp",
+    "bytes": 32026
+  },
+  "TANGERINA": {
+    "file": "TANGERINA.webp",
+    "bytes": 32122
+  },
+  "ACEROLA": {
+    "file": "ACEROLA.webp",
+    "bytes": 28318
+  },
+  "FIGO": {
+    "file": "FIGO.webp",
+    "bytes": 30862
+  },
+  "CARDAPIO": {
+    "file": "CARDAPIO.webp",
+    "bytes": 31522
+  },
+  "SOBREMESA": {
+    "file": "SOBREMESA.webp",
+    "bytes": 28046
+  },
+  "BUFFET": {
+    "file": "BUFFET.webp",
+    "bytes": 30726
+  },
+  "RODIZIO": {
+    "file": "RODIZIO.webp",
+    "bytes": 31694
+  },
+  "GORJETA": {
+    "file": "GORJETA.webp",
+    "bytes": 30344
+  },
+  "GUARDANAPO": {
+    "file": "GUARDANAPO.webp",
+    "bytes": 28026
+  },
+  "CANUDO": {
+    "file": "CANUDO.webp",
+    "bytes": 31116
+  },
+  "BANDEJA": {
+    "file": "BANDEJA.webp",
+    "bytes": 29800
+  },
+  "RESERVA": {
+    "file": "RESERVA.webp",
+    "bytes": 32076
+  },
+  "XICARA": {
+    "file": "XICARA.webp",
+    "bytes": 33044
+  },
+  "TACA": {
+    "file": "TACA.webp",
+    "bytes": 30678
+  },
+  "JARRA": {
+    "file": "JARRA.webp",
+    "bytes": 32582
+  },
+  "CARRINHO_COMPRAS": {
+    "file": "CARRINHO_COMPRAS.webp",
+    "bytes": 30676
+  },
+  "CESTA": {
+    "file": "CESTA.webp",
+    "bytes": 28150
+  },
+  "CAIXA_MERCADO": {
+    "file": "CAIXA_MERCADO.webp",
+    "bytes": 31740
+  },
+  "FILA": {
+    "file": "FILA.webp",
+    "bytes": 29774
+  },
+  "SACOLA": {
+    "file": "SACOLA.webp",
+    "bytes": 27712
+  },
+  "PROMOCAO": {
+    "file": "PROMOCAO.webp",
+    "bytes": 29932
+  },
+  "PRECO": {
+    "file": "PRECO.webp",
+    "bytes": 31948
+  },
+  "ETIQUETA": {
+    "file": "ETIQUETA.webp",
+    "bytes": 32100
+  },
+  "VALIDADE": {
+    "file": "VALIDADE.webp",
+    "bytes": 31560
+  },
+  "QUILO": {
+    "file": "QUILO.webp",
+    "bytes": 29738
+  },
+  "LITRO": {
+    "file": "LITRO.webp",
+    "bytes": 30306
+  },
+  "PACOTE": {
+    "file": "PACOTE.webp",
+    "bytes": 32194
+  },
+  "LATA": {
+    "file": "LATA.webp",
+    "bytes": 30080
+  },
+  "GARRAFA": {
+    "file": "GARRAFA.webp",
+    "bytes": 30174
+  },
+  "POTE": {
+    "file": "POTE.webp",
+    "bytes": 30778
+  },
+  "CONGELADO": {
+    "file": "CONGELADO.webp",
+    "bytes": 28470
+  },
+  "OLEO": {
+    "file": "OLEO.webp",
+    "bytes": 28826
+  },
+  "FARINHA": {
+    "file": "FARINHA.webp",
+    "bytes": 28256
+  },
+  "IOGURTE": {
+    "file": "IOGURTE.webp",
+    "bytes": 30336
+  },
+  "AMACIANTE": {
+    "file": "AMACIANTE.webp",
+    "bytes": 31924
+  },
+  "ESPONJA": {
+    "file": "ESPONJA.webp",
+    "bytes": 31384
+  },
+  "DETERGENTE": {
+    "file": "DETERGENTE.webp",
+    "bytes": 30044
+  },
+  "TEMPERO": {
+    "file": "TEMPERO.webp",
+    "bytes": 30570
+  },
+  "BROCOLIS": {
+    "file": "BROCOLIS.webp",
+    "bytes": 31634
   }
 }

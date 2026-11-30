@@ -5080,6 +5080,366 @@
     s('MADRUGADA', 'perguntas_tempo', 'Madrugada', 'Dawn / Early morning', '🌙', {
       f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'arm', motion: 'arc',
       hsPt: 'Mão em concha passando abaixo do braço esquerdo', hsEn: 'Cupped hand passing beneath left arm'
+    }),
+    s('REFRIGERANTE', 'alimentos', 'Refrigerante', 'Soda', '🥤', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chin', motion: 'up', face: 'happy',
+      hsPt: 'Mão em R abrindo em garra borbulhante diante da boca', hsEn: 'R-hand opening like fizzing bubbles near mouth'
+    }),
+    s('CHA', 'alimentos', 'Chá', 'Tea', '🍵', {
+      f: ['bent', 'bent', 'ext', 'ext', 'ext'], motion: 'down', face: 'happy',
+      hsPt: 'Mão em F mergulhando saquinho na xícara esquerda', hsEn: 'F-hand dipping tea bag into left cup'
+    }),
+    s('CERVEJA', 'alimentos', 'Cerveja', 'Beer', '🍺', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chin', motion: 'down', face: 'happy',
+      hsPt: 'Mão em C descendo da boca batendo em copo alto', hsEn: 'C-hand lowering from mouth onto tall glass'
+    }),
+    s('VINHO', 'alimentos', 'Vinho', 'Wine', '🍷', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'cheek', motion: 'circle', face: 'happy',
+      hsPt: 'Mão em V desenhando pequeno círculo na bochecha', hsEn: 'V-hand tracing small circle on cheek'
+    }),
+    s('AGUA_DE_COCO', 'alimentos', 'Água de coco', 'Coconut water', '🥥', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chin', motion: 'arc', face: 'happy',
+      hsPt: 'Sinal de água seguido de mãos em C segurando coco', hsEn: 'Water sign followed by C-hands holding coconut'
+    }),
+    s('GELO', 'alimentos', 'Gelo', 'Ice', '🧊', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'oscillate', face: 'negation',
+      hsPt: 'Mão em G vibrando leve perto da boca em frio', hsEn: 'G-hand shivering lightly near mouth for ice'
+    }),
+    s('SALADA', 'alimentos', 'Salada', 'Salad', '🥗', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'circle', face: 'happy',
+      hsPt: 'Duas mãos em garra misturando folhas de baixo acima', hsEn: 'Claw hands tossing salad leaves upward'
+    }),
+    s('SOPA', 'alimentos', 'Sopa', 'Soup', '🍲', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chin', motion: 'arc', face: 'happy',
+      hsPt: 'Mão em concha levando da palma esquerda até a boca', hsEn: 'Cupped hand spooning soup from left palm to mouth'
+    }),
+    s('LASANHA', 'alimentos', 'Lasanha', 'Lasagna', '🍝', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'up', face: 'happy',
+      hsPt: 'Duas mãos planas sobrepondo camadas horizontais', hsEn: 'Flat hands stacking horizontal lasagna layers'
+    }),
+    s('PASTEL', 'alimentos', 'Pastel', 'Pastel (pastry)', '🥟', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'arc', face: 'happy',
+      hsPt: 'Dedos apertando borda curva de pastel em meia-lua', hsEn: 'Fingers crimping curved edge of pastry'
+    }),
+    s('COXINHA', 'alimentos', 'Coxinha', 'Coxinha', '🍗', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'up', face: 'happy',
+      hsPt: 'Mão esquerda em cone com a direita moldando ponta', hsEn: 'Left cone hand with right hand shaping tip'
+    }),
+    s('SANDUICHE', 'alimentos', 'Sanduíche', 'Sandwich', '🥪', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chin', motion: 'tap', face: 'happy',
+      hsPt: 'Duas mãos planas unidas levando em direção à boca', hsEn: 'Flat hands together moving toward mouth to bite'
+    }),
+    s('CACHORRO_QUENTE', 'alimentos', 'Cachorro-quente', 'Hot dog', '🌭', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chin', motion: 'tap', face: 'happy',
+      hsPt: 'Mão em C segurando pão alongado levando à boca', hsEn: 'C-hand holding hot dog bun to mouth'
+    }),
+    s('TAPIOCA', 'alimentos', 'Tapioca', 'Tapioca', '🫓', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'arc', face: 'happy',
+      hsPt: 'Mão peneirando sobre a palma esquerda e dobrando', hsEn: 'Hand sifting over left palm and folding in half'
+    }),
+    s('CUSCUZ', 'alimentos', 'Cuscuz', 'Couscous', '🍲', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'up', face: 'happy',
+      hsPt: 'Mãos moldando cone arredondado subindo no prato', hsEn: 'Hands shaping round cone rising on plate'
+    }),
+    s('PIPOCA', 'alimentos', 'Pipoca', 'Popcorn', '🍿', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'up', face: 'happy',
+      hsPt: 'Indicadores estourando alternadamente para cima', hsEn: 'Index fingers popping upward alternately'
+    }),
+    s('CAMARAO', 'alimentos', 'Camarão', 'Shrimp', '🦐', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'arc',
+      hsPt: 'Indicador dobrando e esticando em gancho curvado', hsEn: 'Index curling and extending like shrimp body'
+    }),
+    s('SUSHI', 'alimentos', 'Sushi', 'Sushi', '🍣', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chin', motion: 'tap', face: 'happy',
+      hsPt: 'Dois dedos como hashis levando pedaço à boca', hsEn: 'Two fingers like chopsticks lifting sushi to mouth'
+    }),
+    s('BRIGADEIRO', 'alimentos', 'Brigadeiro', 'Brigadeiro', '🍫', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'circle', face: 'happy',
+      hsPt: 'Palmas abertas enrolando bolinha em círculo', hsEn: 'Open palms rolling round chocolate truffle'
+    }),
+    s('PUDIM', 'alimentos', 'Pudim', 'Pudding / Flan', '🍮', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'oscillate', face: 'happy',
+      hsPt: 'Mão esquerda em prato com a direita balançando doce', hsEn: 'Left palm plate with right hand wobbling flan'
+    }),
+    s('TORTA', 'alimentos', 'Torta', 'Pie', '🥧', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'down', face: 'happy',
+      hsPt: 'Mão plana cortando fatia triangular na palma esquerda', hsEn: 'Flat hand slicing triangular pie wedge on palm'
+    }),
+    s('BISCOITO', 'alimentos', 'Biscoito / Bolacha', 'Cookie / Biscuit', '🍪', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chin', motion: 'tap', face: 'happy',
+      hsPt: 'Mão em garra levando biscoito redondo aos dentes', hsEn: 'Claw hand bringing round cookie to teeth'
+    }),
+    s('MEL', 'alimentos', 'Mel', 'Honey', '🍯', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'down', face: 'happy',
+      hsPt: 'Indicador deslizando lento do lábio inferior abaixo', hsEn: 'Index sliding slowly down from lower lip'
+    }),
+    s('PICOLE', 'alimentos', 'Picolé', 'Popsicle', '🍦', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'up', face: 'happy',
+      hsPt: 'Mão segurando palito vertical lambendo para cima', hsEn: 'Hand holding popsicle stick licking upward'
+    }),
+    s('ALFACE', 'alimentos', 'Alface', 'Lettuce', '🥬', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'open', face: 'happy',
+      hsPt: 'Mãos em concha abrindo pétalas folhosas no centro', hsEn: 'Cupped hands opening leafy lettuce head'
+    }),
+    s('CENOURA', 'alimentos', 'Cenoura', 'Carrot', '🥕', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'slide',
+      hsPt: 'Indicador esquerdo descascado pela mão direita', hsEn: 'Right hand peeling extended left index carrot'
+    }),
+    s('CEBOLA', 'alimentos', 'Cebola', 'Onion', '🧅', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'face', motion: 'circle', face: 'sad',
+      hsPt: 'Punho fechado girando perto do canto do olho', hsEn: 'Closed fist circling near eye corner'
+    }),
+    s('ALHO', 'alimentos', 'Alho', 'Garlic', '🧄', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'down',
+      hsPt: 'Mão fechada amassando dente de alho na palma', hsEn: 'Closed fist crushing garlic clove onto palm'
+    }),
+    s('MILHO', 'alimentos', 'Milho', 'Corn', '🌽', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'oscillate', face: 'happy',
+      hsPt: 'Mãos segurando espiga horizontal diante da boca', hsEn: 'Hands holding corn cob horizontally before mouth'
+    }),
+    s('MANDIOCA', 'alimentos', 'Mandioca / Aipim', 'Cassava', '🥔', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'slide',
+      hsPt: 'Mão simulando descascar raiz alongada na esquerda', hsEn: 'Hand peeling elongated root on left hand'
+    }),
+    s('MANTEIGA', 'alimentos', 'Manteiga', 'Butter', '🧈', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'slide', face: 'happy',
+      hsPt: 'Dedos passando suaves sobre a palma como faca', hsEn: 'Fingers spreading butter smoothly over left palm'
+    }),
+    s('PRESUNTO', 'alimentos', 'Presunto', 'Ham', '🍖', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'down',
+      hsPt: 'Mão direita fatiando lâminas finas na mão esquerda', hsEn: 'Right hand slicing thin layers beside left hand'
+    }),
+    s('LINGUICA', 'alimentos', 'Linguiça', 'Sausage', '🌭', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'slide', face: 'happy',
+      hsPt: 'Mãos em C pequenas separando gomos em sequência', hsEn: 'Small C-hands separating sausage links in row'
+    }),
+    s('PIMENTA', 'alimentos', 'Pimenta', 'Pepper', '🌶️', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'push', face: 'surprise',
+      hsPt: 'Indicador saindo rápido dos lábios para fora', hsEn: 'Index flicking quickly outward from lips'
+    }),
+    s('KETCHUP', 'alimentos', 'Ketchup', 'Ketchup', '🍅', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'tap', face: 'happy',
+      hsPt: 'Mão direita batendo no fundo do frasco invertido', hsEn: 'Right hand tapping bottom of inverted bottle'
+    }),
+    s('MAIONESE', 'alimentos', 'Maionese', 'Mayonnaise', '🥣', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'circle', face: 'happy',
+      hsPt: 'Mão em concha misturando creme na palma esquerda', hsEn: 'Cupped hand mixing creamy sauce on left palm'
+    }),
+    s('LIMAO', 'frutas_lanches', 'Limão', 'Lime / Lemon', '🍋', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'close', face: 'negation',
+      hsPt: 'Mão em C apertando limão espremendo o suco', hsEn: 'C-hand squeezing lemon juice with sour face'
+    }),
+    s('MANGA', 'frutas_lanches', 'Manga', 'Mango', '🥭', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chin', motion: 'down', face: 'happy',
+      hsPt: 'Mão segurando fruta oval descascando a casca', hsEn: 'Hand holding oval fruit peeling downward'
+    }),
+    s('MAMAO', 'frutas_lanches', 'Mamão', 'Papaya', '🍈', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'arc', face: 'happy',
+      hsPt: 'Mãos desenhando fruta oval cortando ao meio', hsEn: 'Hands outlining oval papaya cutting in half'
+    }),
+    s('MELAO', 'frutas_lanches', 'Melão', 'Melon', '🍈', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'tap', face: 'happy',
+      hsPt: 'Mão fechada batendo leve em fruta redonda', hsEn: 'Closed fist tapping round melon lightly'
+    }),
+    s('PERA', 'frutas_lanches', 'Pêra', 'Pear', '🍐', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'arc',
+      hsPt: 'Mão desenhando formato afunilado da pêra', hsEn: 'Hand outlining tapered pear shape'
+    }),
+    s('PESSEGO', 'frutas_lanches', 'Pêssego', 'Peach', '🍑', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'cheek', motion: 'circle', face: 'happy',
+      hsPt: 'Mão acariciando a bochecha pela pele aveludada', hsEn: 'Hand stroking cheek for velvety peach skin'
+    }),
+    s('AMEIXA', 'frutas_lanches', 'Ameixa', 'Plum', '🫐', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'tap', face: 'happy',
+      hsPt: 'Mão em pinça levando ameixa pequena à boca', hsEn: 'Pinching hand bringing small plum to mouth'
+    }),
+    s('CEREJA', 'frutas_lanches', 'Cereja', 'Cherry', '🍒', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'tap', face: 'happy',
+      hsPt: 'Indicador tocando o mínimo pendurado como cabinho', hsEn: 'Index touching suspended pinky like cherry stem'
+    }),
+    s('KIWI', 'frutas_lanches', 'Kiwi', 'Kiwi', '🥝', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'circle',
+      hsPt: 'Mão em K descrevendo fruta pequena cortada', hsEn: 'K-hand outlining small halved kiwi'
+    }),
+    s('MARACUJA', 'frutas_lanches', 'Maracujá', 'Passion fruit', '🍈', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'open', face: 'happy',
+      hsPt: 'Mão abrindo fruta redonda com sementes calmas', hsEn: 'Hand opening round passion fruit calmly'
+    }),
+    s('GOIABA', 'frutas_lanches', 'Goiaba', 'Guava', '🍈', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chin', motion: 'tap', face: 'happy',
+      hsPt: 'Mão em concha levando goiaba firme à boca', hsEn: 'Cupped hand bringing firm guava to mouth'
+    }),
+    s('CAJU', 'frutas_lanches', 'Caju', 'Cashew fruit', '🥭', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'arc', face: 'happy',
+      hsPt: 'Mão desenhando corpo da fruta com castanha curva', hsEn: 'Hand outlining cashew fruit and curved nut'
+    }),
+    s('JABUTICABA', 'frutas_lanches', 'Jabuticaba', 'Jabuticaba', '🫐', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'arm', motion: 'tap', face: 'happy',
+      hsPt: 'Mão colhendo bolinhas diretamente do tronco/braço', hsEn: 'Hand picking small berries directly from arm trunk'
+    }),
+    s('ABACATE', 'frutas_lanches', 'Abacate', 'Avocado', '🥑', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'circle', face: 'happy',
+      hsPt: 'Mãos desenhando abacate e retirando caroço', hsEn: 'Hands outlining avocado and removing round pit'
+    }),
+    s('COCO', 'frutas_lanches', 'Coco', 'Coconut', '🥥', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'face', motion: 'oscillate', face: 'happy',
+      hsPt: 'Mãos segurando coco perto da orelha balançando', hsEn: 'Hands shaking coconut near ear to hear water'
+    }),
+    s('TANGERINA', 'frutas_lanches', 'Tangerina / Mexerica', 'Tangerine', '🍊', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'open', face: 'happy',
+      hsPt: 'Polegares abrindo e descascando gomos cítricos', hsEn: 'Thumbs peeling apart tangerine segments'
+    }),
+    s('ACEROLA', 'frutas_lanches', 'Acerola', 'Acerola', '🍒', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'tap', face: 'negation',
+      hsPt: 'Pinça mostrando frutinha vermelha azeda à boca', hsEn: 'Pinch showing tiny tart berry to mouth'
+    }),
+    s('FIGO', 'frutas_lanches', 'Figo', 'Fig', '🫐', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'up', face: 'happy',
+      hsPt: 'Mão em concha fechada abrindo a ponta acima', hsEn: 'Closed cupped hand opening tip upward'
+    }),
+    s('CARDAPIO', 'alimentos', 'Cardápio / Menu', 'Menu', '📋', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'open', face: 'happy',
+      hsPt: 'Duas mãos abertas como livro dobrado lendo opções', hsEn: 'Both open hands like folded menu reading choices'
+    }),
+    s('SOBREMESA', 'alimentos', 'Sobremesa', 'Dessert', '🍨', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'arc', face: 'happy',
+      hsPt: 'Sinal de doce nos lábios com gesto leve de colher', hsEn: 'Sweet sign at lips with gentle spoon gesture'
+    }),
+    s('BUFFET', 'alimentos', 'Buffet / Self-service', 'Buffet', '🍽️', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'slide', face: 'happy',
+      hsPt: 'Mão segurando prato enquanto a outra serve em linha', hsEn: 'Hand holding plate while other serves along line'
+    }),
+    s('RODIZIO', 'alimentos', 'Rodízio', 'All-you-can-eat', '🥩', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'circle', face: 'happy',
+      hsPt: 'Duas mãos girando em roda contínua diante do peito', hsEn: 'Both hands circling continuously before chest'
+    }),
+    s('GORJETA', 'alimentos', 'Gorjeta', 'Tip', '💵', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'push', face: 'happy',
+      hsPt: 'Mão pegando dinheiro extra e entregando adiante', hsEn: 'Hand handing extra tip money forward'
+    }),
+    s('GUARDANAPO', 'alimentos', 'Guardanapo', 'Napkin', '🧻', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chin', motion: 'slide', face: 'happy',
+      hsPt: 'Mão plana limpando suavemente os cantos da boca', hsEn: 'Flat hand wiping corners of mouth gently'
+    }),
+    s('CANUDO', 'alimentos', 'Canudo', 'Straw', '🥤', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'up', face: 'happy',
+      hsPt: 'Indicador reto inclinado levando até os lábios', hsEn: 'Straight index tilted like straw to lips'
+    }),
+    s('BANDEJA', 'alimentos', 'Bandeja', 'Tray', '🍽️', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'push', face: 'happy',
+      hsPt: 'Mão direita plana para cima carregando bandeja', hsEn: 'Flat upward right hand carrying tray at shoulder'
+    }),
+    s('RESERVA', 'alimentos', 'Reserva', 'Reservation', '🪑', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'down', face: 'happy',
+      hsPt: 'Mão em R marcando lugar reservado na palma', hsEn: 'R-hand marking reserved spot on left palm'
+    }),
+    s('XICARA', 'alimentos', 'Xícara', 'Cup / Mug', '☕', {
+      f: ['bent', 'bent', 'ext', 'ext', 'ext'], motion: 'arc', face: 'happy',
+      hsPt: 'Mão em F segurando alça pequena ao lado da esquerda', hsEn: 'F-hand holding small mug handle beside left hand'
+    }),
+    s('TACA', 'alimentos', 'Taça', 'Wine glass', '🥂', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'up', face: 'happy',
+      hsPt: 'Mão em pinça segurando haste fina de taça erguida', hsEn: 'Pinching fingers holding raised wine glass stem'
+    }),
+    s('JARRA', 'alimentos', 'Jarra', 'Pitcher', '🫗', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'arc', face: 'happy',
+      hsPt: 'Mão segurando alça grande inclinando para despejar', hsEn: 'Hand holding pitcher handle tilting to pour'
+    }),
+    s('CARRINHO_COMPRAS', 'supermercado', 'Carrinho de compras', 'Shopping cart', '🛒', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'push', face: 'happy',
+      hsPt: 'Duas mãos em S empurrando barra do carrinho à frente', hsEn: 'Both S-hands pushing shopping cart forward'
+    }),
+    s('CESTA', 'supermercado', 'Cesta', 'Basket', '🧺', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'arm', motion: 'up', face: 'happy',
+      hsPt: 'Antebraço dobrado carregando alça de cesta ao lado', hsEn: 'Bent arm carrying shopping basket handle'
+    }),
+    s('CAIXA_MERCADO', 'supermercado', 'Caixa (pagamento)', 'Checkout', '🧾', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'slide',
+      hsPt: 'Mãos passando produtos no leitor óptico do caixa', hsEn: 'Hands scanning items across checkout scanner'
+    }),
+    s('FILA', 'supermercado', 'Fila', 'Queue / Line', '🚶', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'straight',
+      hsPt: 'Mãos abertas alinhadas em sequência para frente', hsEn: 'Open hands aligned in queue line forward'
+    }),
+    s('SACOLA', 'supermercado', 'Sacola', 'Bag', '🛍️', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'up', face: 'happy',
+      hsPt: 'Mão em gancho segurando alças de sacola pendurada', hsEn: 'Hooked hand holding shopping bag handles'
+    }),
+    s('PROMOCAO', 'supermercado', 'Promoção / Oferta', 'Sale / Promotion', '🏷️', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'down', face: 'happy',
+      hsPt: 'Duas mãos mostrando placa de preço baixando', hsEn: 'Both hands lowering price sign in promotion'
+    }),
+    s('PRECO', 'supermercado', 'Preço', 'Price', '💲', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'tap',
+      hsPt: 'Pinça desenhando etiqueta e valor na palma esquerda', hsEn: 'Pinch marking price tag value on left palm'
+    }),
+    s('ETIQUETA', 'supermercado', 'Etiqueta', 'Label / Tag', '🏷️', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'tap', face: 'happy',
+      hsPt: 'Mão em pinça colando pequena etiqueta retangular', hsEn: 'Pinching hand sticking rectangular label'
+    }),
+    s('VALIDADE', 'supermercado', 'Validade', 'Expiration date', '📅', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'tap',
+      hsPt: 'Mão em V verificando prazo no calendário', hsEn: 'V-hand checking expiration date on palm'
+    }),
+    s('QUILO', 'supermercado', 'Quilo (kg)', 'Kilogram', '⚖️', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'down',
+      hsPt: 'Mão em Q pesando sobre a palma esquerda', hsEn: 'Q-hand weighing downward onto left palm'
+    }),
+    s('LITRO', 'supermercado', 'Litro (L)', 'Liter', '🥛', {
+      f: ['ext', 'ext', 'curled', 'curled', 'curled'], motion: 'up', face: 'happy',
+      hsPt: 'Mão em L subindo pela altura da garrafa', hsEn: 'L-hand rising along bottle height'
+    }),
+    s('PACOTE', 'supermercado', 'Pacote', 'Package', '📦', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'close', face: 'happy',
+      hsPt: 'Mãos desenhando embrulho quadrado fechado no centro', hsEn: 'Hands wrapping square package at center'
+    }),
+    s('LATA', 'supermercado', 'Lata', 'Can', '🥫', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'arc', face: 'happy',
+      hsPt: 'Mão em C segurando cilindro abrindo tampa', hsEn: 'C-hand holding can while other opens lid'
+    }),
+    s('GARRAFA', 'supermercado', 'Garrafa', 'Bottle', '🍾', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'up', face: 'happy',
+      hsPt: 'Mão em C subindo pelo corpo e estreitando no gargalo', hsEn: 'C-hand rising along bottle body and neck'
+    }),
+    s('POTE', 'supermercado', 'Pote', 'Jar', '🫙', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'circle', face: 'happy',
+      hsPt: 'Mão esquerda em C com a direita rosqueando tampa', hsEn: 'Left C-hand with right hand twisting jar lid'
+    }),
+    s('CONGELADO', 'supermercado', 'Congelado', 'Frozen', '🧊', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'close', face: 'negation',
+      hsPt: 'Mãos travando rígidas como bloco de gelo frio', hsEn: 'Hands locking rigid like frozen ice block'
+    }),
+    s('OLEO', 'supermercado', 'Óleo / Azeite', 'Oil', '🫒', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'down', face: 'happy',
+      hsPt: 'Mão segurando frasco pingando gotas finas', hsEn: 'Hand pouring thin drops of oil downward'
+    }),
+    s('FARINHA', 'supermercado', 'Farinha', 'Flour', '🌾', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'down',
+      hsPt: 'Dedos esfregando pó fino soltando na palma', hsEn: 'Fingers rubbing fine flour powder downward'
+    }),
+    s('IOGURTE', 'supermercado', 'Iogurte', 'Yogurt', '🥣', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'arc', face: 'happy',
+      hsPt: 'Mão usando colherinha tirando do potinho à boca', hsEn: 'Hand spooning yogurt from cup to mouth'
+    }),
+    s('AMACIANTE', 'supermercado', 'Amaciante', 'Fabric softener', '🧴', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'slide', face: 'happy',
+      hsPt: 'Gesto de despejar seguido de acariciar tecido macio', hsEn: 'Pouring gesture followed by smoothing soft fabric'
+    }),
+    s('ESPONJA', 'supermercado', 'Esponja', 'Sponge', '🧽', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'circle',
+      hsPt: 'Mão apertando e esfregando em círculos na palma', hsEn: 'Hand squeezing and scrubbing sponge on palm'
+    }),
+    s('DETERGENTE', 'supermercado', 'Detergente', 'Dish soap', '🧴', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'down', face: 'happy',
+      hsPt: 'Mão apertando frasco vertical esguichando para baixo', hsEn: 'Hand squeezing detergent bottle downward'
+    }),
+    s('TEMPERO', 'supermercado', 'Tempero', 'Seasoning', '🧂', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'down', face: 'happy',
+      hsPt: 'Dedos unidos salpicando tempero sobre a comida', hsEn: 'Fingers sprinkling seasoning downward'
+    }),
+    s('BROCOLIS', 'supermercado', 'Brócolis', 'Broccoli', '🥦', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'open', face: 'happy',
+      hsPt: 'Mão esquerda em tronco com a direita em copa acima', hsEn: 'Left trunk fist with right hand opening broccoli top'
     })
   ];
 
