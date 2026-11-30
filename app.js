@@ -74,8 +74,8 @@
       pocket_desc: 'Precisa se comunicar agora? Toque em uma frase pronta para exibir os sinais em tela cheia.',
       grammar_title: '🧩 Português vs. Gramática da Libras',
       grammar_desc: 'Veja por que Libras não é "Português sinalizado" — tempo e tópico vêm primeiro.',
-      dict_title: '📖 Dicionário Visual (813 Sinais)',
-      trails_badge: '✨ 55 Categorias • 813 Sinais',
+      dict_title: '📖 Dicionário Visual (885 Sinais)',
+      trails_badge: '✨ 55 Categorias • 885 Sinais',
       trails_hint: 'Escolha um tema e explore Libras com a Bia',
       trails_all: 'Ver Todas (55)',
       trails_collapse: 'Recolher',
@@ -167,8 +167,8 @@
       pocket_desc: 'Need to communicate right now? Tap a phrase to display its animated signs fullscreen.',
       grammar_title: '🧩 Portuguese vs. Libras Grammar',
       grammar_desc: 'See why Libras is not "signed Portuguese" — time and topic come first.',
-      dict_title: '📖 Visual Dictionary (813 Signs)',
-      trails_badge: '✨ 55 Categories • 813 Signs',
+      dict_title: '📖 Visual Dictionary (885 Signs)',
+      trails_badge: '✨ 55 Categories • 885 Signs',
       trails_hint: 'Pick a topic and explore Libras with Bia',
       trails_all: 'View All (55)',
       trails_collapse: 'Collapse',
@@ -571,7 +571,7 @@
 
   // --- Tab 2: Kit de Boas-Vindas ---
   function getSignThumb(id) {
-    return `assets/signs-2d/${id === 'Ç' ? 'CEDILHA' : id}.webp?v=23`;
+    return `assets/signs-2d/${id === 'Ç' ? 'CEDILHA' : id}.webp?v=24`;
   }
   function mirrorCls() {
     return prog.handedness === 'left' ? 'mirror-left' : '';
@@ -970,9 +970,9 @@
       {
         title: '🧭 Guide to the 6 Libras Fácil Tabs',
         items: [
-          '<strong>🎓 Learn:</strong> 55 themed categories (813 signs) with local XP and daily streak.',
+          '<strong>🎓 Learn:</strong> 55 themed categories (885 signs) with local XP and daily streak.',
           '<strong>✍️ Translator & Voice:</strong> Type or paste up to 3,000 characters (or speak into the mic), watch the <strong>Sequence Playback</strong> fullscreen, export a PNG card, or use <strong>Quick Pocket Bridge</strong>.',
-          '<strong>📖 Dictionary:</strong> Search all 813 signs with category filter, instant scroll loading, and compare Portuguese vs. Libras grammar.',
+          '<strong>📖 Dictionary:</strong> Search all 885 signs with category filter, instant scroll loading, and compare Portuguese vs. Libras grammar.',
           '<strong>🤝 Welcome Kit:</strong> Pick 3–12 essential signs, generate a custom link, and share via WhatsApp with family, school, or coworkers.',
           '<strong>⚡ Arcade (60s):</strong> Match as many signs as possible in 60 seconds and send a WhatsApp family challenge.',
           '<strong>🔄 Portuguese L2:</strong> Bilingual mode (Libras ➔ written Portuguese) designed to support Deaf learners.'
@@ -1036,9 +1036,9 @@
       {
         title: '🧭 Guia das 6 Abas do Libras Fácil',
         items: [
-          '<strong>🎓 Aprender:</strong> 55 categorias temáticas (813 sinais) com XP e sequência diária.',
+          '<strong>🎓 Aprender:</strong> 55 categorias temáticas (885 sinais) com XP e sequência diária.',
           '<strong>✍️ Tradutor & Voz:</strong> digite ou cole textos longos (até 3.000 caracteres), fale no microfone, reproduza em sequência na tela cheia, baixe o cartão PNG ou use a <strong>Ponte Rápida de Bolso</strong>.',
-          '<strong>📖 Dicionário:</strong> pesquise os 813 sinais com filtro por categoria e compare Português vs. Gramática da Libras.',
+          '<strong>📖 Dicionário:</strong> pesquise os 885 sinais com filtro por categoria e compare Português vs. Gramática da Libras.',
           '<strong>🤝 Kit Boas-Vindas:</strong> selecione de 3 a 12 sinais essenciais, gere um link personalizado e envie no WhatsApp para família, escola ou colegas.',
           '<strong>⚡ Arcade (60s):</strong> acerte o máximo de sinais em 60 segundos com combo e desafie sua família no WhatsApp.',
           '<strong>🔄 Português L2:</strong> modo bilíngue (Libras ➔ Português escrito) para apoiar alunos surdos.'
@@ -1217,7 +1217,8 @@
       'CONSIGO':'CONSEGUIR','CONSEGUE':'CONSEGUIR','CONSEGUIMOS':'CONSEGUIR',
       'DURMO':'DORMIR','DORME':'DORMIR','DORMINDO':'DORMIR',
       'SIGO':'SEGUIR','SEGUE':'SEGUIR','SEGUINDO':'SEGUIR',
-      'FALO':'CONVERSAR','FALA':'CONVERSAR','FALANDO':'CONVERSAR','CONVERSO':'CONVERSAR','CONVERSA':'CONVERSAR',
+      'FALO':'FALAR','FALA':'FALAR','FALANDO':'FALAR','FALOU':'FALAR','FALEI':'FALAR','FALAMOS':'FALAR',
+      'CONVERSO':'CONVERSAR','CONVERSA':'CONVERSAR',
       'ME':'EU','MIM':'EU',
       'VC':'VOCE','VCS':'VOCE','TE':'VOCE',
       'APRENDO':'APRENDER','APRENDE':'APRENDER','APRENDEMOS':'APRENDER','APRENDENDO':'APRENDER',
@@ -1316,9 +1317,45 @@
       'IMEDIATAMENTE':'IMEDIATO','TRADUTORES':'TRADUTOR','COMUNICAR':'COMUNICACAO',
       'ACREDITAMOS':'ACREDITAR','ELIMINANDO':'ELIMINAR','CONTRIBUINDO':'CONTRIBUIR',
       'INCENTIVANDO':'INCENTIVAR','REPRESENTAM':'REPRESENTAR','ACONTECE':'ACONTECER',
-      'FUNCIONA':'FUNCIONAR','NA PRATICA':'PRATICA','DIA A DIA':'DIA','COMUNIDADE':'COMUNIDADE_SURDA'
+      'FUNCIONA':'FUNCIONAR','NA PRATICA':'PRATICA','DIA A DIA':'DIA','COMUNIDADE':'COMUNIDADE_SURDA',
+      'COMENDO':'COMER','COMEU':'COMER','COMI':'COMER','COMEMOS':'COMER','COMA':'COMER',
+      'BEBENDO':'BEBER','BEBEU':'BEBER','BEBI':'BEBER','BEBO':'BEBER','BEBEMOS':'BEBER',
+      'PERCO':'PERDER','PERDE':'PERDER','PERDEU':'PERDER','PERDI':'PERDER','PERDENDO':'PERDER',
+      'VENCO':'VENCER','VENCE':'VENCER','VENCEU':'VENCER','VENCI':'VENCER','VENCENDO':'VENCER',
+      'FUGINDO':'FUGIR','FUGIU':'FUGIR','FUJO':'FUGIR','FUGE':'FUGIR',
+      'MORRO':'MORRER','MORRE':'MORRER','MORREU':'MORRER','MORRENDO':'MORRER',
+      'CRESCO':'CRESCER','CRESCE':'CRESCER','CRESCEU':'CRESCER','CRESCENDO':'CRESCER',
+      'MEDINDO':'MEDIR','MEDIU':'MEDIR','MEDI':'MEDIR','MEDE':'MEDIR','MECO':'MEDIR',
+      'TUSSE':'TOSSIR','TOSSINDO':'TOSSIR','TOSSIU':'TOSSIR',
+      'PROVO':'PROVAR','EXPERIMENTAR':'PROVAR','EXPERIMENTO':'PROVAR','EXPERIMENTOU':'PROVAR',
+      'CONSERTO':'CONSERTAR','CONSERTOU':'CONSERTAR','CONSTRUO':'CONSTRUIR','CONSTRUIU':'CONSTRUIR'
     };
     Object.entries(ALIASES_PT).forEach(([k, sid]) => { WORD_MAP_PT[k] = sid; });
+    const ALIASES_EN = {
+      'EATING':'COMER','ATE':'COMER','DRINKING':'BEBER','DRANK':'BEBER',
+      'SPEAKING':'FALAR','SPOKE':'FALAR','TALKING':'FALAR','CRYING':'CHORAR','CRIED':'CHORAR',
+      'SMILING':'SORRIR','SMILED':'SORRIR','SHOUTING':'GRITAR','SCREAMING':'GRITAR',
+      'ASKING':'PERGUNTAR','ASKED':'PERGUNTAR','ANSWERING':'RESPONDER','ANSWERED':'RESPONDER','REPLIED':'RESPONDER',
+      'TRYING':'TENTAR','TRIED':'TENTAR','WINNING':'GANHAR','WON':'GANHAR','EARNING':'GANHAR',
+      'LOSING':'PERDER','LOST':'PERDER','DEFEATING':'VENCER','OVERCOMING':'VENCER',
+      'CUTTING':'CORTAR','BREAKING':'QUEBRAR','BROKE':'QUEBRAR','FIXING':'CONSERTAR','REPAIRING':'CONSERTAR',
+      'BUILDING':'CONSTRUIR','BUILT':'CONSTRUIR','HOLDING':'SEGURAR','HELD':'SEGURAR','RELEASING':'SOLTAR',
+      'PUSHING':'EMPURRAR','PULLING':'PUXAR','HITTING':'BATER','THROWING':'JOGAR','THREW':'JOGAR',
+      'ESCAPING':'FUGIR','LIVING':'MORAR','LIVED':'MORAR','BORN':'NASCER','DYING':'MORRER','DIED':'MORRER',
+      'GROWING':'CRESCER','GREW':'CRESCER','MARRYING':'CASAR','MARRIED':'CASAR','DIVORCED':'DIVORCIAR',
+      'SENDING':'ENVIAR','SENT':'ENVIAR','WARNING':'AVISAR','INVITING':'CONVIDAR','VISITING':'VISITAR',
+      'FIGHTING':'BRIGAR','ARGUING':'BRIGAR','DEFENDING':'DEFENDER','PROTECTING':'PROTEGER',
+      'HIDING':'ESCONDER','HID':'ESCONDER','DISCOVERING':'DESCOBRIR','INVENTING':'INVENTAR','IMAGINING':'IMAGINAR',
+      'DOUBTING':'DUVIDAR','TRUSTING':'CONFIAR','CONTINUING':'CONTINUAR','DECIDING':'DECIDIR',
+      'PLANNING':'PLANEJAR','ORGANIZING':'ORGANIZAR','PARTICIPATING':'PARTICIPAR',
+      'COMPLAINING':'RECLAMAR','PRAISING':'ELOGIAR','CRITICIZING':'CRITICAR',
+      'SWAPPING':'TROCAR','DIVIDING':'DIVIDIR','ADDING':'SOMAR','COUNTING':'CONTAR',
+      'MEASURING':'MEDIR','WEIGHING':'PESAR','SMELLING':'CHEIRAR','TASTING':'PROVAR',
+      'CHEWING':'MASTIGAR','SWALLOWING':'ENGOLIR','BREATHING':'RESPIRAR','HURTING':'MACHUCAR',
+      'COUGHING':'TOSSIR','SNEEZING':'ESPIRRAR','VOMITING':'VOMITAR','FAINTING':'DESMAIAR',
+      'HEALING':'CURAR','CURING':'CURAR','RECOVERING':'SARAR'
+    };
+    Object.entries(ALIASES_EN).forEach(([k, sid]) => { WORD_MAP_EN[k] = sid; });
   })();
 
   const LIBRAS_OMIT_PT = new Set([
