@@ -74,8 +74,8 @@
       pocket_desc: 'Precisa se comunicar agora? Toque em uma frase pronta para exibir os sinais em tela cheia.',
       grammar_title: '🧩 Português vs. Gramática da Libras',
       grammar_desc: 'Veja por que Libras não é "Português sinalizado" — tempo e tópico vêm primeiro.',
-      dict_title: '📖 Dicionário Visual (885 Sinais)',
-      trails_badge: '✨ 55 Categorias • 885 Sinais',
+      dict_title: '📖 Dicionário Visual (957 Sinais)',
+      trails_badge: '✨ 55 Categorias • 957 Sinais',
       trails_hint: 'Escolha um tema e explore Libras com a Bia',
       trails_all: 'Ver Todas (55)',
       trails_collapse: 'Recolher',
@@ -167,8 +167,8 @@
       pocket_desc: 'Need to communicate right now? Tap a phrase to display its animated signs fullscreen.',
       grammar_title: '🧩 Portuguese vs. Libras Grammar',
       grammar_desc: 'See why Libras is not "signed Portuguese" — time and topic come first.',
-      dict_title: '📖 Visual Dictionary (885 Signs)',
-      trails_badge: '✨ 55 Categories • 885 Signs',
+      dict_title: '📖 Visual Dictionary (957 Signs)',
+      trails_badge: '✨ 55 Categories • 957 Signs',
       trails_hint: 'Pick a topic and explore Libras with Bia',
       trails_all: 'View All (55)',
       trails_collapse: 'Collapse',
@@ -571,7 +571,7 @@
 
   // --- Tab 2: Kit de Boas-Vindas ---
   function getSignThumb(id) {
-    return `assets/signs-2d/${id === 'Ç' ? 'CEDILHA' : id}.webp?v=24`;
+    return `assets/signs-2d/${id === 'Ç' ? 'CEDILHA' : id}.webp?v=25`;
   }
   function mirrorCls() {
     return prog.handedness === 'left' ? 'mirror-left' : '';
@@ -970,9 +970,9 @@
       {
         title: '🧭 Guide to the 6 Libras Fácil Tabs',
         items: [
-          '<strong>🎓 Learn:</strong> 55 themed categories (885 signs) with local XP and daily streak.',
+          '<strong>🎓 Learn:</strong> 55 themed categories (957 signs) with local XP and daily streak.',
           '<strong>✍️ Translator & Voice:</strong> Type or paste up to 3,000 characters (or speak into the mic), watch the <strong>Sequence Playback</strong> fullscreen, export a PNG card, or use <strong>Quick Pocket Bridge</strong>.',
-          '<strong>📖 Dictionary:</strong> Search all 885 signs with category filter, instant scroll loading, and compare Portuguese vs. Libras grammar.',
+          '<strong>📖 Dictionary:</strong> Search all 957 signs with category filter, instant scroll loading, and compare Portuguese vs. Libras grammar.',
           '<strong>🤝 Welcome Kit:</strong> Pick 3–12 essential signs, generate a custom link, and share via WhatsApp with family, school, or coworkers.',
           '<strong>⚡ Arcade (60s):</strong> Match as many signs as possible in 60 seconds and send a WhatsApp family challenge.',
           '<strong>🔄 Portuguese L2:</strong> Bilingual mode (Libras ➔ written Portuguese) designed to support Deaf learners.'
@@ -1036,9 +1036,9 @@
       {
         title: '🧭 Guia das 6 Abas do Libras Fácil',
         items: [
-          '<strong>🎓 Aprender:</strong> 55 categorias temáticas (885 sinais) com XP e sequência diária.',
+          '<strong>🎓 Aprender:</strong> 55 categorias temáticas (957 sinais) com XP e sequência diária.',
           '<strong>✍️ Tradutor & Voz:</strong> digite ou cole textos longos (até 3.000 caracteres), fale no microfone, reproduza em sequência na tela cheia, baixe o cartão PNG ou use a <strong>Ponte Rápida de Bolso</strong>.',
-          '<strong>📖 Dicionário:</strong> pesquise os 885 sinais com filtro por categoria e compare Português vs. Gramática da Libras.',
+          '<strong>📖 Dicionário:</strong> pesquise os 957 sinais com filtro por categoria e compare Português vs. Gramática da Libras.',
           '<strong>🤝 Kit Boas-Vindas:</strong> selecione de 3 a 12 sinais essenciais, gere um link personalizado e envie no WhatsApp para família, escola ou colegas.',
           '<strong>⚡ Arcade (60s):</strong> acerte o máximo de sinais em 60 segundos com combo e desafie sua família no WhatsApp.',
           '<strong>🔄 Português L2:</strong> modo bilíngue (Libras ➔ Português escrito) para apoiar alunos surdos.'
@@ -1259,7 +1259,7 @@
       'ELAS':'ELES','A GENTE':'NOS',
       'GUARDA CHUVA':'GUARDA_CHUVA','GUARDACHUVA':'GUARDA_CHUVA',
       'BOM DIA':'BOM_DIA','BOA TARDE':'BOA_TARDE','BOA NOITE':'BOA_NOITE',
-      'ATE LOGO':'ATE_LOGO','ATE AMANHA':'ATE_LOGO','BEM VINDO':'BEM_VINDO','BEM VINDA':'BEM_VINDO','FLW':'TCHAU',
+      'ATE LOGO':'ATE_LOGO','ATE AMANHA':'ATE_AMANHA','BEM VINDO':'BEM_VINDO','BEM VINDA':'BEM_VINDO','FLW':'TCHAU',
       'PAO DE QUEIJO':'PAO_DE_QUEIJO','BAH':'BAH_TCHE','TCHE':'BAH_TCHE',
       'PARQUE DE DIVERSOES':'PARQUE','TRATAMENTO DE CANAL':'TRATAMENTO','CANAL':'DENTE',
       'ESCOVEI OS DENTES':'ESCOVAR_DENTES','ESCOVO OS DENTES':'ESCOVAR_DENTES','ESCOVAR DENTES':'ESCOVAR_DENTES',
@@ -1328,7 +1328,21 @@
       'MEDINDO':'MEDIR','MEDIU':'MEDIR','MEDI':'MEDIR','MEDE':'MEDIR','MECO':'MEDIR',
       'TUSSE':'TOSSIR','TOSSINDO':'TOSSIR','TOSSIU':'TOSSIR',
       'PROVO':'PROVAR','EXPERIMENTAR':'PROVAR','EXPERIMENTO':'PROVAR','EXPERIMENTOU':'PROVAR',
-      'CONSERTO':'CONSERTAR','CONSERTOU':'CONSERTAR','CONSTRUO':'CONSTRUIR','CONSTRUIU':'CONSTRUIR'
+      'CONSERTO':'CONSERTAR','CONSERTOU':'CONSERTAR','CONSTRUO':'CONSTRUIR','CONSTRUIU':'CONSTRUIR',
+      'COM LICENCA':'COM_LICENCA','DE NADA':'DE_NADA','PRAZER':'PRAZER_CONHECER','PRAZER EM CONHECER':'PRAZER_CONHECER',
+      'BOA SORTE':'BOA_SORTE','BOA VIAGEM':'BOA_VIAGEM','BOM APETITE':'BOM_APETITE','SE CUIDA':'SE_CUIDA',
+      'QUAL SEU SINAL':'QUAL_SEU_SINAL','NAO SEI':'NAO_SEI','QUE HORAS SAO':'QUE_HORAS_SAO','VAMOS':'VAMOS','BORA':'VAMOS',
+      'EMPOLGADA':'EMPOLGADO','ANIMADO':'EMPOLGADO','ANIMADA':'EMPOLGADO',
+      'CURIOSA':'CURIOSO','CONFUSA':'CONFUSO','ESTRESSADA':'ESTRESSADO',
+      'CORAJOSA':'CORAJOSO','HONESTA':'HONESTO','SIMPATICA':'SIMPATICO',
+      'SOZINHO':'SOLIDAO','SOZINHA':'SOLIDAO','GRATO':'GRATIDAO','GRATA':'GRATIDAO','OBRIGADA':'OBRIGADO',
+      'MARAVILHOSO':'INCRIVEL','MARAVILHOSA':'INCRIVEL','OTIMO':'EXCELENTE','OTIMA':'EXCELENTE',
+      'SECA':'SECO','MOLHADA':'MOLHADO','GROSSA':'GROSSO','FINA':'FINO','LARGA':'LARGO','ESTREITA':'ESTREITO',
+      'COMPRIDA':'COMPRIDO','CURTA':'CURTO','BARULHENTA':'BARULHENTO','SILENCIOSA':'SILENCIOSO',
+      'SEGURA':'SEGURO','PERIGOSA':'PERIGOSO','VERDADEIRA':'VERDADEIRO','FALSA':'FALSO',
+      'OCUPADA':'OCUPADO','PRONTA':'PRONTO','AZEDA':'AZEDO','AMARGA':'AMARGO','APIMENTADA':'APIMENTADO',
+      'GORDA':'GORDO','MAGRA':'MAGRO','IDOSA':'IDOSO','RICA':'RICO','POBRE':'POBRE',
+      'CRIATIVA':'CRIATIVO','DEDICADA':'DEDICADO','SABIA':'SABIO','RAIVOSO':'RAIVA','CIUMENTO':'CIUME','CIUMENTA':'CIUME'
     };
     Object.entries(ALIASES_PT).forEach(([k, sid]) => { WORD_MAP_PT[k] = sid; });
     const ALIASES_EN = {
@@ -1353,7 +1367,15 @@
       'MEASURING':'MEDIR','WEIGHING':'PESAR','SMELLING':'CHEIRAR','TASTING':'PROVAR',
       'CHEWING':'MASTIGAR','SWALLOWING':'ENGOLIR','BREATHING':'RESPIRAR','HURTING':'MACHUCAR',
       'COUGHING':'TOSSIR','SNEEZING':'ESPIRRAR','VOMITING':'VOMITAR','FAINTING':'DESMAIAR',
-      'HEALING':'CURAR','CURING':'CURAR','RECOVERING':'SARAR'
+      'HEALING':'CURAR','CURING':'CURAR','RECOVERING':'SARAR',
+      'EXCUSE ME':'COM_LICENCA','YOURE WELCOME':'DE_NADA','NICE TO MEET YOU':'PRAZER_CONHECER',
+      'SEE YOU TOMORROW':'ATE_AMANHA','GOOD LUCK':'BOA_SORTE','SAFE TRAVELS':'BOA_VIAGEM',
+      'ENJOY YOUR MEAL':'BOM_APETITE','TAKE CARE':'SE_CUIDA','WHAT IS YOUR SIGN':'QUAL_SEU_SINAL',
+      'I DONT KNOW':'NAO_SEI','WHAT TIME IS IT':'QUE_HORAS_SAO','LETS GO':'VAMOS',
+      'EXCITED':'EMPOLGADO','LONELY':'SOLIDAO','ANGRY':'RAIVA','JEALOUS':'CIUME',
+      'ENVIOUS':'INVEJA','GUILTY':'CULPA','REGRETFUL':'ARREPENDIMENTO','RELIEVED':'ALIVIO',
+      'HOPEFUL':'ESPERANCA','GRATEFUL':'GRATIDAO','AFFECTIONATE':'CARINHO','BORED':'TEDIO',
+      'DISGUSTED':'NOJO','DISAPPOINTED':'DECEPCAO','DESPERATE':'DESESPERO','STRESSED':'ESTRESSADO'
     };
     Object.entries(ALIASES_EN).forEach(([k, sid]) => { WORD_MAP_EN[k] = sid; });
   })();

@@ -3538,5 +3538,293 @@
   "SARAR": {
     "file": "SARAR.webp",
     "bytes": 36356
+  },
+  "QUENTE": {
+    "file": "QUENTE.webp",
+    "bytes": 31264
+  },
+  "GELADO": {
+    "file": "GELADO.webp",
+    "bytes": 31754
+  },
+  "MOLE": {
+    "file": "MOLE.webp",
+    "bytes": 32742
+  },
+  "DURO": {
+    "file": "DURO.webp",
+    "bytes": 31776
+  },
+  "SECO": {
+    "file": "SECO.webp",
+    "bytes": 28966
+  },
+  "MOLHADO": {
+    "file": "MOLHADO.webp",
+    "bytes": 32340
+  },
+  "GROSSO": {
+    "file": "GROSSO.webp",
+    "bytes": 29178
+  },
+  "FINO": {
+    "file": "FINO.webp",
+    "bytes": 27622
+  },
+  "LARGO": {
+    "file": "LARGO.webp",
+    "bytes": 30770
+  },
+  "ESTREITO": {
+    "file": "ESTREITO.webp",
+    "bytes": 28012
+  },
+  "COMPRIDO": {
+    "file": "COMPRIDO.webp",
+    "bytes": 31312
+  },
+  "CURTO": {
+    "file": "CURTO.webp",
+    "bytes": 29524
+  },
+  "BARULHENTO": {
+    "file": "BARULHENTO.webp",
+    "bytes": 32700
+  },
+  "SILENCIOSO": {
+    "file": "SILENCIOSO.webp",
+    "bytes": 28104
+  },
+  "SEGURO": {
+    "file": "SEGURO.webp",
+    "bytes": 29958
+  },
+  "PERIGOSO": {
+    "file": "PERIGOSO.webp",
+    "bytes": 31206
+  },
+  "VERDADEIRO": {
+    "file": "VERDADEIRO.webp",
+    "bytes": 30216
+  },
+  "FALSO": {
+    "file": "FALSO.webp",
+    "bytes": 27418
+  },
+  "LIVRE": {
+    "file": "LIVRE.webp",
+    "bytes": 34354
+  },
+  "OCUPADO": {
+    "file": "OCUPADO.webp",
+    "bytes": 31058
+  },
+  "PRONTO": {
+    "file": "PRONTO.webp",
+    "bytes": 30946
+  },
+  "AZEDO": {
+    "file": "AZEDO.webp",
+    "bytes": 27270
+  },
+  "AMARGO": {
+    "file": "AMARGO.webp",
+    "bytes": 27810
+  },
+  "APIMENTADO": {
+    "file": "APIMENTADO.webp",
+    "bytes": 29762
+  },
+  "GORDO": {
+    "file": "GORDO.webp",
+    "bytes": 32504
+  },
+  "MAGRO": {
+    "file": "MAGRO.webp",
+    "bytes": 30976
+  },
+  "JOVEM": {
+    "file": "JOVEM.webp",
+    "bytes": 33564
+  },
+  "IDOSO": {
+    "file": "IDOSO.webp",
+    "bytes": 29352
+  },
+  "RICO": {
+    "file": "RICO.webp",
+    "bytes": 31462
+  },
+  "POBRE": {
+    "file": "POBRE.webp",
+    "bytes": 30696
+  },
+  "INTELIGENTE": {
+    "file": "INTELIGENTE.webp",
+    "bytes": 28436
+  },
+  "INCRIVEL": {
+    "file": "INCRIVEL.webp",
+    "bytes": 33414
+  },
+  "PERFEITO": {
+    "file": "PERFEITO.webp",
+    "bytes": 33436
+  },
+  "SIMPATICO": {
+    "file": "SIMPATICO.webp",
+    "bytes": 30722
+  },
+  "GENTIL": {
+    "file": "GENTIL.webp",
+    "bytes": 32254
+  },
+  "CORAJOSO": {
+    "file": "CORAJOSO.webp",
+    "bytes": 31324
+  },
+  "CRIATIVO": {
+    "file": "CRIATIVO.webp",
+    "bytes": 30904
+  },
+  "DEDICADO": {
+    "file": "DEDICADO.webp",
+    "bytes": 31936
+  },
+  "SABIO": {
+    "file": "SABIO.webp",
+    "bytes": 29538
+  },
+  "EXCELENTE": {
+    "file": "EXCELENTE.webp",
+    "bytes": 28738
+  },
+  "ELEGANTE": {
+    "file": "ELEGANTE.webp",
+    "bytes": 30716
+  },
+  "HONESTO": {
+    "file": "HONESTO.webp",
+    "bytes": 31944
+  },
+  "RAIVA": {
+    "file": "RAIVA.webp",
+    "bytes": 31798
+  },
+  "CIUME": {
+    "file": "CIUME.webp",
+    "bytes": 28560
+  },
+  "INVEJA": {
+    "file": "INVEJA.webp",
+    "bytes": 29014
+  },
+  "CULPA": {
+    "file": "CULPA.webp",
+    "bytes": 29228
+  },
+  "ARREPENDIMENTO": {
+    "file": "ARREPENDIMENTO.webp",
+    "bytes": 31884
+  },
+  "ALIVIO": {
+    "file": "ALIVIO.webp",
+    "bytes": 29864
+  },
+  "ESPERANCA": {
+    "file": "ESPERANCA.webp",
+    "bytes": 29954
+  },
+  "GRATIDAO": {
+    "file": "GRATIDAO.webp",
+    "bytes": 33006
+  },
+  "CARINHO": {
+    "file": "CARINHO.webp",
+    "bytes": 35528
+  },
+  "SOLIDAO": {
+    "file": "SOLIDAO.webp",
+    "bytes": 31646
+  },
+  "TEDIO": {
+    "file": "TEDIO.webp",
+    "bytes": 29848
+  },
+  "NOJO": {
+    "file": "NOJO.webp",
+    "bytes": 33806
+  },
+  "DECEPCAO": {
+    "file": "DECEPCAO.webp",
+    "bytes": 30574
+  },
+  "DESESPERO": {
+    "file": "DESESPERO.webp",
+    "bytes": 38948
+  },
+  "EMPOLGADO": {
+    "file": "EMPOLGADO.webp",
+    "bytes": 34240
+  },
+  "CURIOSO": {
+    "file": "CURIOSO.webp",
+    "bytes": 30852
+  },
+  "CONFUSO": {
+    "file": "CONFUSO.webp",
+    "bytes": 34054
+  },
+  "ESTRESSADO": {
+    "file": "ESTRESSADO.webp",
+    "bytes": 30680
+  },
+  "COM_LICENCA": {
+    "file": "COM_LICENCA.webp",
+    "bytes": 31812
+  },
+  "DE_NADA": {
+    "file": "DE_NADA.webp",
+    "bytes": 29916
+  },
+  "PRAZER_CONHECER": {
+    "file": "PRAZER_CONHECER.webp",
+    "bytes": 32814
+  },
+  "ATE_AMANHA": {
+    "file": "ATE_AMANHA.webp",
+    "bytes": 29068
+  },
+  "BOA_SORTE": {
+    "file": "BOA_SORTE.webp",
+    "bytes": 31680
+  },
+  "BOA_VIAGEM": {
+    "file": "BOA_VIAGEM.webp",
+    "bytes": 32172
+  },
+  "BOM_APETITE": {
+    "file": "BOM_APETITE.webp",
+    "bytes": 30284
+  },
+  "SE_CUIDA": {
+    "file": "SE_CUIDA.webp",
+    "bytes": 31006
+  },
+  "QUAL_SEU_SINAL": {
+    "file": "QUAL_SEU_SINAL.webp",
+    "bytes": 29490
+  },
+  "NAO_SEI": {
+    "file": "NAO_SEI.webp",
+    "bytes": 30630
+  },
+  "QUE_HORAS_SAO": {
+    "file": "QUE_HORAS_SAO.webp",
+    "bytes": 31128
+  },
+  "VAMOS": {
+    "file": "VAMOS.webp",
+    "bytes": 31414
   }
 }

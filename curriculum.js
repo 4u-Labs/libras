@@ -4408,6 +4408,294 @@
     s('SARAR', 'verbos', 'Sarar', 'Recover', '✨', {
       f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'open', face: 'happy',
       hsPt: 'Mãos em S cruzadas abrindo firmes no peito', hsEn: 'Crossed S-hands opening wide at chest'
+    }),
+    s('QUENTE', 'adjetivos', 'Quente', 'Hot', '🔥', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chin', motion: 'push', face: 'negation',
+      hsPt: 'Mão em garra diante da boca virando para fora', hsEn: 'Claw hand before mouth turning outward'
+    }),
+    s('GELADO', 'adjetivos', 'Gelado', 'Ice cold', '🧊', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'oscillate', face: 'negation',
+      hsPt: 'Dois punhos junto aos ombros vibrando de frio', hsEn: 'Both fists by shoulders shivering with cold'
+    }),
+    s('MOLE', 'adjetivos', 'Mole', 'Soft', '🧽', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'close', face: 'happy',
+      hsPt: 'Duas mãos abertas apertando suavemente o ar', hsEn: 'Both open hands squeezing air softly'
+    }),
+    s('DURO', 'adjetivos', 'Duro', 'Hard', '🪨', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'tap',
+      hsPt: 'Dedos dobrados batendo firme no dorso esquerdo', hsEn: 'Bent fingers knocking firmly on left hand'
+    }),
+    s('SECO', 'adjetivos', 'Seco', 'Dry', '🏜️', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'slide',
+      hsPt: 'Indicador dobrado raspando abaixo do queixo', hsEn: 'Bent index scraping sideways under chin'
+    }),
+    s('MOLHADO', 'adjetivos', 'Molhado', 'Wet', '💧', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'down',
+      hsPt: 'Duas mãos fechando os dedos em gotas para baixo', hsEn: 'Both hands closing fingers into drops downward'
+    }),
+    s('GROSSO', 'adjetivos', 'Grosso', 'Thick', '📏', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'open',
+      hsPt: 'Mão em C grande mostrando espessura larga', hsEn: 'Large C-hand showing wide thickness'
+    }),
+    s('FINO', 'adjetivos', 'Fino', 'Thin', '🧵', {
+      f: ['curled', 'curled', 'curled', 'curled', 'ext'], motion: 'tap',
+      hsPt: 'Dedo mínimo erguido mostrando espessura mínima', hsEn: 'Pinky finger raised showing thinness'
+    }),
+    s('LARGO', 'adjetivos', 'Largo', 'Wide', '↔️', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'open', face: 'happy',
+      hsPt: 'Mãos planas verticais afastando-se para os lados', hsEn: 'Vertical flat hands spreading wide apart'
+    }),
+    s('ESTREITO', 'adjetivos', 'Estreito', 'Narrow', '🤏', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'close',
+      hsPt: 'Mãos planas verticais aproximando-se ao centro', hsEn: 'Vertical flat hands closing narrow at center'
+    }),
+    s('COMPRIDO', 'adjetivos', 'Comprido', 'Long', '📐', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'arm', motion: 'slide', face: 'happy',
+      hsPt: 'Indicador deslizando ao longo do braço até o ombro', hsEn: 'Index sliding along arm up to shoulder'
+    }),
+    s('CURTO', 'adjetivos', 'Curto', 'Short', '✂️', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'close',
+      hsPt: 'Mãos em pinça próximas mostrando pouca distância', hsEn: 'Pinching hands close showing short distance'
+    }),
+    s('BARULHENTO', 'adjetivos', 'Barulhento', 'Noisy', '🔊', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'face', motion: 'oscillate', face: 'negation',
+      hsPt: 'Indicadores perto das orelhas vibrando agitados', hsEn: 'Index fingers vibrating agitated near ears'
+    }),
+    s('SILENCIOSO', 'adjetivos', 'Silencioso', 'Quiet / Silent', '🤫', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'down',
+      hsPt: 'Indicador vertical nos lábios seguido de calma', hsEn: 'Vertical index at lips lowering calmly'
+    }),
+    s('SEGURO', 'adjetivos', 'Seguro', 'Safe', '🛡️', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'down', face: 'happy',
+      hsPt: 'Dois punhos cruzados no peito com estabilidade', hsEn: 'Both fists crossed firmly over chest'
+    }),
+    s('PERIGOSO', 'adjetivos', 'Perigoso', 'Dangerous', '⚠️', {
+      f: ['ext', 'curled', 'curled', 'curled', 'curled'], motion: 'up', face: 'negation',
+      hsPt: 'Polegar raspando para cima sobre o dorso esquerdo', hsEn: 'Thumb scraping upward over left hand'
+    }),
+    s('VERDADEIRO', 'adjetivos', 'Verdadeiro', 'True', '✅', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'straight', face: 'happy',
+      hsPt: 'Mão aberta no centro do peito avançando reta', hsEn: 'Open hand at chest moving straight forward'
+    }),
+    s('FALSO', 'adjetivos', 'Falso', 'False', '🎭', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'face', motion: 'down', face: 'negation',
+      hsPt: 'Indicador raspando lateral do nariz para baixo', hsEn: 'Index scraping down side of nose'
+    }),
+    s('LIVRE', 'adjetivos', 'Livre', 'Free', '🕊️', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'open', face: 'happy',
+      hsPt: 'Punhos cruzados abrindo amplamente para os lados', hsEn: 'Crossed fists opening wide to both sides'
+    }),
+    s('OCUPADO', 'adjetivos', 'Ocupado', 'Busy', '⏳', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'circle',
+      hsPt: 'Mão em O girando rápido diante do peito', hsEn: 'O-hand circling quickly before chest'
+    }),
+    s('PRONTO', 'adjetivos', 'Pronto', 'Ready', '🚀', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'push', face: 'happy',
+      hsPt: 'Palmas para dentro girando rápido para frente', hsEn: 'Inward palms flipping quickly forward'
+    }),
+    s('AZEDO', 'adjetivos', 'Azedo', 'Sour', '🍋', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'tap', face: 'negation',
+      hsPt: 'Indicador dobrado no canto da boca com careta', hsEn: 'Bent index at mouth corner with sour face'
+    }),
+    s('AMARGO', 'adjetivos', 'Amargo', 'Bitter', '☕', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'neck', motion: 'close', face: 'negation',
+      hsPt: 'Mão em concha na garganta fechando devagar', hsEn: 'Cupped hand closing slowly at throat'
+    }),
+    s('APIMENTADO', 'adjetivos', 'Apimentado', 'Spicy', '🌶️', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'oscillate', face: 'surprise',
+      hsPt: 'Mão em F saindo da boca vibrando para frente', hsEn: 'F-hand vibrating forward from mouth'
+    }),
+    s('GORDO', 'adjetivos', 'Gordo', 'Chubby / Fat', '🐻', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'arc',
+      hsPt: 'Mãos em concha desenhando volume lateral largo', hsEn: 'Cupped hands outlining wide volume at sides'
+    }),
+    s('MAGRO', 'adjetivos', 'Magro', 'Thin / Slim', '🎋', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'down',
+      hsPt: 'Mãos descendo próximas nas laterais do tronco', hsEn: 'Hands lowering close along sides of torso'
+    }),
+    s('JOVEM', 'adjetivos', 'Jovem', 'Young', '🌟', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'up', face: 'happy',
+      hsPt: 'Duas mãos abertas subindo pelo peito aos ombros', hsEn: 'Both open hands rising lightly up chest'
+    }),
+    s('IDOSO', 'adjetivos', 'Idoso', 'Elderly', '👴', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'arc',
+      hsPt: 'Mão em S apoiando bengala imaginária à frente', hsEn: 'S-hand holding imaginary cane forward'
+    }),
+    s('RICO', 'adjetivos', 'Rico', 'Rich', '💎', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'up', face: 'happy',
+      hsPt: 'Mão fechando na palma esquerda e subindo cheia', hsEn: 'Hand closing on left palm and rising'
+    }),
+    s('POBRE', 'adjetivos', 'Pobre', 'Poor', '🪙', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'arm', motion: 'down', face: 'sad',
+      hsPt: 'Mão em P tocando cotovelo deslizando para baixo', hsEn: 'P-hand sliding down from left elbow'
+    }),
+    s('INTELIGENTE', 'adjetivos', 'Inteligente', 'Intelligent', '🧠', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'forehead', motion: 'up', face: 'happy',
+      hsPt: 'Dedo tocando a testa saindo luminoso para cima', hsEn: 'Finger tapping forehead and rising brightly'
+    }),
+    s('INCRIVEL', 'adjetivos', 'Incrível', 'Amazing', '🤩', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'face', motion: 'up', face: 'surprise',
+      hsPt: 'Duas mãos abertas subindo vibrantes diante do rosto', hsEn: 'Both open hands rising vibrantly near face'
+    }),
+    s('PERFEITO', 'adjetivos', 'Perfeito', 'Perfect', '👌', {
+      f: ['bent', 'bent', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'close', face: 'happy',
+      hsPt: 'Duas mãos em F unindo polegares e indicadores', hsEn: 'Both F-hands joining thumb and index tips'
+    }),
+    s('SIMPATICO', 'adjetivos', 'Simpático', 'Friendly / Nice', '😄', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'down', face: 'happy',
+      hsPt: 'Mão aberta descendo suavemente no centro do peito', hsEn: 'Open hand gliding gently down chest'
+    }),
+    s('GENTIL', 'adjetivos', 'Gentil', 'Kind / Gentle', '🌸', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'push', face: 'happy',
+      hsPt: 'Duas mãos abertas acariciando o ar para frente', hsEn: 'Open hands gesturing softly forward'
+    }),
+    s('CORAJOSO', 'adjetivos', 'Corajoso', 'Brave', '🦁', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'tap', face: 'happy',
+      hsPt: 'Dois punhos batendo com firmeza no peito', hsEn: 'Both fists tapping chest with courage'
+    }),
+    s('CRIATIVO', 'adjetivos', 'Criativo', 'Creative', '🎨', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'forehead', motion: 'circle', face: 'happy',
+      hsPt: 'Mão em C girando perto da testa abrindo acima', hsEn: 'C-hand circling near forehead opening up'
+    }),
+    s('DEDICADO', 'adjetivos', 'Dedicado', 'Dedicated', '🎯', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'straight',
+      hsPt: 'Duas mãos em D avançando firmes em linha reta', hsEn: 'Both D-hands advancing firmly forward'
+    }),
+    s('SABIO', 'adjetivos', 'Sábio', 'Wise', '🦉', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'arc', face: 'happy',
+      hsPt: 'Mão tocando a testa e descendo em arco sereno', hsEn: 'Hand touching forehead sweeping calmly down'
+    }),
+    s('EXCELENTE', 'adjetivos', 'Excelente', 'Excellent', '🌟', {
+      f: ['bent', 'bent', 'ext', 'ext', 'ext'], motion: 'push', face: 'happy',
+      hsPt: 'Mão em F balançando positivamente em destaque', hsEn: 'F-hand moving positively forward'
+    }),
+    s('ELEGANTE', 'adjetivos', 'Elegante', 'Elegant', '✨', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'up', face: 'happy',
+      hsPt: 'Mão em 5 fechando em F subindo diante do peito', hsEn: 'Open hand closing to F rising at chest'
+    }),
+    s('HONESTO', 'adjetivos', 'Honesto', 'Honest', '🤝', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'straight', face: 'happy',
+      hsPt: 'Mão em H deslizando reta sobre a palma esquerda', hsEn: 'H-hand sliding straight over left palm'
+    }),
+    s('RAIVA', 'emocoes', 'Raiva', 'Anger', '😡', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'up', face: 'negation',
+      hsPt: 'Mão em garra apertando e subindo tensa no peito', hsEn: 'Claw hand tensing and rising at chest'
+    }),
+    s('CIUME', 'emocoes', 'Ciúme', 'Jealousy', '😒', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'tap', face: 'negation',
+      hsPt: 'Ponta do indicador no canto da boca virando ao lado', hsEn: 'Index tip at mouth corner turning aside'
+    }),
+    s('INVEJA', 'emocoes', 'Inveja', 'Envy', '😒', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'slide', face: 'negation',
+      hsPt: 'Indicador curvado tocando o lábio puxando fora', hsEn: 'Curved index touching lip pulling outward'
+    }),
+    s('CULPA', 'emocoes', 'Culpa', 'Guilt', '😔', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'tap', face: 'sad',
+      hsPt: 'Mão fechada batendo levemente no ombro oposto', hsEn: 'Closed hand tapping gently opposite shoulder'
+    }),
+    s('ARREPENDIMENTO', 'emocoes', 'Arrependimento', 'Regret', '😞', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'circle', face: 'sad',
+      hsPt: 'Mão aberta girando no peito em reflexão', hsEn: 'Open hand circling on chest in regret'
+    }),
+    s('ALIVIO', 'emocoes', 'Alívio', 'Relief', '😌', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'down', face: 'happy',
+      hsPt: 'Mão aberta descendo devagar do peito ao abdômen', hsEn: 'Open hand gliding slowly down chest'
+    }),
+    s('ESPERANCA', 'emocoes', 'Esperança', 'Hope', '🌈', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'push', face: 'happy',
+      hsPt: 'Mão tocando a testa cruzando dedos em positivo', hsEn: 'Hand from forehead crossing fingers in hope'
+    }),
+    s('GRATIDAO', 'emocoes', 'Gratidão', 'Gratitude', '🙏', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chin', motion: 'open', face: 'happy',
+      hsPt: 'Mãos saindo do queixo e peito abrindo à frente', hsEn: 'Hands from chin and chest opening forward'
+    }),
+    s('CARINHO', 'emocoes', 'Carinho', 'Affection', '🥰', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'arm', motion: 'slide', face: 'happy',
+      hsPt: 'Mão aberta acariciando suavemente a mão/braço', hsEn: 'Open hand caressing left arm gently'
+    }),
+    s('SOLIDAO', 'emocoes', 'Solidão', 'Loneliness', '🥀', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'circle', face: 'sad',
+      hsPt: 'Indicador solitário girando devagar diante do peito', hsEn: 'Lone index circling slowly before chest'
+    }),
+    s('TEDIO', 'emocoes', 'Tédio', 'Boredom', '🥱', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'cheek', motion: 'circle', face: 'sad',
+      hsPt: 'Mão apoiando a bochecha com giro lento', hsEn: 'Hand resting on cheek with slow turn'
+    }),
+    s('NOJO', 'emocoes', 'Nojo', 'Disgust', '🤢', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'push', face: 'negation',
+      hsPt: 'Mão em garra afastando do estômago para frente', hsEn: 'Claw hand pushing away from stomach'
+    }),
+    s('DECEPCAO', 'emocoes', 'Decepção', 'Disappointment', '😞', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'down', face: 'sad',
+      hsPt: 'Mão plana caindo sem energia diante do peito', hsEn: 'Flat hand dropping limply before chest'
+    }),
+    s('DESESPERO', 'emocoes', 'Desespero', 'Despair', '😱', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'face', motion: 'oscillate', face: 'surprise',
+      hsPt: 'Mãos perto da cabeça vibrando agitadas para fora', hsEn: 'Hands near head shaking outward in despair'
+    }),
+    s('EMPOLGADO', 'emocoes', 'Empolgado', 'Excited', '🎉', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chest', motion: 'up', face: 'happy',
+      hsPt: 'Dedos médios alternando toques subindo no peito', hsEn: 'Middle fingers tapping upward on chest'
+    }),
+    s('CURIOSO', 'emocoes', 'Curioso', 'Curious', '🧐', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'neck', motion: 'push', face: 'question',
+      hsPt: 'Mão em pinça puxando suavemente a garganta', hsEn: 'Pinching hand pulling gently at throat'
+    }),
+    s('CONFUSO', 'emocoes', 'Confuso', 'Confused', '😵‍💫', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'forehead', motion: 'circle', face: 'question',
+      hsPt: 'Mãos em garra girando contrárias diante da testa', hsEn: 'Claw hands circling opposite before forehead'
+    }),
+    s('ESTRESSADO', 'emocoes', 'Estressado', 'Stressed', '😫', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'forehead', motion: 'oscillate', face: 'negation',
+      hsPt: 'Mãos fechadas pressionando e vibrando têmporas', hsEn: 'Closed fists pressing temples with tension'
+    }),
+    s('COM_LICENCA', 'cumprimentos_reg', 'Com licença', 'Excuse me', '🙏', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'slide', face: 'happy',
+      hsPt: 'Dedos deslizando suavemente sobre a palma esquerda', hsEn: 'Fingertips sliding gently across left palm'
+    }),
+    s('DE_NADA', 'cumprimentos_reg', 'De nada', 'You\'re welcome', '😊', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chin', motion: 'push', face: 'happy',
+      hsPt: 'Mão saindo do queixo abrindo para frente', hsEn: 'Hand moving from chin opening forward'
+    }),
+    s('PRAZER_CONHECER', 'cumprimentos_reg', 'Prazer em conhecer', 'Nice to meet you', '🤝', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'circle', face: 'happy',
+      hsPt: 'Mão acariciando o peito em círculo suave', hsEn: 'Hand circling gently on chest warmly'
+    }),
+    s('ATE_AMANHA', 'cumprimentos_reg', 'Até amanhã', 'See you tomorrow', '👋', {
+      f: ['ext', 'curled', 'curled', 'curled', 'curled'], loc: 'forehead', motion: 'arc', face: 'happy',
+      hsPt: 'Polegar na têmpora girando o punho para frente', hsEn: 'Thumb at temple rotating forward'
+    }),
+    s('BOA_SORTE', 'cumprimentos_reg', 'Boa sorte', 'Good luck', '🍀', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chin', motion: 'up', face: 'happy',
+      hsPt: 'Mão em S no queixo abrindo em 5 para cima', hsEn: 'S-hand at chin opening wide upward'
+    }),
+    s('BOA_VIAGEM', 'cumprimentos_reg', 'Boa viagem', 'Have a good trip', '✈️', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'arc', face: 'happy',
+      hsPt: 'Mão em V desenhando arco suave para frente', hsEn: 'V-hand sweeping forward in smooth arc'
+    }),
+    s('BOM_APETITE', 'cumprimentos_reg', 'Bom apetite', 'Enjoy your meal', '🍽️', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chin', motion: 'push', face: 'happy',
+      hsPt: 'Mão em comer seguida de palma oferecendo à frente', hsEn: 'Eating gesture followed by offering palm'
+    }),
+    s('SE_CUIDA', 'cumprimentos_reg', 'Se cuida', 'Take care', '💚', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chest', motion: 'oscillate', face: 'happy',
+      hsPt: 'Punhos em K/V cruzados no peito balançando leve', hsEn: 'Crossed K/V hands rocking gently at chest'
+    }),
+    s('QUAL_SEU_SINAL', 'cumprimentos_reg', 'Qual seu sinal?', 'What is your sign?', '🤟', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'circle', face: 'question',
+      hsPt: 'Mão em S girando para frente apontando ao outro', hsEn: 'S-hand circling forward toward listener'
+    }),
+    s('NAO_SEI', 'cumprimentos_reg', 'Não sei', 'I don\'t know', '🤷', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'open', face: 'negation',
+      hsPt: 'Mão tocando a testa virando aberta para fora', hsEn: 'Hand touching forehead turning open outward'
+    }),
+    s('QUE_HORAS_SAO', 'cumprimentos_reg', 'Que horas são?', 'What time is it?', '⌚', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'arm', motion: 'tap', face: 'question',
+      hsPt: 'Indicador tocando o pulso esquerdo em pergunta', hsEn: 'Index tapping left wrist asking time'
+    }),
+    s('VAMOS', 'cumprimentos_reg', 'Vamos!', 'Let\'s go!', '🚀', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'push', face: 'happy',
+      hsPt: 'Palmas para cima chamando com energia à frente', hsEn: 'Upward palms beckoning energetically forward'
     })
   ];
 
