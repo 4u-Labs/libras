@@ -5800,6 +5800,246 @@
     s('FRONTEIRA', 'natureza_viagem', 'Fronteira', 'Border', '🛂', {
       f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'down',
       hsPt: 'Palmas paralelas descendo marcando linha divisória', hsEn: 'Parallel flat palms lowering along border line'
+    }),
+    s('TOSSE', 'saude', 'Tosse', 'Cough (symptom)', '😷', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'tap', face: 'negation',
+      hsPt: 'Mão fechada batendo leve no peito em tosse', hsEn: 'Closed fist tapping chest lightly coughing'
+    }),
+    s('RESFRIADO', 'saude', 'Resfriado', 'Common cold', '🤧', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'face', motion: 'down', face: 'negation',
+      hsPt: 'Dedos apertando suavemente a ponta do nariz', hsEn: 'Fingers pinching nose tip gently for cold'
+    }),
+    s('ASMA', 'saude', 'Asma', 'Asthma', '🫁', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'close', face: 'negation',
+      hsPt: 'Mãos apertando região dos pulmões no peito', hsEn: 'Hands pressing chest lungs struggling to breathe'
+    }),
+    s('PNEUMONIA', 'saude', 'Pneumonia', 'Pneumonia', '🩺', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chest', motion: 'oscillate', face: 'negation',
+      hsPt: 'Mão em P tocando ambos os lados dos pulmões', hsEn: 'P-hand tapping both sides of chest lungs'
+    }),
+    s('DENGUE', 'saude', 'Dengue', 'Dengue', '🦟', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'arm', motion: 'tap', face: 'surprise',
+      hsPt: 'Mão em pinça picando o braço como mosquito', hsEn: 'Pinching hand biting forearm like mosquito'
+    }),
+    s('CANCER_DOENCA', 'saude', 'Câncer', 'Cancer', '🎗️', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'close', face: 'sad',
+      hsPt: 'Mão em garra fechando sobre o dorso esquerdo', hsEn: 'Claw hand closing slowly over left hand'
+    }),
+    s('INFARTO', 'saude', 'Infarto', 'Heart attack', '💔', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'close', face: 'negation',
+      hsPt: 'Mão apertando o coração no peito com dor aguda', hsEn: 'Hand gripping heart at chest in sharp pain'
+    }),
+    s('AVC', 'saude', 'AVC / Derrame', 'Stroke', '🧠', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'down', face: 'sad',
+      hsPt: 'Mão tocando um lado da cabeça descendo pelo corpo', hsEn: 'Hand sliding down one side from head'
+    }),
+    s('DEPRESSAO', 'saude', 'Depressão', 'Depression', '😔', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'down', face: 'sad',
+      hsPt: 'Mãos espalmadas descendo pesadas pelo peito', hsEn: 'Flat palms lowering heavily down chest'
+    }),
+    s('ENJOO', 'saude', 'Enjoo / Náusea', 'Nausea', '🤢', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'circle', face: 'negation',
+      hsPt: 'Mão em garra girando lenta na altura do estômago', hsEn: 'Claw hand circling slowly over stomach'
+    }),
+    s('DIARREIA', 'saude', 'Diarreia', 'Diarrhea', '😣', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'down', face: 'negation',
+      hsPt: 'Mão na barriga seguida de queda rápida dos dedos', hsEn: 'Hand on belly followed by fingers dropping fast'
+    }),
+    s('FRATURA', 'saude', 'Fratura / Quebrado', 'Fracture', '🦴', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'arm', motion: 'open', face: 'negation',
+      hsPt: 'Mãos segurando antebraço quebrando em ângulo', hsEn: 'Hands breaking forearm angle in pain'
+    }),
+    s('DOR_BARRIGA', 'saude', 'Dor de barriga', 'Stomachache', '😣', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'oscillate', face: 'negation',
+      hsPt: 'Mão em garra pressionando e vibrando no abdômen', hsEn: 'Claw hand pressing and shaking at abdomen'
+    }),
+    s('DOR_GARGANTA', 'saude', 'Dor de garganta', 'Sore throat', '🤒', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'neck', motion: 'tap', face: 'negation',
+      hsPt: 'Mão apertando suavemente a frente do pescoço', hsEn: 'Hand gripping front of sore throat'
+    }),
+    s('DOR_OUVIDO', 'saude', 'Dor de ouvido', 'Earache', '👂', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'face', motion: 'oscillate', face: 'negation',
+      hsPt: 'Mão em garra vibrando perto da orelha afetada', hsEn: 'Claw hand vibrating near aching ear'
+    }),
+    s('DOR_DENTE', 'saude', 'Dor de dente', 'Toothache', '🦷', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'cheek', motion: 'oscillate', face: 'negation',
+      hsPt: 'Indicador vibrando perto do dente e bochecha', hsEn: 'Index vibrating near aching tooth and cheek'
+    }),
+    s('PRESSAO_BAIXA', 'saude', 'Pressão baixa', 'Low blood pressure', '🩺', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'arm', motion: 'down', face: 'sad',
+      hsPt: 'Mão no braço seguida de palma descendo fraca', hsEn: 'Hand on arm followed by palm dropping weakly'
+    }),
+    s('GRAVIDA', 'saude', 'Grávida', 'Pregnant', '🤰', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'arc', face: 'happy',
+      hsPt: 'Mãos acariciando em arco a barriga arredondada', hsEn: 'Hands cradling pregnant belly in gentle arc'
+    }),
+    s('CURATIVO', 'saude', 'Curativo / Band-aid', 'Bandage', '🩹', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'arm', motion: 'tap', face: 'happy',
+      hsPt: 'Dois dedos aplicando tira cruzada no braço', hsEn: 'Two fingers applying bandage strip on forearm'
+    }),
+    s('INJECAO', 'saude', 'Injeção / Seringa', 'Injection', '💉', {
+      f: ['ext', 'ext', 'ext', 'curled', 'curled'], loc: 'arm', motion: 'push', face: 'negation',
+      hsPt: 'Mão em seringa pressionando êmbolo perto do braço', hsEn: 'Hand pressing syringe plunger near upper arm'
+    }),
+    s('RECEITA_MEDICA', 'saude', 'Receita médica', 'Prescription', '📝', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'slide',
+      hsPt: 'Mão escrevendo rápido com carimbo médico', hsEn: 'Hand writing medical prescription on palm'
+    }),
+    s('ATESTADO', 'saude', 'Atestado', 'Medical certificate', '📄', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'down',
+      hsPt: 'Sinal de médico seguido de folha carimbada', hsEn: 'Doctor sign followed by stamped certificate'
+    }),
+    s('SUS', 'saude', 'SUS (Saúde Pública)', 'Public health (SUS)', '🏥', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'slide', face: 'happy',
+      hsPt: 'Mão realizando S-U-S claro diante do peito', hsEn: 'Hand signing S-U-S clearly before chest'
+    }),
+    s('PRONTO_SOCORRO', 'saude', 'Pronto-socorro', 'Emergency room', '🚨', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'push', face: 'surprise',
+      hsPt: 'Sinal de saúde combinado com gesto urgente', hsEn: 'Health cross combined with urgent gesture'
+    }),
+    s('RAIO_X', 'saude', 'Raio-X', 'X-ray', '🩻', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'up',
+      hsPt: 'Mãos cruzadas diante do peito como radiografia', hsEn: 'Hands crossed over chest like X-ray plate'
+    }),
+    s('ULTRASSOM', 'saude', 'Ultrassom', 'Ultrasound', '🩺', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'circle', face: 'happy',
+      hsPt: 'Mão deslizando em círculos suaves sobre o abdômen', hsEn: 'Hand gliding in gentle circles on abdomen'
+    }),
+    s('TERMOMETRO', 'saude', 'Termômetro', 'Thermometer', '🌡️', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'arm', motion: 'up',
+      hsPt: 'Indicador colocado sob a axila medindo febre', hsEn: 'Index placed under arm checking temperature'
+    }),
+    s('COMPRIMIDO', 'saude', 'Comprimido', 'Pill / Tablet', '💊', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'tap', face: 'happy',
+      hsPt: 'Pinça levando pílula pequena à boca', hsEn: 'Pinching fingers taking pill to mouth'
+    }),
+    s('XAROPE', 'saude', 'Xarope', 'Syrup', '🥄', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'arc', face: 'happy',
+      hsPt: 'Mão levando colher cheia até a boca', hsEn: 'Hand bringing spoonful of syrup to mouth'
+    }),
+    s('POMADA', 'saude', 'Pomada', 'Ointment', '🧴', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'arm', motion: 'circle', face: 'happy',
+      hsPt: 'Indicador espalhando creme em círculos no braço', hsEn: 'Index spreading cream circles on forearm'
+    }),
+    s('FISIOTERAPIA', 'saude', 'Fisioterapia', 'Physical therapy', '🦿', {
+      f: ['bent', 'bent', 'ext', 'ext', 'ext'], loc: 'arm', motion: 'arc', face: 'happy',
+      hsPt: 'Mão em F massageando e flexionando o braço', hsEn: 'F-hand massaging and flexing left arm'
+    }),
+    s('FONOAUDIOLOGO', 'saude', 'Fonoaudiólogo', 'Speech therapist', '🗣️', {
+      f: ['bent', 'bent', 'ext', 'ext', 'ext'], loc: 'chin', motion: 'oscillate', face: 'happy',
+      hsPt: 'Mão em F vibrando perto da boca em treino vocal', hsEn: 'F-hand vibrating near mouth for speech'
+    }),
+    s('NUTRICIONISTA', 'saude', 'Nutricionista', 'Nutritionist', '🥗', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'down', face: 'happy',
+      hsPt: 'Mão em N combinada com alimentação saudável', hsEn: 'N-hand combined with healthy nutrition'
+    }),
+    s('PSIQUIATRA', 'saude', 'Psiquiatra', 'Psychiatrist', '🧠', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'forehead', motion: 'tap',
+      hsPt: 'Mão em P batendo na têmpora com sinal médico', hsEn: 'P-hand tapping temple with doctor sign'
+    }),
+    s('PEDIATRA', 'saude', 'Pediatra', 'Pediatrician', '👶', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'down', face: 'happy',
+      hsPt: 'Sinal de médico combinado com criança', hsEn: 'Doctor sign combined with child height'
+    }),
+    s('OFTALMOLOGISTA', 'saude', 'Oftalmologista', 'Ophthalmologist', '👁️', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'face', motion: 'tap',
+      hsPt: 'Indicador apontando olhos com sinal de médico', hsEn: 'Index pointing to eyes with doctor sign'
+    }),
+    s('CEGO', 'inclusao_direitos', 'Cego / Deficiência visual', 'Blind', '🦯', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'face', motion: 'down',
+      hsPt: 'Indicador e médio dobrados descendo nos olhos', hsEn: 'Bent index and middle lowering before eyes'
+    }),
+    s('BAIXA_VISAO', 'inclusao_direitos', 'Baixa visão', 'Low vision', '👓', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'face', motion: 'close',
+      hsPt: 'Mão em concha aproximando-se perto dos olhos', hsEn: 'Cupped hand moving close near eyes'
+    }),
+    s('BRAILLE', 'inclusao_direitos', 'Braille', 'Braille', '⠃', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'slide', face: 'happy',
+      hsPt: 'Pontas dos dedos lendo pontos em relevo na palma', hsEn: 'Fingertips reading raised Braille dots on palm'
+    }),
+    s('AUDIODESCRICAO', 'inclusao_direitos', 'Audiodescrição', 'Audio description', '🎧', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'face', motion: 'open', face: 'happy',
+      hsPt: 'Mão na orelha combinada com mãos descrevendo cena', hsEn: 'Hand at ear combined with hands describing scene'
+    }),
+    s('CAO_GUIA', 'inclusao_direitos', 'Cão-guia', 'Guide dog', '🦮', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'push', face: 'happy',
+      hsPt: 'Sinal de cachorro seguido de mão segurando arreio', hsEn: 'Dog sign followed by hand holding harness'
+    }),
+    s('PISO_TATIL', 'inclusao_direitos', 'Piso tátil', 'Tactile paving', '🟨', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'slide',
+      hsPt: 'Dois dedos caminhando sobre relevos na palma', hsEn: 'Two fingers walking over tactile dots on palm'
+    }),
+    s('AUTISMO', 'inclusao_direitos', 'Autismo (TEA)', 'Autism', '♾️', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'arc', face: 'happy',
+      hsPt: 'Mão em A recolhendo suave em respeito ao TEA', hsEn: 'A-hand curving gently at chest for autism'
+    }),
+    s('SINDROME_DOWN', 'inclusao_direitos', 'Síndrome de Down', 'Down syndrome', '💛', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'face', motion: 'up', face: 'happy',
+      hsPt: 'Indicadores tocando cantos dos olhos para cima', hsEn: 'Index fingers touching outer eye corners'
+    }),
+    s('SURDOCEGO', 'inclusao_direitos', 'Surdocego', 'Deafblind', '🤝', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'face', motion: 'down',
+      hsPt: 'Sinal de surdo combinado com sinal de cego', hsEn: 'Deaf sign combined with blind sign'
+    }),
+    s('TDAH', 'inclusao_direitos', 'TDAH', 'ADHD', '⚡', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'forehead', motion: 'oscillate', face: 'happy',
+      hsPt: 'Indicadores alternando atenção rápida na cabeça', hsEn: 'Index fingers darting attention around head'
+    }),
+    s('DEFICIENCIA_FISICA', 'inclusao_direitos', 'Deficiência física', 'Physical disability', '♿', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'arc',
+      hsPt: 'Sinal de deficiência combinado com cadeira/apoio', hsEn: 'Disability D-sign with mobility gesture'
+    }),
+    s('DEFICIENCIA_INTELECTUAL', 'inclusao_direitos', 'Deficiência intelectual', 'Intellectual disability', '💙', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'forehead', motion: 'tap',
+      hsPt: 'Mão em D tocando a têmpora com respeito', hsEn: 'D-hand tapping temple respectfully'
+    }),
+    s('APARELHO_AUDITIVO', 'inclusao_direitos', 'Aparelho auditivo', 'Hearing aid', '🦻', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'face', motion: 'arc', face: 'happy',
+      hsPt: 'Indicador contornando por trás da orelha', hsEn: 'Index tracing hearing aid curve behind ear'
+    }),
+    s('IMPLANTE_COCLEAR', 'inclusao_direitos', 'Implante coclear', 'Cochlear implant', '🦻', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'face', motion: 'tap', face: 'happy',
+      hsPt: 'Pinça encaixando disco redondo atrás da orelha', hsEn: 'Pinch placing round coil behind ear'
+    }),
+    s('LEGENDA', 'inclusao_direitos', 'Legenda (CC)', 'Subtitles / Captions', '💬', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'slide',
+      hsPt: 'Indicadores deslizando em linha de legenda abaixo', hsEn: 'Index fingers sliding horizontally like captions'
+    }),
+    s('BILINGUISMO', 'inclusao_direitos', 'Bilinguismo', 'Bilingualism', '🤟', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chest', motion: 'push', face: 'happy',
+      hsPt: 'Duas mãos em V indicando duas línguas paralelas', hsEn: 'Both V-hands showing two parallel languages'
+    }),
+    s('INES', 'inclusao_direitos', 'INES', 'INES (National Institute)', '🏛️', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'slide', face: 'happy',
+      hsPt: 'Sinal institucional histórico do INES no peito', hsEn: 'Historical institutional INES sign at chest'
+    }),
+    s('GUIA_INTERPRETE', 'inclusao_direitos', 'Guia-intérprete', 'Deafblind interpreter', '🤲', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'arc', face: 'happy',
+      hsPt: 'Mãos sinalizando diretamente na palma (Libras tátil)', hsEn: 'Hands signing directly onto open left palm'
+    }),
+    s('RAMPA', 'inclusao_direitos', 'Rampa', 'Ramp', '♿', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'up', face: 'happy',
+      hsPt: 'Mão plana subindo em plano inclinado suave', hsEn: 'Flat hand rising up smooth ramp incline'
+    }),
+    s('ELEVADOR', 'inclusao_direitos', 'Elevador', 'Elevator', '🛗', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'up', face: 'happy',
+      hsPt: 'Mão em E subindo e descendo verticalmente', hsEn: 'E-hand moving vertically up and down'
+    }),
+    s('PRIORIDADE', 'inclusao_direitos', 'Prioridade / Preferencial', 'Priority', '⭐', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chest', motion: 'push',
+      hsPt: 'Mão em P avançando diretamente à frente', hsEn: 'P-hand advancing directly to the front'
+    }),
+    s('PRECONCEITO', 'inclusao_direitos', 'Preconceito', 'Prejudice', '🚫', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'face', motion: 'open', face: 'negation',
+      hsPt: 'Mãos fechadas bloqueando a visão em julgamento', hsEn: 'Closed fists blocking eyes for prejudice'
+    }),
+    s('EMPATIA', 'inclusao_direitos', 'Empatia', 'Empathy', '💗', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'arc', face: 'happy',
+      hsPt: 'Mãos abertas saindo do coração em arco acolhedor', hsEn: 'Open hands sweeping warmly from heart'
+    }),
+    s('IGUALDADE', 'inclusao_direitos', 'Igualdade', 'Equality', '⚖️', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'close', face: 'happy',
+      hsPt: 'Indicadores paralelos alinhados na mesma altura', hsEn: 'Parallel index fingers aligned at equal level'
     })
   ];
 

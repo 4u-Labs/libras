@@ -4930,5 +4930,245 @@
   "FRONTEIRA": {
     "file": "FRONTEIRA.webp",
     "bytes": 30728
+  },
+  "TOSSE": {
+    "file": "TOSSE.webp",
+    "bytes": 31100
+  },
+  "RESFRIADO": {
+    "file": "RESFRIADO.webp",
+    "bytes": 27586
+  },
+  "ASMA": {
+    "file": "ASMA.webp",
+    "bytes": 34372
+  },
+  "PNEUMONIA": {
+    "file": "PNEUMONIA.webp",
+    "bytes": 31024
+  },
+  "DENGUE": {
+    "file": "DENGUE.webp",
+    "bytes": 31396
+  },
+  "CANCER_DOENCA": {
+    "file": "CANCER_DOENCA.webp",
+    "bytes": 32320
+  },
+  "INFARTO": {
+    "file": "INFARTO.webp",
+    "bytes": 32158
+  },
+  "AVC": {
+    "file": "AVC.webp",
+    "bytes": 28420
+  },
+  "DEPRESSAO": {
+    "file": "DEPRESSAO.webp",
+    "bytes": 30698
+  },
+  "ENJOO": {
+    "file": "ENJOO.webp",
+    "bytes": 29918
+  },
+  "DIARREIA": {
+    "file": "DIARREIA.webp",
+    "bytes": 29756
+  },
+  "FRATURA": {
+    "file": "FRATURA.webp",
+    "bytes": 31012
+  },
+  "DOR_BARRIGA": {
+    "file": "DOR_BARRIGA.webp",
+    "bytes": 30180
+  },
+  "DOR_GARGANTA": {
+    "file": "DOR_GARGANTA.webp",
+    "bytes": 27318
+  },
+  "DOR_OUVIDO": {
+    "file": "DOR_OUVIDO.webp",
+    "bytes": 27932
+  },
+  "DOR_DENTE": {
+    "file": "DOR_DENTE.webp",
+    "bytes": 27658
+  },
+  "PRESSAO_BAIXA": {
+    "file": "PRESSAO_BAIXA.webp",
+    "bytes": 28952
+  },
+  "GRAVIDA": {
+    "file": "GRAVIDA.webp",
+    "bytes": 29440
+  },
+  "CURATIVO": {
+    "file": "CURATIVO.webp",
+    "bytes": 32028
+  },
+  "INJECAO": {
+    "file": "INJECAO.webp",
+    "bytes": 29758
+  },
+  "RECEITA_MEDICA": {
+    "file": "RECEITA_MEDICA.webp",
+    "bytes": 31198
+  },
+  "ATESTADO": {
+    "file": "ATESTADO.webp",
+    "bytes": 30640
+  },
+  "SUS": {
+    "file": "SUS.webp",
+    "bytes": 29494
+  },
+  "PRONTO_SOCORRO": {
+    "file": "PRONTO_SOCORRO.webp",
+    "bytes": 35408
+  },
+  "RAIO_X": {
+    "file": "RAIO_X.webp",
+    "bytes": 30732
+  },
+  "ULTRASSOM": {
+    "file": "ULTRASSOM.webp",
+    "bytes": 30412
+  },
+  "TERMOMETRO": {
+    "file": "TERMOMETRO.webp",
+    "bytes": 33414
+  },
+  "COMPRIMIDO": {
+    "file": "COMPRIMIDO.webp",
+    "bytes": 28864
+  },
+  "XAROPE": {
+    "file": "XAROPE.webp",
+    "bytes": 27752
+  },
+  "POMADA": {
+    "file": "POMADA.webp",
+    "bytes": 31958
+  },
+  "FISIOTERAPIA": {
+    "file": "FISIOTERAPIA.webp",
+    "bytes": 33072
+  },
+  "FONOAUDIOLOGO": {
+    "file": "FONOAUDIOLOGO.webp",
+    "bytes": 29050
+  },
+  "NUTRICIONISTA": {
+    "file": "NUTRICIONISTA.webp",
+    "bytes": 31454
+  },
+  "PSIQUIATRA": {
+    "file": "PSIQUIATRA.webp",
+    "bytes": 28462
+  },
+  "PEDIATRA": {
+    "file": "PEDIATRA.webp",
+    "bytes": 31990
+  },
+  "OFTALMOLOGISTA": {
+    "file": "OFTALMOLOGISTA.webp",
+    "bytes": 32948
+  },
+  "CEGO": {
+    "file": "CEGO.webp",
+    "bytes": 30642
+  },
+  "BAIXA_VISAO": {
+    "file": "BAIXA_VISAO.webp",
+    "bytes": 29962
+  },
+  "BRAILLE": {
+    "file": "BRAILLE.webp",
+    "bytes": 33240
+  },
+  "AUDIODESCRICAO": {
+    "file": "AUDIODESCRICAO.webp",
+    "bytes": 32782
+  },
+  "CAO_GUIA": {
+    "file": "CAO_GUIA.webp",
+    "bytes": 30210
+  },
+  "PISO_TATIL": {
+    "file": "PISO_TATIL.webp",
+    "bytes": 32586
+  },
+  "AUTISMO": {
+    "file": "AUTISMO.webp",
+    "bytes": 32336
+  },
+  "SINDROME_DOWN": {
+    "file": "SINDROME_DOWN.webp",
+    "bytes": 30956
+  },
+  "SURDOCEGO": {
+    "file": "SURDOCEGO.webp",
+    "bytes": 31228
+  },
+  "TDAH": {
+    "file": "TDAH.webp",
+    "bytes": 33686
+  },
+  "DEFICIENCIA_FISICA": {
+    "file": "DEFICIENCIA_FISICA.webp",
+    "bytes": 29932
+  },
+  "DEFICIENCIA_INTELECTUAL": {
+    "file": "DEFICIENCIA_INTELECTUAL.webp",
+    "bytes": 30930
+  },
+  "APARELHO_AUDITIVO": {
+    "file": "APARELHO_AUDITIVO.webp",
+    "bytes": 30288
+  },
+  "IMPLANTE_COCLEAR": {
+    "file": "IMPLANTE_COCLEAR.webp",
+    "bytes": 31020
+  },
+  "LEGENDA": {
+    "file": "LEGENDA.webp",
+    "bytes": 32122
+  },
+  "BILINGUISMO": {
+    "file": "BILINGUISMO.webp",
+    "bytes": 33050
+  },
+  "INES": {
+    "file": "INES.webp",
+    "bytes": 28702
+  },
+  "GUIA_INTERPRETE": {
+    "file": "GUIA_INTERPRETE.webp",
+    "bytes": 33234
+  },
+  "RAMPA": {
+    "file": "RAMPA.webp",
+    "bytes": 31254
+  },
+  "ELEVADOR": {
+    "file": "ELEVADOR.webp",
+    "bytes": 30302
+  },
+  "PRIORIDADE": {
+    "file": "PRIORIDADE.webp",
+    "bytes": 28296
+  },
+  "PRECONCEITO": {
+    "file": "PRECONCEITO.webp",
+    "bytes": 27462
+  },
+  "EMPATIA": {
+    "file": "EMPATIA.webp",
+    "bytes": 31516
+  },
+  "IGUALDADE": {
+    "file": "IGUALDADE.webp",
+    "bytes": 31630
   }
 }
