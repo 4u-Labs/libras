@@ -3826,5 +3826,389 @@
   "VAMOS": {
     "file": "VAMOS.webp",
     "bytes": 31414
+  },
+  "ROSTO": {
+    "file": "ROSTO.webp",
+    "bytes": 34460
+  },
+  "TESTA": {
+    "file": "TESTA.webp",
+    "bytes": 30280
+  },
+  "SOBRANCELHA": {
+    "file": "SOBRANCELHA.webp",
+    "bytes": 31556
+  },
+  "BOCHECHA": {
+    "file": "BOCHECHA.webp",
+    "bytes": 30796
+  },
+  "QUEIXO": {
+    "file": "QUEIXO.webp",
+    "bytes": 29150
+  },
+  "LABIOS": {
+    "file": "LABIOS.webp",
+    "bytes": 30356
+  },
+  "LINGUA": {
+    "file": "LINGUA.webp",
+    "bytes": 27838
+  },
+  "GARGANTA": {
+    "file": "GARGANTA.webp",
+    "bytes": 28946
+  },
+  "BARBA": {
+    "file": "BARBA.webp",
+    "bytes": 28658
+  },
+  "BIGODE": {
+    "file": "BIGODE.webp",
+    "bytes": 28434
+  },
+  "LAGRIMA": {
+    "file": "LAGRIMA.webp",
+    "bytes": 26696
+  },
+  "PELE_CORPO": {
+    "file": "PELE_CORPO.webp",
+    "bytes": 32072
+  },
+  "PEITO": {
+    "file": "PEITO.webp",
+    "bytes": 30902
+  },
+  "CINTURA": {
+    "file": "CINTURA.webp",
+    "bytes": 29458
+  },
+  "QUADRIL": {
+    "file": "QUADRIL.webp",
+    "bytes": 28986
+  },
+  "COTOVELO": {
+    "file": "COTOVELO.webp",
+    "bytes": 30668
+  },
+  "PULSO": {
+    "file": "PULSO.webp",
+    "bytes": 30618
+  },
+  "UNHA": {
+    "file": "UNHA.webp",
+    "bytes": 32992
+  },
+  "COXA": {
+    "file": "COXA.webp",
+    "bytes": 25594
+  },
+  "TORNOZELO": {
+    "file": "TORNOZELO.webp",
+    "bytes": 31804
+  },
+  "CALCANHAR": {
+    "file": "CALCANHAR.webp",
+    "bytes": 32108
+  },
+  "OSSO": {
+    "file": "OSSO.webp",
+    "bytes": 29606
+  },
+  "MUSCULO": {
+    "file": "MUSCULO.webp",
+    "bytes": 31216
+  },
+  "COLUNA": {
+    "file": "COLUNA.webp",
+    "bytes": 25712
+  },
+  "CEREBRO": {
+    "file": "CEREBRO.webp",
+    "bytes": 32460
+  },
+  "PULMAO": {
+    "file": "PULMAO.webp",
+    "bytes": 32272
+  },
+  "ESTOMAGO": {
+    "file": "ESTOMAGO.webp",
+    "bytes": 29968
+  },
+  "FIGADO": {
+    "file": "FIGADO.webp",
+    "bytes": 28550
+  },
+  "RIM": {
+    "file": "RIM.webp",
+    "bytes": 28294
+  },
+  "CILIOS": {
+    "file": "CILIOS.webp",
+    "bytes": 28300
+  },
+  "MARIDO": {
+    "file": "MARIDO.webp",
+    "bytes": 31914
+  },
+  "ESPOSA": {
+    "file": "ESPOSA.webp",
+    "bytes": 31836
+  },
+  "NAMORADO": {
+    "file": "NAMORADO.webp",
+    "bytes": 33046
+  },
+  "NOIVO": {
+    "file": "NOIVO.webp",
+    "bytes": 31966
+  },
+  "SOGRO": {
+    "file": "SOGRO.webp",
+    "bytes": 32008
+  },
+  "CUNHADO": {
+    "file": "CUNHADO.webp",
+    "bytes": 29248
+  },
+  "GENRO": {
+    "file": "GENRO.webp",
+    "bytes": 30778
+  },
+  "NORA": {
+    "file": "NORA.webp",
+    "bytes": 29962
+  },
+  "PADRASTO": {
+    "file": "PADRASTO.webp",
+    "bytes": 29716
+  },
+  "MADRASTA": {
+    "file": "MADRASTA.webp",
+    "bytes": 30448
+  },
+  "PADRINHO": {
+    "file": "PADRINHO.webp",
+    "bytes": 29218
+  },
+  "MADRINHA": {
+    "file": "MADRINHA.webp",
+    "bytes": 30382
+  },
+  "BEBE": {
+    "file": "BEBE.webp",
+    "bytes": 30560
+  },
+  "CRIANCA": {
+    "file": "CRIANCA.webp",
+    "bytes": 27716
+  },
+  "ADOLESCENTE": {
+    "file": "ADOLESCENTE.webp",
+    "bytes": 29252
+  },
+  "ADULTO": {
+    "file": "ADULTO.webp",
+    "bytes": 26990
+  },
+  "GEMEOS": {
+    "file": "GEMEOS.webp",
+    "bytes": 29586
+  },
+  "ADOCAO": {
+    "file": "ADOCAO.webp",
+    "bytes": 32584
+  },
+  "CAMISA": {
+    "file": "CAMISA.webp",
+    "bytes": 29006
+  },
+  "BLUSA": {
+    "file": "BLUSA.webp",
+    "bytes": 29518
+  },
+  "VESTIDO": {
+    "file": "VESTIDO.webp",
+    "bytes": 29160
+  },
+  "SAIA": {
+    "file": "SAIA.webp",
+    "bytes": 26962
+  },
+  "SHORTS": {
+    "file": "SHORTS.webp",
+    "bytes": 24676
+  },
+  "CASACO": {
+    "file": "CASACO.webp",
+    "bytes": 28284
+  },
+  "MOLETOM": {
+    "file": "MOLETOM.webp",
+    "bytes": 32224
+  },
+  "TERNO": {
+    "file": "TERNO.webp",
+    "bytes": 31400
+  },
+  "GRAVATA": {
+    "file": "GRAVATA.webp",
+    "bytes": 28414
+  },
+  "PIJAMA": {
+    "file": "PIJAMA.webp",
+    "bytes": 27786
+  },
+  "MEIA": {
+    "file": "MEIA.webp",
+    "bytes": 27486
+  },
+  "CUECA": {
+    "file": "CUECA.webp",
+    "bytes": 27076
+  },
+  "TENIS_CALCADO": {
+    "file": "TENIS_CALCADO.webp",
+    "bytes": 33770
+  },
+  "BOTA": {
+    "file": "BOTA.webp",
+    "bytes": 29210
+  },
+  "SANDALIA": {
+    "file": "SANDALIA.webp",
+    "bytes": 30810
+  },
+  "CHINELO": {
+    "file": "CHINELO.webp",
+    "bytes": 30772
+  },
+  "SALTO_ALTO": {
+    "file": "SALTO_ALTO.webp",
+    "bytes": 31388
+  },
+  "UNIFORME": {
+    "file": "UNIFORME.webp",
+    "bytes": 30322
+  },
+  "BONE": {
+    "file": "BONE.webp",
+    "bytes": 27572
+  },
+  "CHAPEU": {
+    "file": "CHAPEU.webp",
+    "bytes": 27216
+  },
+  "TOUCA": {
+    "file": "TOUCA.webp",
+    "bytes": 26748
+  },
+  "CACHECOL": {
+    "file": "CACHECOL.webp",
+    "bytes": 28840
+  },
+  "LUVA": {
+    "file": "LUVA.webp",
+    "bytes": 32724
+  },
+  "CINTO": {
+    "file": "CINTO.webp",
+    "bytes": 27970
+  },
+  "ANEL": {
+    "file": "ANEL.webp",
+    "bytes": 32542
+  },
+  "ALIANCA": {
+    "file": "ALIANCA.webp",
+    "bytes": 31886
+  },
+  "BRINCO": {
+    "file": "BRINCO.webp",
+    "bytes": 28794
+  },
+  "COLAR": {
+    "file": "COLAR.webp",
+    "bytes": 30872
+  },
+  "PULSEIRA": {
+    "file": "PULSEIRA.webp",
+    "bytes": 34280
+  },
+  "OCULOS_SOL": {
+    "file": "OCULOS_SOL.webp",
+    "bytes": 31440
+  },
+  "COR": {
+    "file": "COR.webp",
+    "bytes": 29084
+  },
+  "PRATEADO": {
+    "file": "PRATEADO.webp",
+    "bytes": 28040
+  },
+  "BEGE": {
+    "file": "BEGE.webp",
+    "bytes": 31506
+  },
+  "LILAS": {
+    "file": "LILAS.webp",
+    "bytes": 31514
+  },
+  "COLORIDO": {
+    "file": "COLORIDO.webp",
+    "bytes": 32766
+  },
+  "CALENDARIO": {
+    "file": "CALENDARIO.webp",
+    "bytes": 31170
+  },
+  "ONZE": {
+    "file": "ONZE.webp",
+    "bytes": 29980
+  },
+  "DOZE": {
+    "file": "DOZE.webp",
+    "bytes": 29296
+  },
+  "TRINTA": {
+    "file": "TRINTA.webp",
+    "bytes": 29110
+  },
+  "CINQUENTA": {
+    "file": "CINQUENTA.webp",
+    "bytes": 27912
+  },
+  "MILHAO": {
+    "file": "MILHAO.webp",
+    "bytes": 31792
+  },
+  "PORCENTAGEM": {
+    "file": "PORCENTAGEM.webp",
+    "bytes": 29740
+  },
+  "SEGUNDO_ORDINAL": {
+    "file": "SEGUNDO_ORDINAL.webp",
+    "bytes": 30666
+  },
+  "TERCEIRO_ORDINAL": {
+    "file": "TERCEIRO_ORDINAL.webp",
+    "bytes": 30766
+  },
+  "PAR_NUM": {
+    "file": "PAR_NUM.webp",
+    "bytes": 33544
+  },
+  "IMPAR_NUM": {
+    "file": "IMPAR_NUM.webp",
+    "bytes": 30956
+  },
+  "FIM_DE_SEMANA": {
+    "file": "FIM_DE_SEMANA.webp",
+    "bytes": 31744
+  },
+  "MADRUGADA": {
+    "file": "MADRUGADA.webp",
+    "bytes": 29900
   }
 }

@@ -82,7 +82,7 @@ $v = max(
       <div id="trails-showcase" class="trails-showcase">
         <div class="trails-header">
           <div class="trails-heading">
-            <span class="trails-pill" data-i18n="trails_badge">✨ 55 Categorias • 957 Sinais</span>
+            <span class="trails-pill" data-i18n="trails_badge">✨ 55 Categorias • 1.053 Sinais</span>
             <span class="trails-hint" data-i18n="trails_hint">Escolha um tema e explore Libras com a Bia</span>
           </div>
           <div class="trails-controls">
@@ -291,7 +291,7 @@ $v = max(
     <section id="panel-dict" class="tab-panel" hidden>
       <div class="card">
         <div class="dict-head">
-          <h2 data-i18n="dict_title">📖 Dicionário Visual (957 Sinais)</h2>
+          <h2 data-i18n="dict_title">📖 Dicionário Visual (1.053 Sinais)</h2>
           <div class="dict-actions">
             <button type="button" id="btn-print-alphabet" class="mini-btn">🖨️ <span data-i18n="print_alpha">Pôster A4 Alfabeto</span></button>
             <select id="dict-trail-filter" aria-label="Filtrar por categoria"></select>

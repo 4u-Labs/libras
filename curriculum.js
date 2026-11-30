@@ -4696,6 +4696,390 @@
     s('VAMOS', 'cumprimentos_reg', 'Vamos!', 'Let\'s go!', '🚀', {
       f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'push', face: 'happy',
       hsPt: 'Palmas para cima chamando com energia à frente', hsEn: 'Upward palms beckoning energetically forward'
+    }),
+    s('ROSTO', 'corpo_roupas', 'Rosto', 'Face', '😊', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'face', motion: 'circle',
+      hsPt: 'Indicador desenhando círculo ao redor da face', hsEn: 'Index finger tracing circle around face'
+    }),
+    s('TESTA', 'corpo_roupas', 'Testa', 'Forehead', '🧠', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'slide',
+      hsPt: 'Dedos deslizando horizontalmente sobre a testa', hsEn: 'Fingers sliding horizontally across forehead'
+    }),
+    s('SOBRANCELHA', 'corpo_roupas', 'Sobrancelha', 'Eyebrow', '🤨', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'face', motion: 'arc',
+      hsPt: 'Indicador contornando o arco da sobrancelha', hsEn: 'Index tracing arc of eyebrow'
+    }),
+    s('BOCHECHA', 'corpo_roupas', 'Bochecha', 'Cheek', '😊', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'cheek', motion: 'tap', face: 'happy',
+      hsPt: 'Ponta do indicador tocando e girando na bochecha', hsEn: 'Index tip tapping and circling gently on cheek'
+    }),
+    s('QUEIXO', 'corpo_roupas', 'Queixo', 'Chin', '🧑', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'tap',
+      hsPt: 'Indicador tocando firmemente a ponta do queixo', hsEn: 'Index finger tapping tip of chin'
+    }),
+    s('LABIOS', 'corpo_roupas', 'Lábios', 'Lips', '👄', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'circle',
+      hsPt: 'Indicador contornando suavemente os lábios', hsEn: 'Index tracing outline of lips gently'
+    }),
+    s('LINGUA', 'corpo_roupas', 'Língua', 'Tongue', '👅', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'tap',
+      hsPt: 'Indicador apontando para a ponta da língua', hsEn: 'Index pointing to tip of tongue'
+    }),
+    s('GARGANTA', 'corpo_roupas', 'Garganta', 'Throat', '🗣️', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'neck', motion: 'down',
+      hsPt: 'Mão em C envolvendo suavemente a frente do pescoço', hsEn: 'C-hand cradling front of throat gently'
+    }),
+    s('BARBA', 'corpo_roupas', 'Barba', 'Beard', '🧔', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chin', motion: 'down',
+      hsPt: 'Mão em concha descendo do queixo desenhando barba', hsEn: 'Cupped hand lowering from chin tracing beard'
+    }),
+    s('BIGODE', 'corpo_roupas', 'Bigode', 'Mustache', '👨', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'face', motion: 'open', face: 'happy',
+      hsPt: 'Indicadores deslizando acima do lábio para os lados', hsEn: 'Index fingers gliding outward above upper lip'
+    }),
+    s('LAGRIMA', 'corpo_roupas', 'Lágrima', 'Tear', '💧', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'face', motion: 'down', face: 'sad',
+      hsPt: 'Indicador traçando gota descendo abaixo do olho', hsEn: 'Index tracing teardrop descending under eye'
+    }),
+    s('PELE_CORPO', 'corpo_roupas', 'Pele (corpo)', 'Skin', '🖐️', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'tap',
+      hsPt: 'Dedos beliscando suavemente a pele da mão esquerda', hsEn: 'Fingers pinching skin lightly on back of hand'
+    }),
+    s('PEITO', 'corpo_roupas', 'Peito', 'Chest', '🫀', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'tap',
+      hsPt: 'Mão aberta tocando firmemente o centro do tórax', hsEn: 'Open hand tapping center of chest'
+    }),
+    s('CINTURA', 'corpo_roupas', 'Cintura', 'Waist', '🧍', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'slide',
+      hsPt: 'Mãos em C marcando as laterais da cintura', hsEn: 'C-hands outlining both sides of waist'
+    }),
+    s('QUADRIL', 'corpo_roupas', 'Quadril', 'Hip', '💃', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'tap',
+      hsPt: 'Mãos abertas apoiando nas laterais do quadril', hsEn: 'Open hands resting on sides of hips'
+    }),
+    s('COTOVELO', 'corpo_roupas', 'Cotovelo', 'Elbow', '💪', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'arm', motion: 'tap',
+      hsPt: 'Mão direita apontando ou segurando o cotovelo', hsEn: 'Right hand pointing to left elbow'
+    }),
+    s('PULSO', 'corpo_roupas', 'Pulso / Punho', 'Wrist', '⌚', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'arm', motion: 'circle',
+      hsPt: 'Dedos envolvendo o punho esquerdo em círculo', hsEn: 'Fingers wrapping around left wrist'
+    }),
+    s('UNHA', 'corpo_roupas', 'Unha', 'Nail', '💅', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'tap',
+      hsPt: 'Indicador tocando a unha do polegar esquerdo', hsEn: 'Index tapping thumbnail on left hand'
+    }),
+    s('COXA', 'corpo_roupas', 'Coxa', 'Thigh', '🦵', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'slide',
+      hsPt: 'Mão aberta deslizando na parte superior da perna', hsEn: 'Open hand sliding along upper thigh'
+    }),
+    s('TORNOZELO', 'corpo_roupas', 'Tornozelo', 'Ankle', '🦶', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'arm', motion: 'circle',
+      hsPt: 'Mão em C circulando articulação do tornozelo', hsEn: 'C-hand circling ankle joint'
+    }),
+    s('CALCANHAR', 'corpo_roupas', 'Calcanhar', 'Heel', '🦶', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'tap', face: 'happy',
+      hsPt: 'Mão direita tocando a base traseira em pé', hsEn: 'Right hand touching heel of foot-shaped hand'
+    }),
+    s('OSSO', 'corpo_roupas', 'Osso', 'Bone', '🦴', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'arm', motion: 'tap',
+      hsPt: 'Dedos dobrados batendo de leve no antebraço', hsEn: 'Bent fingers tapping firmly on forearm'
+    }),
+    s('MUSCULO', 'corpo_roupas', 'Músculo', 'Muscle', '💪', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'arm', motion: 'tap', face: 'happy',
+      hsPt: 'Braço flexionado com mão apertando o bíceps', hsEn: 'Arm flexed while hand squeezes biceps'
+    }),
+    s('COLUNA', 'corpo_roupas', 'Coluna', 'Spine', '🦴', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'down',
+      hsPt: 'Indicador traçando linha vertical da coluna', hsEn: 'Index tracing straight vertical spine line'
+    }),
+    s('CEREBRO', 'corpo_roupas', 'Cérebro', 'Brain', '🧠', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'forehead', motion: 'tap',
+      hsPt: 'Mãos em garra sobre a cabeça pulsando suaves', hsEn: 'Claw hands pulsing gently over top of head'
+    }),
+    s('PULMAO', 'corpo_roupas', 'Pulmão', 'Lung', '🫁', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'open', face: 'happy',
+      hsPt: 'Mãos abertas nos dois lados do peito expandindo', hsEn: 'Open hands expanding on both sides of chest'
+    }),
+    s('ESTOMAGO', 'corpo_roupas', 'Estômago', 'Stomach', '🩺', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'circle',
+      hsPt: 'Mão em C circulando na boca do estômago', hsEn: 'C-hand circling gently over stomach'
+    }),
+    s('FIGADO', 'corpo_roupas', 'Fígado', 'Liver', '🩺', {
+      f: ['bent', 'bent', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'tap',
+      hsPt: 'Mão em F apoiada no lado direito das costelas', hsEn: 'F-hand resting on right side below ribs'
+    }),
+    s('RIM', 'corpo_roupas', 'Rim', 'Kidney', '🩺', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chest', motion: 'tap',
+      hsPt: 'Mãos em R marcando os dois lados lombares', hsEn: 'R-hands marking both sides of lower back'
+    }),
+    s('CILIOS', 'corpo_roupas', 'Cílios', 'Eyelashes', '👁️', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'face', motion: 'arc', face: 'happy',
+      hsPt: 'Pontas dos dedos curvando para cima perto dos olhos', hsEn: 'Fingertips curving upward near eyelids'
+    }),
+    s('MARIDO', 'familia', 'Marido / Esposo', 'Husband', '🤵', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chin', motion: 'close', face: 'happy',
+      hsPt: 'Sinal de homem seguido de mãos entrelaçadas', hsEn: 'Man sign followed by clasping hands in marriage'
+    }),
+    s('ESPOSA', 'familia', 'Esposa', 'Wife', '👰', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'cheek', motion: 'close', face: 'happy',
+      hsPt: 'Sinal de mulher seguido de mãos entrelaçadas', hsEn: 'Woman sign followed by clasping hands in marriage'
+    }),
+    s('NAMORADO', 'familia', 'Namorado(a)', 'Boyfriend / Girlfriend', '💑', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'tap', face: 'happy',
+      hsPt: 'Dedos médios e polegares tocando-se diante do peito', hsEn: 'Middle fingers and thumbs tapping before chest'
+    }),
+    s('NOIVO', 'familia', 'Noivo(a)', 'Fiancé(e)', '💍', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'slide', face: 'happy',
+      hsPt: 'Mão em N deslizando sobre o dedo da aliança', hsEn: 'N-hand sliding onto ring finger'
+    }),
+    s('SOGRO', 'familia', 'Sogro(a)', 'Father/Mother-in-law', '👪', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'face', motion: 'down', face: 'happy',
+      hsPt: 'Sinal de pai/mãe combinado com mão em S', hsEn: 'Parent sign combined with S-hand'
+    }),
+    s('CUNHADO', 'familia', 'Cunhado(a)', 'Brother/Sister-in-law', '👪', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'forehead', motion: 'slide', face: 'happy',
+      hsPt: 'Mão em C tocando a testa e deslizando ao lado', hsEn: 'C-hand touching forehead sliding sideways'
+    }),
+    s('GENRO', 'familia', 'Genro', 'Son-in-law', '🤵', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'down', face: 'happy',
+      hsPt: 'Sinal de homem seguido de mão em G na palma', hsEn: 'Man sign followed by G-hand on palm'
+    }),
+    s('NORA', 'familia', 'Nora', 'Daughter-in-law', '👰', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'cheek', motion: 'down', face: 'happy',
+      hsPt: 'Sinal de mulher seguido de mão em N na aliança', hsEn: 'Woman sign followed by N-hand'
+    }),
+    s('PADRASTO', 'familia', 'Padrasto', 'Stepfather', '👨', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'arc', face: 'happy',
+      hsPt: 'Sinal de pai combinado com segundo dedo', hsEn: 'Father sign combined with second-finger marker'
+    }),
+    s('MADRASTA', 'familia', 'Madrasta', 'Stepmother', '👩', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'cheek', motion: 'arc', face: 'happy',
+      hsPt: 'Sinal de mãe combinado com segundo dedo', hsEn: 'Mother sign combined with second-finger marker'
+    }),
+    s('PADRINHO', 'familia', 'Padrinho', 'Godfather', '🤝', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chest', motion: 'tap', face: 'happy',
+      hsPt: 'Mão em P tocando o ombro em gesto protetor', hsEn: 'P-hand tapping shoulder in blessing'
+    }),
+    s('MADRINHA', 'familia', 'Madrinha', 'Godmother', '🤝', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'cheek', motion: 'down', face: 'happy',
+      hsPt: 'Sinal de mulher seguido de mão em M protetora', hsEn: 'Woman sign followed by protective M-hand'
+    }),
+    s('BEBE', 'familia', 'Bebê', 'Baby', '👶', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'oscillate', face: 'happy',
+      hsPt: 'Braços cruzados embalando suavemente um bebê', hsEn: 'Arms cradling and rocking a baby gently'
+    }),
+    s('CRIANCA', 'familia', 'Criança', 'Child', '🧒', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'tap', face: 'happy',
+      hsPt: 'Mão plana marcando altura baixa com batidinha', hsEn: 'Flat hand marking low height with light tap'
+    }),
+    s('ADOLESCENTE', 'familia', 'Adolescente', 'Teenager', '🧑', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'up', face: 'happy',
+      hsPt: 'Mão aberta subindo da cintura até o ombro', hsEn: 'Open hand rising from waist to shoulder'
+    }),
+    s('ADULTO', 'familia', 'Adulto', 'Adult', '🧑', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'face', motion: 'tap',
+      hsPt: 'Mão plana marcando altura elevada acima do ombro', hsEn: 'Flat hand marking tall height above shoulder'
+    }),
+    s('GEMEOS', 'familia', 'Gêmeos', 'Twins', '👯', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chest', motion: 'oscillate', face: 'happy',
+      hsPt: 'Mãos em V apontando alternadamente aos dois lados', hsEn: 'V-hands pointing alternately to both sides'
+    }),
+    s('ADOCAO', 'familia', 'Adoção', 'Adoption', '🫶', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'close', face: 'happy',
+      hsPt: 'Mãos abertas trazendo de fora para o abraço no peito', hsEn: 'Open hands bringing inward to hug at chest'
+    }),
+    s('CAMISA', 'corpo_roupas', 'Camisa', 'Shirt', '👔', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'tap',
+      hsPt: 'Dedos segurando e puxando levemente a gola da camisa', hsEn: 'Fingers pinching and pulling shirt collar lightly'
+    }),
+    s('BLUSA', 'corpo_roupas', 'Blusa', 'Blouse', '👚', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'down', face: 'happy',
+      hsPt: 'Mãos abertas deslizando pelos ombros e tronco', hsEn: 'Open hands sliding down shoulders and torso'
+    }),
+    s('VESTIDO', 'corpo_roupas', 'Vestido', 'Dress', '👗', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'open', face: 'happy',
+      hsPt: 'Mãos abertas descendo do peito abrindo em saia', hsEn: 'Open hands lowering and flaring like dress'
+    }),
+    s('SAIA', 'corpo_roupas', 'Saia', 'Skirt', '👗', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'open',
+      hsPt: 'Mãos saindo da cintura abrindo em cone para baixo', hsEn: 'Hands flaring outward from waist downward'
+    }),
+    s('SHORTS', 'corpo_roupas', 'Shorts / Bermuda', 'Shorts', '🩳', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'down',
+      hsPt: 'Mãos marcando corte curto na altura da coxa', hsEn: 'Hands marking short hem at upper thigh'
+    }),
+    s('CASACO', 'corpo_roupas', 'Casaco / Jaqueta', 'Coat / Jacket', '🧥', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'close', face: 'happy',
+      hsPt: 'Mãos fechadas vestindo as lapelas pelos ombros', hsEn: 'Closed hands pulling jacket lapels forward'
+    }),
+    s('MOLETOM', 'corpo_roupas', 'Moletom', 'Hoodie / Sweatshirt', '🧥', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'forehead', motion: 'arc', face: 'happy',
+      hsPt: 'Mãos puxando capuz de trás da nuca sobre a cabeça', hsEn: 'Hands pulling hood forward over head'
+    }),
+    s('TERNO', 'corpo_roupas', 'Terno', 'Suit', '🤵', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'down',
+      hsPt: 'Mãos planas deslizando pelas lapelas do paletó', hsEn: 'Flat hands gliding down suit lapels'
+    }),
+    s('GRAVATA', 'corpo_roupas', 'Gravata', 'Tie', '👔', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'neck', motion: 'down',
+      hsPt: 'Mão ajustando nó no colarinho descendo no peito', hsEn: 'Hand adjusting tie knot and sliding down chest'
+    }),
+    s('PIJAMA', 'corpo_roupas', 'Pijama', 'Pajamas', '🛌', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'cheek', motion: 'tap', face: 'happy',
+      hsPt: 'Sinal de roupa leve com mãos unidas no rosto', hsEn: 'Clothes sign with hands resting by cheek'
+    }),
+    s('MEIA', 'corpo_roupas', 'Meia', 'Sock', '🧦', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'oscillate',
+      hsPt: 'Indicadores roçando um no outro apontando abaixo', hsEn: 'Index fingers brushing together pointing down'
+    }),
+    s('CUECA', 'corpo_roupas', 'Cueca', 'Underwear', '🩲', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'down',
+      hsPt: 'Mãos em C marcando faixa elástica da cintura', hsEn: 'C-hands marking elastic waistband downward'
+    }),
+    s('TENIS_CALCADO', 'corpo_roupas', 'Tênis (calçado)', 'Sneakers', '👟', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'close', face: 'happy',
+      hsPt: 'Mãos simulando amarrar cadarços em laço rápido', hsEn: 'Hands tying shoelace bow in front'
+    }),
+    s('BOTA', 'corpo_roupas', 'Bota', 'Boot', '🥾', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'up',
+      hsPt: 'Mão fechada subindo indicando cano alto da bota', hsEn: 'Closed hand rising to show tall boot shaft'
+    }),
+    s('SANDALIA', 'corpo_roupas', 'Sandália', 'Sandal', '👡', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'arc', face: 'happy',
+      hsPt: 'Indicador passando entre os dedos como tira', hsEn: 'Index tracing sandal strap between fingers'
+    }),
+    s('CHINELO', 'corpo_roupas', 'Chinelo', 'Flip-flops', '🩴', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'tap', face: 'happy',
+      hsPt: 'Mão em V encaixando entre os dedos em chinelo', hsEn: 'V-hand fitting between fingers like flip-flop'
+    }),
+    s('SALTO_ALTO', 'corpo_roupas', 'Salto alto', 'High heels', '👠', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'up', face: 'happy',
+      hsPt: 'Indicador apoiando embaixo como salto fino alto', hsEn: 'Index supporting below like high heel'
+    }),
+    s('UNIFORME', 'corpo_roupas', 'Uniforme', 'Uniform', '🥋', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chest', motion: 'down',
+      hsPt: 'Mãos em U deslizando juntas pelos ombros ao peito', hsEn: 'U-hands sliding down from shoulders to chest'
+    }),
+    s('BONE', 'corpo_roupas', 'Boné', 'Cap', '🧢', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'forehead', motion: 'push', face: 'happy',
+      hsPt: 'Mão na testa puxando a aba frontal do boné', hsEn: 'Hand at forehead pulling cap brim forward'
+    }),
+    s('CHAPEU', 'corpo_roupas', 'Chapéu', 'Hat', '👒', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'tap', face: 'happy',
+      hsPt: 'Mão aberta tocando topo da cabeça e aba lateral', hsEn: 'Open hand touching top of head and brim'
+    }),
+    s('TOUCA', 'corpo_roupas', 'Touca', 'Beanie', '🧶', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'down',
+      hsPt: 'Duas mãos cobrindo a cabeça até as orelhas', hsEn: 'Both hands covering head down to ears'
+    }),
+    s('CACHECOL', 'corpo_roupas', 'Cachecol', 'Scarf', '🧣', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'neck', motion: 'circle', face: 'happy',
+      hsPt: 'Mão enrolando volta suave ao redor do pescoço', hsEn: 'Hand wrapping scarf gently around neck'
+    }),
+    s('LUVA', 'corpo_roupas', 'Luva', 'Glove', '🧤', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'slide',
+      hsPt: 'Mão deslizando pelos dedos como calçando luva', hsEn: 'Hand sliding over fingers like putting on glove'
+    }),
+    s('CINTO', 'corpo_roupas', 'Cinto', 'Belt', '👖', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'close',
+      hsPt: 'Mãos fechando fivela no centro da cintura', hsEn: 'Hands buckling belt at center of waist'
+    }),
+    s('ANEL', 'corpo_roupas', 'Anel', 'Ring', '💍', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'slide', face: 'happy',
+      hsPt: 'Dedos deslizando anel no dedo da mão esquerda', hsEn: 'Fingers sliding ring onto left hand finger'
+    }),
+    s('ALIANCA', 'corpo_roupas', 'Aliança', 'Wedding ring', '💍', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'slide', face: 'happy',
+      hsPt: 'Dedos colocando aliança no dedo anelar esquerdo', hsEn: 'Fingers placing wedding ring on ring finger'
+    }),
+    s('BRINCO', 'corpo_roupas', 'Brinco', 'Earring', '💎', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'face', motion: 'tap', face: 'happy',
+      hsPt: 'Dedos pinçando suavemente o lóbulo da orelha', hsEn: 'Fingers pinching earlobe gently'
+    }),
+    s('COLAR', 'corpo_roupas', 'Colar', 'Necklace', '📿', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'neck', motion: 'down', face: 'happy',
+      hsPt: 'Indicadores desenhando corrente em V no colo', hsEn: 'Index fingers tracing necklace V at chest'
+    }),
+    s('PULSEIRA', 'corpo_roupas', 'Pulseira', 'Bracelet', '📿', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'arm', motion: 'circle', face: 'happy',
+      hsPt: 'Dedos girando suavemente ao redor do punho', hsEn: 'Fingers circling gently around left wrist'
+    }),
+    s('OCULOS_SOL', 'corpo_roupas', 'Óculos de sol', 'Sunglasses', '🕶️', {
+      f: ['bent', 'bent', 'ext', 'ext', 'ext'], loc: 'face', motion: 'tap', face: 'happy',
+      hsPt: 'Mãos em círculos nos olhos com brilho solar', hsEn: 'Hands making circles around eyes for sunglasses'
+    }),
+    s('COR', 'cores', 'Cor', 'Color', '🎨', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chin', motion: 'oscillate', face: 'happy',
+      hsPt: 'Pontas dos dedos tremulando diante do queixo', hsEn: 'Fingertips fluttering gently before chin'
+    }),
+    s('PRATEADO', 'cores', 'Prateado', 'Silver', '🥈', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'cheek', motion: 'arc', face: 'happy',
+      hsPt: 'Mão em P tocando a orelha balançando com brilho', hsEn: 'P-hand near ear waving outward with shine'
+    }),
+    s('BEGE', 'cores', 'Bege', 'Beige', '🤎', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'slide',
+      hsPt: 'Mão em B deslizando suave sobre a mão esquerda', hsEn: 'B-hand gliding gently over back of left hand'
+    }),
+    s('LILAS', 'cores', 'Lilás / Violeta', 'Lilac / Violet', '💜', {
+      f: ['ext', 'ext', 'curled', 'curled', 'curled'], motion: 'circle', face: 'happy',
+      hsPt: 'Mão em L girando leve sobre a palma esquerda', hsEn: 'L-hand circling lightly over left palm'
+    }),
+    s('COLORIDO', 'cores', 'Colorido', 'Colorful', '🌈', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'face', motion: 'oscillate', face: 'happy',
+      hsPt: 'Duas mãos abertas vibrando espalhando cores', hsEn: 'Both open hands fluttering brightly with colors'
+    }),
+    s('CALENDARIO', 'perguntas_tempo', 'Calendário', 'Calendar', '📅', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'arc',
+      hsPt: 'Mão passando folhas imaginárias sobre a esquerda', hsEn: 'Hand flipping calendar pages over left palm'
+    }),
+    s('ONZE', 'matematica', 'Número 11', 'Eleven', '1️⃣', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'tap',
+      hsPt: 'Indicador estalando duas vezes para frente', hsEn: 'Index finger flicking twice forward'
+    }),
+    s('DOZE', 'matematica', 'Número 12', 'Twelve', '🔢', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'tap',
+      hsPt: 'Mão abrindo indicador e médio rápido de 1 a 2', hsEn: 'Hand snapping index and middle open from 1 to 2'
+    }),
+    s('TRINTA', 'matematica', 'Número 30', 'Thirty', '🔢', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'slide',
+      hsPt: 'Sinal de 3 seguido da mão em O/zero ao lado', hsEn: '3-hand followed immediately by O/zero'
+    }),
+    s('CINQUENTA', 'matematica', 'Número 50', 'Fifty', '🔢', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'slide',
+      hsPt: 'Mão com 5 dedos abertos seguida de zero em O', hsEn: '5 open fingers followed by O/zero'
+    }),
+    s('MILHAO', 'matematica', 'Milhão', 'Million', '💰', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'tap', face: 'happy',
+      hsPt: 'Mão em M batendo duas vezes na palma esquerda', hsEn: 'M-hand tapping twice onto open left palm'
+    }),
+    s('PORCENTAGEM', 'matematica', 'Porcentagem (%)', 'Percent', '💯', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'arc',
+      hsPt: 'Mão desenhando O, traço diagonal e O no ar', hsEn: 'Hand drawing percent symbol in air'
+    }),
+    s('SEGUNDO_ORDINAL', 'matematica', 'Segundo (2º)', 'Second', '🥈', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'oscillate', face: 'happy',
+      hsPt: 'Dois dedos erguidos balançando lateralmente', hsEn: 'Two fingers raised oscillating side to side'
+    }),
+    s('TERCEIRO_ORDINAL', 'matematica', 'Terceiro (3º)', 'Third', '🥉', {
+      f: ['curled', 'ext', 'ext', 'ext', 'curled'], motion: 'oscillate', face: 'happy',
+      hsPt: 'Três dedos erguidos balançando em ordem', hsEn: 'Three fingers raised oscillating in order'
+    }),
+    s('PAR_NUM', 'matematica', 'Par', 'Even', '👯', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'close',
+      hsPt: 'Dois indicadores aproximando-se paralelos', hsEn: 'Two index fingers joining parallel at center'
+    }),
+    s('IMPAR_NUM', 'matematica', 'Ímpar', 'Odd', '☝️', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'oscillate', face: 'question',
+      hsPt: 'Um indicador sobrando ao lado de dois dedos', hsEn: 'Single index beside two fingers showing odd'
+    }),
+    s('FIM_DE_SEMANA', 'perguntas_tempo', 'Fim de semana', 'Weekend', '🏖️', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'down', face: 'happy',
+      hsPt: 'Sinal de semana encerrando com mãos em descanso', hsEn: 'Week sign ending with hands relaxing down'
+    }),
+    s('MADRUGADA', 'perguntas_tempo', 'Madrugada', 'Dawn / Early morning', '🌙', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'arm', motion: 'arc',
+      hsPt: 'Mão em concha passando abaixo do braço esquerdo', hsEn: 'Cupped hand passing beneath left arm'
     })
   ];
 
