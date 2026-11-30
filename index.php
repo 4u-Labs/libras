@@ -82,13 +82,13 @@ $v = max(
       <div id="trails-showcase" class="trails-showcase">
         <div class="trails-header">
           <div class="trails-heading">
-            <span class="trails-pill" data-i18n="trails_badge">✨ 53 Categorias • 771 Sinais</span>
+            <span class="trails-pill" data-i18n="trails_badge">✨ 52 Categorias • 747 Sinais</span>
             <span class="trails-hint" data-i18n="trails_hint">Escolha um tema e explore Libras com a Bia</span>
           </div>
           <div class="trails-controls">
             <button type="button" id="btn-trails-prev" class="scroll-arrow" aria-label="Anterior">‹</button>
             <button type="button" id="btn-trails-next" class="scroll-arrow" aria-label="Próximo">›</button>
-            <button type="button" id="btn-toggle-all-trails" class="mini-btn trails-all-btn">📂 <span data-i18n="trails_all">Ver Todas (53)</span></button>
+            <button type="button" id="btn-toggle-all-trails" class="mini-btn trails-all-btn">📂 <span data-i18n="trails_all">Ver Todas (52)</span></button>
           </div>
         </div>
         <div id="trails-search-wrap" class="trails-search-wrap" hidden>
@@ -275,7 +275,6 @@ $v = max(
           <button type="button" class="speller-ex-chip" data-phrase="Bom dia! Tudo bem com você?">🌅 Bom dia! Tudo bem?</button>
           <button type="button" class="speller-ex-chip" data-phrase="Quero aprender mais sobre Libras, você me ensina?">🤟 Quero aprender Libras</button>
           <button type="button" class="speller-ex-chip" data-phrase="Hoje vou pra escola estudar bastante, depois quero jantar, uai!">🤠 Estou estudando uai!</button>
-          <button type="button" class="speller-ex-chip" data-phrase="Ele farmou aura no six seven!">🔥 Farmar aura no six seven</button>
         </div>
         <div id="speller-stats" class="speller-stats"></div>
         <div id="speller-strip" class="speller-strip"></div>
@@ -292,7 +291,7 @@ $v = max(
     <section id="panel-dict" class="tab-panel" hidden>
       <div class="card">
         <div class="dict-head">
-          <h2 data-i18n="dict_title">📖 Dicionário Visual (771 Sinais)</h2>
+          <h2 data-i18n="dict_title">📖 Dicionário Visual (747 Sinais)</h2>
           <div class="dict-actions">
             <button type="button" id="btn-print-alphabet" class="mini-btn">🖨️ <span data-i18n="print_alpha">Pôster A4 Alfabeto</span></button>
             <select id="dict-trail-filter" aria-label="Filtrar por categoria"></select>

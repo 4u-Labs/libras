@@ -429,15 +429,7 @@
       descEn: 'Meat, beans, cheese, soap, chicken, and egg for daily shopping and cooking.',
       color: '#84cc16'
     }
-    ,{
-      id: 'girias_jovens',
-      icon: '🔥',
-      titlePt: 'Gírias Jovens & Memes',
-      titleEn: 'Youth Slang & Memes',
-      descPt: 'Farmar aura, six seven (6-7), cringe, brabo, tankar, hype, crush, shippar, bora e tamo junto.',
-      descEn: 'Farm aura, six seven (6-7), cringe, awesome, hype, crush, vibe, and modern Brazilian slang.',
-      color: '#f43f5e'
-    },
+    ,
     {
       id: 'sensacoes',
       icon: '😋',
@@ -2813,27 +2805,39 @@
     s('UAI', 'cumprimentos_reg', 'Uai', 'Uai (Minas Gerais)', '🤠', {
       f: ['ext', 'curled', 'curled', 'curled', 'ext'], loc: 'face', motion: 'shake', face: 'question',
       hsPt: 'Mão em Y balançando ao lado do rosto com expressão mineira', hsEn: 'Y-hand shaking beside face with Minas Gerais expression'
-    }),
+,
+      regPt: 'Variação regional — pode variar conforme o estado ou usar soletração local.',
+      regEn: 'Regional variation — may vary by state or use local fingerspelling.'    }),
     s('TREM', 'cumprimentos_reg', 'Trem (Coisa)', 'Thing (Minas Slang)', '🫰', {
       f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'open', face: 'happy',
       hsPt: 'Mãos abertas em gesto descontraído indicando algo genérico', hsEn: 'Open hands gesturing casually toward anything'
-    }),
+,
+      regPt: 'Variação regional — pode variar conforme o estado ou usar soletração local.',
+      regEn: 'Regional variation — may vary by state or use local fingerspelling.'    }),
     s('OXENTE', 'cumprimentos_reg', 'Oxente', 'Oxente (Northeast)', '😲', {
       f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'circle', face: 'question',
       hsPt: 'Mão aberta girando diante do peito com espanto divertido', hsEn: 'Open hand circling before chest with playful surprise'
-    }),
+,
+      regPt: 'Variação regional — pode variar conforme o estado ou usar soletração local.',
+      regEn: 'Regional variation — may vary by state or use local fingerspelling.'    }),
     s('EITA', 'cumprimentos_reg', 'Eita', 'Whoa / Eita', '😮', {
       f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'arc', face: 'question',
       hsPt: 'Mão tocando a testa e saindo para o lado em surpresa', hsEn: 'Hand touching forehead and sweeping out in surprise'
-    }),
+,
+      regPt: 'Variação regional — pode variar conforme o estado ou usar soletração local.',
+      regEn: 'Regional variation — may vary by state or use local fingerspelling.'    }),
     s('BAH_TCHE', 'cumprimentos_reg', 'Bah / Tchê', 'Bah (South Brazil)', '🧉', {
       f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'down', face: 'happy',
       hsPt: 'Mão aberta descendo firme ao lado do peito em expressão gaúcha', hsEn: 'Open hand sweeping firmly down beside chest'
-    }),
+,
+      regPt: 'Variação regional — pode variar conforme o estado ou usar soletração local.',
+      regEn: 'Regional variation — may vary by state or use local fingerspelling.'    }),
     s('PAO_DE_QUEIJO', 'cumprimentos_reg', 'Pão de Queijo', 'Cheese Bread', '🧀', {
       f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'circle', face: 'happy',
       hsPt: 'Mãos curvadas moldando bolinha de pão de queijo', hsEn: 'Curved hands shaping a round cheese bread ball'
-    }),
+,
+      regPt: 'Variação regional — pode variar conforme o estado ou usar soletração local.',
+      regEn: 'Regional variation — may vary by state or use local fingerspelling.'    }),
 
     // ===== TRILHA 45: ROTINA DIÁRIA & SAÚDE (24 sinais) =====
     s('ACORDAR', 'rotina_diaria', 'Acordar', 'Wake Up', '⏰', {
@@ -3825,102 +3829,6 @@
     s('FLORIANOPOLIS', 'estados', 'Florianópolis', 'Florianópolis', '🌉', {
       f: ['bent', 'bent', 'ext', 'ext', 'ext'], motion: 'arc', face: 'happy',
       hsPt: 'Mão em F desenhando o arco da ponte sobre a ilha', hsEn: 'F-hand tracing bridge arc over the island'
-    }),
-    s('FARMAR_AURA', 'girias_jovens', 'Farmar Aura', 'Farm Aura', '✨', {
-      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'up', face: 'happy',
-      hsPt: 'Mãos abertas subindo devagar ao lado do corpo irradiando presença', hsEn: 'Open hands rising smoothly at sides radiating aura'
-    }),
-    s('SIX_SEVEN', 'girias_jovens', 'Six Seven (6-7)', 'Six Seven (6-7)', '⚖️', {
-      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'oscillate', face: 'happy',
-      hsPt: 'Palmas para cima alternando subida e descida como balança (meme 6-7)', hsEn: 'Upward palms alternating up and down like a scale'
-    }),
-    s('CRINGE', 'girias_jovens', 'Cringe', 'Cringe', '😬', {
-      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'pull', face: 'negation',
-      hsPt: 'Careta de vergonha alheia com ombros encolhidos e mãos recuando', hsEn: 'Grimace with hunched shoulders and recoiling hands'
-    }),
-    s('BRABO', 'girias_jovens', 'Brabo', 'Awesome / Beast', '🔥', {
-      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'tap', face: 'happy',
-      hsPt: 'Punho fechado batendo firme na palma esquerda com energia', hsEn: 'Closed fist slamming onto open left palm'
-    }),
-    s('TANKAR', 'girias_jovens', 'Tankar / Não Tankei', 'Couldn’t Hold Laugh', '🤣', {
-      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'wave', face: 'happy',
-      hsPt: 'Mão na barriga rindo sem parar enquanto a outra acena', hsEn: 'One hand on belly laughing while other waves'
-    }),
-    s('HYPE', 'girias_jovens', 'Hype', 'Hype', '🚀', {
-      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'up', face: 'happy',
-      hsPt: 'Mãos abertas subindo rápido celebrando empolgação', hsEn: 'Open hands rising fast in pure excitement'
-    }),
-    s('CRUSH', 'girias_jovens', 'Crush', 'Crush', '💘', {
-      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'arc', face: 'happy',
-      hsPt: 'Mão formando meio coração perto do peito com sorriso tímido', hsEn: 'Hand forming half-heart near chest with shy smile'
-    }),
-    s('SHIPPAR', 'girias_jovens', 'Shippar', 'Ship (Couple)', '💞', {
-      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'close', face: 'happy',
-      hsPt: 'Indicadores apontando um para o outro até se encontrarem', hsEn: 'Index fingers converging until meeting as a couple'
-    }),
-    s('BISCOITAR', 'girias_jovens', 'Biscoitar', 'Show Off / Clout', '🍪', {
-      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'face', motion: 'open', face: 'happy',
-      hsPt: 'Mãos emoldurando o próprio rosto em pose charmosa divertida', hsEn: 'Hands framing face in playful clout pose'
-    }),
-    s('FLOPAR', 'girias_jovens', 'Flopar', 'Flop / Fail', '📉', {
-      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'down', face: 'negation',
-      hsPt: 'Mão aberta virando para baixo e caindo em queda', hsEn: 'Open hand turning downward and dropping'
-    }),
-    s('BUGAR', 'girias_jovens', 'Bugar', 'Brain Freeze / Glitch', '😵‍💫', {
-      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'forehead', motion: 'circle', face: 'question',
-      hsPt: 'Indicadores girando em círculos ao lado das têmporas', hsEn: 'Index fingers circling beside temples like glitch'
-    }),
-    s('SPOILER', 'girias_jovens', 'Spoiler', 'Spoiler', '🤫', {
-      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chin', motion: 'push', face: 'happy',
-      hsPt: 'Mão saindo da boca para frente como segredo escapando', hsEn: 'Hand slipping forward from mouth like spilled secret'
-    }),
-    s('MITAR', 'girias_jovens', 'Mitar', 'Ace It / Legend', '👑', {
-      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'forehead', motion: 'up', face: 'happy',
-      hsPt: 'Punhos erguidos em gesto de campeão/vitória acima da cabeça', hsEn: 'Fists raised in champion pose overhead'
-    }),
-    s('NOOB', 'girias_jovens', 'Noob', 'Noob / Rookie', '🐣', {
-      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'forehead', motion: 'tap', face: 'question',
-      hsPt: 'Mão coçando levemente a lateral da cabeça em dúvida', hsEn: 'Hand lightly scratching side of head in rookie confusion'
-    }),
-    s('STALKEAR', 'girias_jovens', 'Stalkear', 'Stalk', '👀', {
-      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'face', motion: 'slide', face: 'happy',
-      hsPt: 'Dedos em V avançando discretamente para o lado espiando', hsEn: 'V-fingers peeking sideways discreetly'
-    }),
-    s('RANCO', 'girias_jovens', 'Ranço', 'Pet Peeve / Shade', '😒', {
-      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'push', face: 'negation',
-      hsPt: 'Mão empurrando o ar para o lado descartando com desdém', hsEn: 'Hand brushing air aside in playful shade'
-    }),
-    s('CORINGAR', 'girias_jovens', 'Coringar', 'Lose It / Snap', '🃏', {
-      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'face', motion: 'open', face: 'question',
-      hsPt: 'Mãos abrindo ao lado do rosto com sorriso dramático', hsEn: 'Hands pulling out beside face in dramatic laugh'
-    }),
-    s('VIBE', 'girias_jovens', 'Vibe', 'Vibe', '🌊', {
-      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'wave', face: 'happy',
-      hsPt: 'Olhos fechados curtindo o momento com mãos em ondas suaves', hsEn: 'Eyes closed enjoying moment with wavy hands'
-    }),
-    s('BORA', 'girias_jovens', 'Bora', 'Let’s Go', '🏃', {
-      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'pull', face: 'happy',
-      hsPt: 'Mão aberta puxando em arco convidativo para o corpo', hsEn: 'Open hand waving in invitingly'
-    }),
-    s('PARTIU', 'girias_jovens', 'Partiu', 'I’m Out / Let’s Roll', '🚀', {
-      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'push', face: 'happy',
-      hsPt: 'Indicador apontando decidido para frente saindo', hsEn: 'Index pointing decisively forward heading out'
-    }),
-    s('TAMO_JUNTO', 'girias_jovens', 'Tamo Junto (TMJ)', 'We Got This (TMJ)', '🤜', {
-      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'close', face: 'happy',
-      hsPt: 'Dois punhos se encontrando em soquinho amigável', hsEn: 'Two fists bumping together in friendly fist-bump'
-    }),
-    s('DE_BOA', 'girias_jovens', 'De Boa', 'All Good / Chill', '🤙', {
-      f: ['ext', 'curled', 'curled', 'curled', 'ext'], motion: 'wave', face: 'happy',
-      hsPt: 'Mãos em hang loose balançando super tranquilas', hsEn: 'Hands in hang-loose swaying chill'
-    }),
-    s('RED_FLAG', 'girias_jovens', 'Red Flag', 'Red Flag', '🚩', {
-      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'wave', face: 'question',
-      hsPt: 'Mão balançando no alto como bandeirinha de alerta', hsEn: 'Hand waving high like a warning flag'
-    }),
-    s('GHOSTING', 'girias_jovens', 'Ghosting', 'Ghosting', '👻', {
-      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'pull', face: 'question',
-      hsPt: 'Mão desaparecendo para trás da palma esquerda como quem sumiu', hsEn: 'Hand vanishing behind open left palm'
     })
   ];
 
