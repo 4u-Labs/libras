@@ -19,10 +19,14 @@
       privacy_strip: '🔒 100% no navegador — sua câmera nunca é gravada nem enviada para servidores.',
       exit_kit: 'Sair do Kit',
       tab_learn: 'Aprender',
+      tab_bridge: 'Tradutor & Voz',
+      tab_dict_short: 'Dicionário',
       tab_kit: 'Kit Boas-Vindas',
       tab_arcade: 'Arcade',
       tab_dict: 'Dicionário & Ponte',
       tab_l2: 'Português L2',
+      home_bridge_lbl: '✍️ Tradutor Rápido:',
+      home_bridge_go: 'Traduzir',
       replay: 'Repetir',
       zoom_img: 'Ampliar',
       zoom_reset: 'Ajustar',
@@ -57,8 +61,11 @@
       mem_title: '🃏 Jogo da Memória Visual',
       mem_desc: 'Encontre os 6 pares ligando a ilustração ao sinal em Libras!',
       mem_new: 'Novo Jogo',
-      speller_title: '✍️ Soletrador de Nomes & Ponte por Voz',
-      speller_desc: 'Digite seu nome ou fale uma frase curta para montar a sequência visual em Libras e baixar um cartão PNG!',
+      speller_title: '✍️ Tradutor de Frases, Nomes & Voz',
+      speller_desc: 'Digite ou cole um texto longo (ou fale no microfone) para a Bia traduzir em sequência de Libras!',
+      play_seq: 'Reproduzir em Sequência',
+      clear_btn: 'Limpar',
+      seq_title: '▶ Tradução em Sequência',
       voice_btn: 'Falar',
       spell_letters: 'Só soletrar',
       export_png: 'Baixar Cartão PNG',
@@ -67,10 +74,10 @@
       pocket_desc: 'Precisa se comunicar agora? Toque em uma frase pronta para exibir os sinais em tela cheia.',
       grammar_title: '🧩 Português vs. Gramática da Libras',
       grammar_desc: 'Veja por que Libras não é "Português sinalizado" — tempo e tópico vêm primeiro.',
-      dict_title: '📖 Dicionário Visual (567 Sinais)',
-      trails_badge: '✨ 47 Categorias • 567 Sinais',
+      dict_title: '📖 Dicionário Visual (771 Sinais)',
+      trails_badge: '✨ 53 Categorias • 771 Sinais',
       trails_hint: 'Escolha um tema e explore Libras com a Bia',
-      trails_all: 'Ver Todas (47)',
+      trails_all: 'Ver Todas (53)',
       trails_collapse: 'Recolher',
       l2_title: '🔄 Modo Bilíngue: Libras ➔ Português (L2)',
       l2_desc: 'Pratique associar o sinal em Libras à palavra ou frase escrita em Português.',
@@ -105,10 +112,14 @@
       privacy_strip: '🔒 100% in-browser — your webcam is never recorded or sent to any server.',
       exit_kit: 'Exit Kit',
       tab_learn: 'Learn',
+      tab_bridge: 'Translator & Voice',
+      tab_dict_short: 'Dictionary',
       tab_kit: 'Welcome Kit',
       tab_arcade: 'Arcade',
       tab_dict: 'Dictionary & Bridge',
       tab_l2: 'Portuguese L2',
+      home_bridge_lbl: '✍️ Quick Translator:',
+      home_bridge_go: 'Translate',
       replay: 'Replay',
       zoom_img: 'Zoom',
       zoom_reset: 'Reset',
@@ -143,8 +154,11 @@
       mem_title: '🃏 Visual Memory Game',
       mem_desc: 'Match all 6 pairs linking each Pixar illustration to its Libras sign!',
       mem_new: 'New Game',
-      speller_title: '✍️ Name Speller & Voice Bridge',
-      speller_desc: 'Type your name or speak a short phrase to build a visual Libras strip and download a PNG card!',
+      speller_title: '✍️ Phrase, Name & Voice Translator',
+      speller_desc: 'Type or paste a full text (or speak into the mic) for Bia to translate into a Libras sequence!',
+      play_seq: 'Play Sequence',
+      clear_btn: 'Clear',
+      seq_title: '▶ Sequence Playback',
       voice_btn: 'Speak',
       spell_letters: 'Spell letters only',
       export_png: 'Download PNG Card',
@@ -153,10 +167,10 @@
       pocket_desc: 'Need to communicate right now? Tap a phrase to display its animated signs fullscreen.',
       grammar_title: '🧩 Portuguese vs. Libras Grammar',
       grammar_desc: 'See why Libras is not "signed Portuguese" — time and topic come first.',
-      dict_title: '📖 Visual Dictionary (567 Signs)',
-      trails_badge: '✨ 47 Categories • 567 Signs',
+      dict_title: '📖 Visual Dictionary (771 Signs)',
+      trails_badge: '✨ 53 Categories • 771 Signs',
       trails_hint: 'Pick a topic and explore Libras with Bia',
-      trails_all: 'View All (47)',
+      trails_all: 'View All (53)',
       trails_collapse: 'Collapse',
       l2_title: '🔄 Bilingual Mode: Libras ➔ Portuguese (L2)',
       l2_desc: 'Practice matching Libras signs to written Portuguese words and phrases.',
@@ -264,19 +278,37 @@
     return C.SIGNS.filter((s) => s.trail === currentTrailId);
   }
 
-  function renderTrails() {
+  const FEATURED_TRAILS = ['alfabeto', 'familia', 'cumprimentos_reg', 'girias_exp', 'girias_jovens', 'amigos'];
+  const NEW_TRAIL_BADGES = new Set(['cumprimentos_reg', 'girias_exp', 'girias_jovens', 'artes_marciais']);
+
+  function getOrderedTrails() {
+    const rank = new Map(FEATURED_TRAILS.map((id, i) => [id, i]));
+    return [...C.TRAILS].sort((a, b) => {
+      const ra = rank.has(a.id) ? rank.get(a.id) : 999;
+      const rb = rank.has(b.id) ? rank.get(b.id) : 999;
+      return ra - rb;
+    });
+  }
+
+  function renderTrails(filterQuery = '') {
     const showcase = document.getElementById('trails-showcase');
     const grid = document.getElementById('trails-grid');
     if (showcase) showcase.hidden = !!customKit;
     grid.hidden = !!customKit;
-    grid.innerHTML = C.TRAILS.map((t) => {
+    const q = (filterQuery || document.getElementById('trails-filter-input')?.value || '').trim().toLowerCase();
+    const ordered = getOrderedTrails().filter((t) => {
+      if (!q) return true;
+      return t.titlePt.toLowerCase().includes(q) || t.titleEn.toLowerCase().includes(q) || t.descPt.toLowerCase().includes(q);
+    });
+    grid.innerHTML = ordered.map((t) => {
       const title = lang === 'en' ? t.titleEn : t.titlePt;
       const desc = lang === 'en' ? t.descEn : t.descPt;
       const active = t.id === currentTrailId ? 'active' : '';
       const count = C.SIGNS.filter((s) => s.trail === t.id).length;
+      const badge = NEW_TRAIL_BADGES.has(t.id) ? '<span class="trail-new-badge">✨</span>' : '';
       return `<button type="button" class="trail-card ${active}" data-trail="${t.id}" style="--trail-accent:${t.color || '#14b8a6'}">
         <div class="trail-card-top">
-          <span class="trail-card-name"><span>${t.icon}</span><span>${title}</span></span>
+          <span class="trail-card-name"><span>${t.icon}</span><span>${title}${badge}</span></span>
           <span class="trail-count-badge">${count}</span>
         </div>
         <div class="trail-card-desc">${desc}</div>
@@ -289,6 +321,10 @@
           grid.classList.remove('expanded');
           const fadeWrap = grid.closest('.carousel-fade-wrap');
           if (fadeWrap) fadeWrap.classList.remove('expanded');
+          const searchWrap = document.getElementById('trails-search-wrap');
+          const filterInp = document.getElementById('trails-filter-input');
+          if (searchWrap) searchWrap.hidden = true;
+          if (filterInp) filterInp.value = '';
           const allLbl = document.querySelector('#btn-toggle-all-trails [data-i18n]');
           if (allLbl) allLbl.textContent = (I18N[lang] || I18N.pt).trails_all;
         }
@@ -323,12 +359,21 @@
         const exp = grid.classList.toggle('expanded');
         const fadeWrap = grid.closest('.carousel-fade-wrap');
         if (fadeWrap) fadeWrap.classList.toggle('expanded', exp);
+        const searchWrap = document.getElementById('trails-search-wrap');
+        const filterInp = document.getElementById('trails-filter-input');
+        if (searchWrap) searchWrap.hidden = !exp;
+        if (!exp && filterInp) { filterInp.value = ''; renderTrails(''); }
+        else if (exp && filterInp) filterInp.focus();
         const span = btnAll.querySelector('[data-i18n]');
         if (span) {
           const dict = I18N[lang] || I18N.pt;
           span.textContent = exp ? dict.trails_collapse : dict.trails_all;
         }
       });
+    }
+    const trailsFilterInp = document.getElementById('trails-filter-input');
+    if (trailsFilterInp) {
+      trailsFilterInp.addEventListener('input', (e) => renderTrails(e.target.value));
     }
 
     if (grid) {
@@ -526,7 +571,7 @@
 
   // --- Tab 2: Kit de Boas-Vindas ---
   function getSignThumb(id) {
-    return `assets/signs-2d/${id === 'Ç' ? 'CEDILHA' : id}.webp?v=19`;
+    return `assets/signs-2d/${id === 'Ç' ? 'CEDILHA' : id}.webp?v=20`;
   }
   function mirrorCls() {
     return prog.handedness === 'left' ? 'mirror-left' : '';
@@ -723,25 +768,80 @@
     `).join('');
   }
 
-  function renderDictionary(query = '') {
-    const q = query.trim().toLowerCase();
-    const list = C.SIGNS.filter((s) => {
+  let dictMounted = false;
+  let dictFiltered = [];
+  let dictShown = 0;
+  const DICT_PAGE_SIZE = 36;
+
+  function populateDictTrailFilter() {
+    const sel = document.getElementById('dict-trail-filter');
+    if (!sel) return;
+    const prev = sel.value || 'all';
+    const allLabel = lang === 'en' ? `All Categories (${C.TRAILS.length})` : `Todas as Categorias (${C.TRAILS.length})`;
+    sel.innerHTML = `<option value="all">${allLabel}</option>` + getOrderedTrails().map((t) => {
+      const title = lang === 'en' ? t.titleEn : t.titlePt;
+      return `<option value="${t.id}">${t.icon} ${title}</option>`;
+    }).join('');
+    sel.value = [...sel.options].some((o) => o.value === prev) ? prev : 'all';
+  }
+
+  function updateDictStatusBar() {
+    const bar = document.getElementById('dict-status-bar');
+    const btnMore = document.getElementById('btn-dict-more');
+    const total = dictFiltered.length;
+    if (bar) {
+      bar.textContent = lang === 'en'
+        ? `Showing ${dictShown} of ${total} signs`
+        : `Mostrando ${dictShown} de ${total} sinais`;
+    }
+    if (btnMore) btnMore.hidden = dictShown >= total;
+  }
+
+  function appendDictionaryBatch() {
+    const grid = document.getElementById('dict-grid');
+    if (!grid || dictShown >= dictFiltered.length) return;
+    const next = dictFiltered.slice(dictShown, dictShown + DICT_PAGE_SIZE);
+    const mCls = mirrorCls();
+    const html = next.map((s) => {
+      const lbl = lang === 'en' ? s.labelEn : s.label;
+      return `<button type="button" class="dict-item" data-id="${s.id}">
+        <img class="dict-thumb ${mCls}" src="${getSignThumb(s.id)}" alt="${lbl}" loading="lazy" />
+        <strong>${lbl}</strong>
+      </button>`;
+    }).join('');
+    grid.insertAdjacentHTML('beforeend', html);
+    dictShown += next.length;
+    updateDictStatusBar();
+  }
+
+  function renderDictionary(query = '', trailFilter) {
+    const grid = document.getElementById('dict-grid');
+    if (!grid) return;
+    const sel = document.getElementById('dict-trail-filter');
+    const q = (query !== undefined ? query : (document.getElementById('dict-search')?.value || '')).trim().toLowerCase();
+    const tf = trailFilter !== undefined ? trailFilter : (sel ? sel.value : 'all');
+    dictFiltered = C.SIGNS.filter((s) => {
+      if (tf && tf !== 'all' && s.trail !== tf) return false;
       if (!q) return true;
       return s.label.toLowerCase().includes(q) || s.labelEn.toLowerCase().includes(q) || s.id.toLowerCase().includes(q);
     });
+    dictShown = 0;
+    grid.innerHTML = '';
+    appendDictionaryBatch();
+  }
+
+  (function bindDictionaryControls() {
     const grid = document.getElementById('dict-grid');
-    const mCls = mirrorCls();
-    grid.innerHTML = list.map((s) => {
-      const lbl = lang === 'en' ? s.labelEn : s.label;
-      return `
-      <button type="button" class="dict-item" data-id="${s.id}">
-        <img class="dict-thumb ${mCls}" src="${getSignThumb(s.id)}" alt="${lbl}" loading="lazy" />
-        <strong>${lbl}</strong>
-      </button>
-    `;
-    }).join('');
-    grid.querySelectorAll('.dict-item').forEach((btn) => {
-      btn.addEventListener('click', () => {
+    const search = document.getElementById('dict-search');
+    const sel = document.getElementById('dict-trail-filter');
+    const btnMore = document.getElementById('btn-dict-more');
+    const sentinel = document.getElementById('dict-sentinel');
+    populateDictTrailFilter();
+
+    if (grid) {
+      grid.addEventListener('click', (e) => {
+        const btn = e.target.closest('.dict-item');
+        if (!btn) return;
         const s = C.SIGN_MAP[btn.dataset.id];
         if (!s) return;
         customKit = null;
@@ -751,9 +851,19 @@
         renderTrails();
         selectSign(s);
       });
-    });
-  }
-  document.getElementById('dict-search').addEventListener('input', (e) => renderDictionary(e.target.value));
+    }
+    if (search) search.addEventListener('input', (e) => { dictMounted = true; renderDictionary(e.target.value); });
+    if (sel) sel.addEventListener('change', () => { dictMounted = true; renderDictionary(search?.value || '', sel.value); });
+    if (btnMore) btnMore.addEventListener('click', appendDictionaryBatch);
+    if (sentinel && 'IntersectionObserver' in window) {
+      const obs = new IntersectionObserver((entries) => {
+        if (dictMounted && entries.some((en) => en.isIntersecting)) {
+          appendDictionaryBatch();
+        }
+      }, { rootMargin: '220px' });
+      obs.observe(sentinel);
+    }
+  })();
 
   // --- Tab 5: Português L2 ---
   let l2Idx = 0;
@@ -795,6 +905,11 @@
   function switchTab(tabId) {
     document.querySelectorAll('.tab-btn').forEach((b) => b.classList.toggle('active', b.dataset.tab === tabId));
     document.querySelectorAll('.tab-panel').forEach((p) => { p.hidden = p.id !== `panel-${tabId}`; });
+    if (tabId === 'dict' && !dictMounted) {
+      dictMounted = true;
+      renderDictionary(document.getElementById('dict-search')?.value || '');
+    }
+    if (tabId === 'bridge') renderSpeller();
     if (tabId === 'l2') renderL2Exercise();
     if (tabId === 'arcade' && !arcTarget) nextArcadeRound();
     requestAnimationFrame(() => {
@@ -858,7 +973,7 @@
           '<strong>🎓 Learn:</strong> 5 themed trails (Alphabet & Numbers, Family & Home, Friends & Daily Life, Health & Emergency, Expressions & Dialogs) with local XP and streak.',
           '<strong>🤝 Welcome Kit:</strong> Pick 3–12 essential signs, generate a custom link, and share via WhatsApp with family, school, or coworkers.',
           '<strong>⚡ Arcade (60s):</strong> Match as many signs as possible in 60 seconds and send a WhatsApp family challenge.',
-          '<strong>📖 Dictionary & Bridge:</strong> Search all 567 signs, open fullscreen <strong>Quick Pocket Bridge</strong> phrases for instant communication, and compare Portuguese vs. Libras grammar.',
+          '<strong>📖 Dictionary & Bridge:</strong> Search all 771 signs, open fullscreen <strong>Quick Pocket Bridge</strong> phrases for instant communication, and compare Portuguese vs. Libras grammar.',
           '<strong>🔄 Portuguese L2:</strong> Bilingual mode (Libras ➔ written Portuguese) designed to support Deaf learners.'
         ]
       },
@@ -905,7 +1020,7 @@
           '<strong>🎓 Aprender:</strong> 5 trilhas afetivas (Alfabeto & Números, Família & Casa, Amigos & Dia a Dia, Saúde & Emergência, Expressões & Diálogos) com XP e sequência diária.',
           '<strong>🤝 Kit Boas-Vindas:</strong> selecione de 3 a 12 sinais essenciais, gere um link personalizado e envie no WhatsApp para família, escola ou colegas.',
           '<strong>⚡ Arcade (60s):</strong> acerte o máximo de sinais em 60 segundos com combo e desafie sua família no WhatsApp.',
-          '<strong>📖 Dicionário & Ponte:</strong> pesquise os 567 sinais, use frases prontas na <strong>Ponte Rápida de Bolso</strong> em tela cheia e compare Português vs. Gramática da Libras.',
+          '<strong>📖 Dicionário & Ponte:</strong> pesquise os 771 sinais, use frases prontas na <strong>Ponte Rápida de Bolso</strong> em tela cheia e compare Português vs. Gramática da Libras.',
           '<strong>🔄 Português L2:</strong> modo bilíngue (Libras ➔ Português escrito) para apoiar alunos surdos.'
         ]
       },
@@ -954,7 +1069,8 @@
     renderSignStrip();
     renderKitPicker();
     renderPocketAndGrammar();
-    renderDictionary(document.getElementById('dict-search').value);
+    populateDictTrailFilter();
+    if (dictMounted) renderDictionary(document.getElementById('dict-search')?.value || '');
     renderHelpModal();
     if (currentSign) selectSign(currentSign);
   }
@@ -1122,7 +1238,13 @@
       'SOBRINHA':'SOBRINHO','TIO':'TIA','JIU JITSU':'JIU_JITSU','MUAY THAI':'MUAY_THAI',
       'IFOOD':'DELIVERY','MUSSARELA':'QUEIJO','MUZARELA':'QUEIJO',
       'MELHORAR':'MELHOR','ELEICOES':'ELEICAO','ANIMAIS':'ANIMAL','VARIOS':'DIVERSOS',
-      'COISAS':'COISA','DE NOVO':'NOVAMENTE'
+      'COISAS':'COISA','DE NOVO':'NOVAMENTE',
+      '6 7':'SIX_SEVEN','67':'SIX_SEVEN','SIX SEVEN':'SIX_SEVEN',
+      'FARMAR AURA':'FARMAR_AURA','FARMOU AURA':'FARMAR_AURA','AURA':'FARMAR_AURA',
+      'NAO TANKEI':'TANKAR','TANKEI':'TANKAR','TMJ':'TAMO_JUNTO','TAMO JUNTO':'TAMO_JUNTO',
+      'DE BOA':'DE_BOA','RED FLAG':'RED_FLAG','ANO NOVO':'ANO_NOVO','E MAIL':'EMAIL',
+      '10':'DEZ','20':'VINTE','100':'CEM','1000':'MIL','IDENTIDADE':'RG',
+      'MANDOU BEM':'BRABO','VERGONHA ALHEIA':'CRINGE','SUMIU':'GHOSTING','NO PASSADO':'PASSADO_TEMPO'
     };
     Object.entries(ALIASES_PT).forEach(([k, sid]) => { WORD_MAP_PT[k] = sid; });
   })();
@@ -1226,7 +1348,7 @@
       }
       if (i < words.length - 1) items.push({ space: true });
     }
-    return { items: items.slice(0, 260), matchedCount, spelledCount };
+    return { items: items.slice(0, 500), matchedCount, spelledCount };
   }
 
   function renderSpeller() {
@@ -1264,7 +1386,134 @@
     });
   }
 
-  if (spellerInput) spellerInput.addEventListener('input', renderSpeller);
+  if (spellerInput) {
+    spellerInput.addEventListener('input', () => {
+      spellerInput.style.height = 'auto';
+      spellerInput.style.height = Math.min(220, Math.max(76, spellerInput.scrollHeight)) + 'px';
+      renderSpeller();
+    });
+  }
+  const btnClearSpeller = document.getElementById('btn-clear-speller');
+  if (btnClearSpeller && spellerInput) {
+    btnClearSpeller.addEventListener('click', () => {
+      spellerInput.value = '';
+      spellerInput.style.height = '76px';
+      renderSpeller();
+      spellerInput.focus();
+    });
+  }
+  document.querySelectorAll('.speller-ex-chip').forEach((chip) => {
+    chip.addEventListener('click', () => {
+      if (!spellerInput) return;
+      spellerInput.value = chip.dataset.phrase || '';
+      spellerInput.style.height = 'auto';
+      spellerInput.style.height = Math.min(220, Math.max(76, spellerInput.scrollHeight)) + 'px';
+      renderSpeller();
+    });
+  });
+
+  // Home Quick Bridge Bar
+  const homeBridgeInput = document.getElementById('home-bridge-input');
+  const btnHomeBridgeGo = document.getElementById('btn-home-bridge-go');
+  const btnHomeBridgeVoice = document.getElementById('btn-home-bridge-voice');
+  function launchHomeBridge() {
+    if (spellerInput && homeBridgeInput && homeBridgeInput.value.trim()) {
+      spellerInput.value = homeBridgeInput.value.trim();
+    }
+    switchTab('bridge');
+    renderSpeller();
+  }
+  if (btnHomeBridgeGo) btnHomeBridgeGo.addEventListener('click', launchHomeBridge);
+  if (homeBridgeInput) {
+    homeBridgeInput.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') { e.preventDefault(); launchHomeBridge(); }
+    });
+  }
+  if (btnHomeBridgeVoice) {
+    btnHomeBridgeVoice.addEventListener('click', () => {
+      switchTab('bridge');
+      if (btnVoiceBridge && !btnVoiceBridge.disabled) btnVoiceBridge.click();
+    });
+  }
+
+  // Sequence Playback Modal
+  let seqItems = [];
+  let seqIdx = 0;
+  let seqPlaying = false;
+  let seqSpeedMs = 900;
+  let seqTimer = null;
+
+  function stopSequencePlayer() {
+    seqPlaying = false;
+    if (seqTimer) { clearInterval(seqTimer); seqTimer = null; }
+    const btnToggle = document.getElementById('btn-seq-toggle');
+    if (btnToggle) btnToggle.textContent = lang === 'en' ? '▶ Play' : '▶ Reproduzir';
+  }
+
+  function renderSeqFrame() {
+    if (!seqItems.length) return;
+    const it = seqItems[seqIdx];
+    const img = document.getElementById('seq-img');
+    const cap = document.getElementById('seq-caption');
+    const cnt = document.getElementById('seq-counter');
+    const bar = document.getElementById('seq-progress-bar');
+    if (img) {
+      img.className = `seq-img ${mirrorCls()}`;
+      img.src = getSignThumb(it.sign.id);
+      img.alt = it.caption;
+    }
+    if (cap) cap.textContent = it.caption;
+    if (cnt) cnt.textContent = `${seqIdx + 1} / ${seqItems.length}`;
+    if (bar) bar.style.width = `${Math.round(((seqIdx + 1) / seqItems.length) * 100)}%`;
+  }
+
+  function startSequenceTimer() {
+    if (seqTimer) clearInterval(seqTimer);
+    seqPlaying = true;
+    const btnToggle = document.getElementById('btn-seq-toggle');
+    if (btnToggle) btnToggle.textContent = lang === 'en' ? '⏸ Pause' : '⏸ Pausar';
+    seqTimer = setInterval(() => {
+      if (!seqItems.length) return stopSequencePlayer();
+      seqIdx = (seqIdx + 1) % seqItems.length;
+      renderSeqFrame();
+    }, seqSpeedMs);
+  }
+
+  function openSequencePlayer() {
+    const raw = (spellerInput && spellerInput.value.trim()) ? spellerInput.value : 'OI LIBRAS';
+    seqItems = resolveSpellerItems(raw).items.filter((x) => !x.space);
+    if (!seqItems.length) return;
+    seqIdx = 0;
+    renderSeqFrame();
+    const modal = document.getElementById('modal-sequence');
+    if (modal) modal.hidden = false;
+    startSequenceTimer();
+  }
+
+  const btnPlaySpeller = document.getElementById('btn-play-speller');
+  if (btnPlaySpeller) btnPlaySpeller.addEventListener('click', openSequencePlayer);
+  document.getElementById('btn-seq-prev')?.addEventListener('click', () => {
+    if (!seqItems.length) return;
+    seqIdx = (seqIdx - 1 + seqItems.length) % seqItems.length;
+    renderSeqFrame();
+  });
+  document.getElementById('btn-seq-next')?.addEventListener('click', () => {
+    if (!seqItems.length) return;
+    seqIdx = (seqIdx + 1) % seqItems.length;
+    renderSeqFrame();
+  });
+  document.getElementById('btn-seq-toggle')?.addEventListener('click', () => {
+    if (seqPlaying) stopSequencePlayer();
+    else startSequenceTimer();
+  });
+  document.querySelectorAll('.seq-speed-btn').forEach((b) => {
+    b.addEventListener('click', () => {
+      document.querySelectorAll('.seq-speed-btn').forEach((x) => x.classList.remove('active'));
+      b.classList.add('active');
+      seqSpeedMs = Number(b.dataset.seqSpeed) || 900;
+      if (seqPlaying) startSequenceTimer();
+    });
+  });
   if (btnSpellLetters) {
     btnSpellLetters.addEventListener('click', () => {
       forceSpellLetters = !forceSpellLetters;
@@ -1531,14 +1780,28 @@
   });
   document.querySelectorAll('[data-close-modal]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      const m = document.getElementById(btn.dataset.closeModal);
+      const id = btn.dataset.closeModal;
+      if (id === 'modal-sequence') stopSequencePlayer();
+      const m = document.getElementById(id);
       if (m) m.hidden = true;
     });
   });
   document.querySelectorAll('.modal-backdrop').forEach((m) => {
     m.addEventListener('click', (e) => {
-      if (e.target === m) m.hidden = true;
+      if (e.target === m) {
+        if (m.id === 'modal-sequence') stopSequencePlayer();
+        m.hidden = true;
+      }
     });
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      const seqModal = document.getElementById('modal-sequence');
+      if (seqModal && !seqModal.hidden) {
+        stopSequencePlayer();
+        seqModal.hidden = true;
+      }
+    }
   });
 
   // PWA Install & Service Worker

@@ -69,9 +69,10 @@ $v = max(
   <!-- Navigation Tabs -->
   <nav class="mode-tabs" role="tablist">
     <button type="button" class="tab-btn active" data-tab="learn" role="tab">🎓 <span data-i18n="tab_learn">Aprender</span></button>
+    <button type="button" class="tab-btn tab-btn-featured" data-tab="bridge" role="tab">✍️ <span data-i18n="tab_bridge">Tradutor &amp; Voz</span></button>
+    <button type="button" class="tab-btn" data-tab="dict" role="tab">📖 <span data-i18n="tab_dict_short">Dicionário</span></button>
     <button type="button" class="tab-btn" data-tab="kit" role="tab">🤝 <span data-i18n="tab_kit">Kit Boas-Vindas</span></button>
     <button type="button" class="tab-btn" data-tab="arcade" role="tab">⚡ <span data-i18n="tab_arcade">Arcade</span></button>
-    <button type="button" class="tab-btn" data-tab="dict" role="tab">📖 <span data-i18n="tab_dict">Dicionário &amp; Ponte</span></button>
     <button type="button" class="tab-btn" data-tab="l2" role="tab">🔄 <span data-i18n="tab_l2">Português L2</span></button>
   </nav>
 
@@ -81,17 +82,29 @@ $v = max(
       <div id="trails-showcase" class="trails-showcase">
         <div class="trails-header">
           <div class="trails-heading">
-            <span class="trails-pill" data-i18n="trails_badge">✨ 47 Categorias • 567 Sinais</span>
+            <span class="trails-pill" data-i18n="trails_badge">✨ 53 Categorias • 771 Sinais</span>
             <span class="trails-hint" data-i18n="trails_hint">Escolha um tema e explore Libras com a Bia</span>
           </div>
           <div class="trails-controls">
             <button type="button" id="btn-trails-prev" class="scroll-arrow" aria-label="Anterior">‹</button>
             <button type="button" id="btn-trails-next" class="scroll-arrow" aria-label="Próximo">›</button>
-            <button type="button" id="btn-toggle-all-trails" class="mini-btn trails-all-btn">📂 <span data-i18n="trails_all">Ver Todas (47)</span></button>
+            <button type="button" id="btn-toggle-all-trails" class="mini-btn trails-all-btn">📂 <span data-i18n="trails_all">Ver Todas (53)</span></button>
           </div>
+        </div>
+        <div id="trails-search-wrap" class="trails-search-wrap" hidden>
+          <input type="search" id="trails-filter-input" placeholder="🔍 Filtrar categorias (ex.: Gírias, Regionalismos, Esportes)..." />
         </div>
         <div class="carousel-fade-wrap">
           <div id="trails-grid" class="trails-grid"></div>
+        </div>
+      </div>
+
+      <div class="home-bridge-bar">
+        <span class="home-bridge-label" data-i18n="home_bridge_lbl">✍️ Tradutor Rápido:</span>
+        <input type="text" id="home-bridge-input" placeholder="Digite uma frase para a Bia traduzir em Libras (ex.: Bom dia, estou com fome uai!)..." />
+        <div class="home-bridge-actions">
+          <button type="button" id="btn-home-bridge-go" class="primary-btn">✍️ <span data-i18n="home_bridge_go">Traduzir</span></button>
+          <button type="button" id="btn-home-bridge-voice" class="mini-btn">🎙️ <span data-i18n="voice_btn">Falar</span></button>
         </div>
       </div>
 
@@ -243,16 +256,26 @@ $v = max(
       </div>
     </section>
 
-    <!-- TAB 4: DICIONÁRIO & PONTE RÁPIDA -->
-    <section id="panel-dict" class="tab-panel" hidden>
+    <!-- TAB 2: TRADUTOR DE FRASES, NOMES & VOZ -->
+    <section id="panel-bridge" class="tab-panel" hidden>
       <div class="card speller-card">
-        <h2 data-i18n="speller_title">✍️ Soletrador de Nomes &amp; Ponte por Voz</h2>
-        <p class="muted" data-i18n="speller_desc">Digite seu nome ou fale uma frase curta para montar a sequência visual em Libras e baixar um cartão PNG!</p>
+        <h2 data-i18n="speller_title">✍️ Tradutor de Frases, Nomes &amp; Voz</h2>
+        <p class="muted" data-i18n="speller_desc">Digite ou cole um texto longo (ou fale no microfone) para a Bia traduzir em sequência de Libras!</p>
         <div class="speller-controls">
-          <input type="text" id="speller-input" maxlength="1500" placeholder="Digite seu nome ou frase (ex.: Fabiano, Oi tudo bem)..." />
-          <button type="button" id="btn-voice-bridge" class="mini-btn">🎙️ <span data-i18n="voice_btn">Falar</span></button>
-          <button type="button" id="btn-spell-letters" class="mini-btn">🔤 <span data-i18n="spell_letters">Só soletrar</span></button>
-          <button type="button" id="btn-export-speller" class="primary-btn">📸 <span data-i18n="export_png">Baixar Cartão PNG</span></button>
+          <textarea id="speller-input" rows="3" maxlength="3000" placeholder="Digite ou cole uma frase longa ou texto completo para a Bia traduzir em Libras..."></textarea>
+          <div class="speller-actions">
+            <button type="button" id="btn-play-speller" class="primary-btn">▶ <span data-i18n="play_seq">Reproduzir em Sequência</span></button>
+            <button type="button" id="btn-voice-bridge" class="mini-btn">🎙️ <span data-i18n="voice_btn">Falar</span></button>
+            <button type="button" id="btn-spell-letters" class="mini-btn">🔤 <span data-i18n="spell_letters">Só soletrar</span></button>
+            <button type="button" id="btn-export-speller" class="mini-btn">📸 <span data-i18n="export_png">Baixar Cartão PNG</span></button>
+            <button type="button" id="btn-clear-speller" class="mini-btn">🗑️ <span data-i18n="clear_btn">Limpar</span></button>
+          </div>
+        </div>
+        <div class="speller-examples">
+          <button type="button" class="speller-ex-chip" data-phrase="Bom dia! Tudo bem com você?">🌅 Bom dia! Tudo bem?</button>
+          <button type="button" class="speller-ex-chip" data-phrase="Quero aprender mais sobre Libras, você me ensina?">🤟 Quero aprender Libras</button>
+          <button type="button" class="speller-ex-chip" data-phrase="Hoje vou pra escola estudar bastante, depois quero jantar, uai!">🤠 Estou estudando uai!</button>
+          <button type="button" class="speller-ex-chip" data-phrase="Ele farmou aura no six seven!">🔥 Farmar aura no six seven</button>
         </div>
         <div id="speller-stats" class="speller-stats"></div>
         <div id="speller-strip" class="speller-strip"></div>
@@ -263,22 +286,30 @@ $v = max(
         <p class="muted" data-i18n="pocket_desc">Precisa se comunicar agora? Toque em uma frase pronta para exibir os sinais em tela cheia.</p>
         <div id="pocket-grid" class="pocket-grid"></div>
       </div>
+    </section>
+
+    <!-- TAB 3: DICIONÁRIO VISUAL -->
+    <section id="panel-dict" class="tab-panel" hidden>
+      <div class="card">
+        <div class="dict-head">
+          <h2 data-i18n="dict_title">📖 Dicionário Visual (771 Sinais)</h2>
+          <div class="dict-actions">
+            <button type="button" id="btn-print-alphabet" class="mini-btn">🖨️ <span data-i18n="print_alpha">Pôster A4 Alfabeto</span></button>
+            <select id="dict-trail-filter" aria-label="Filtrar por categoria"></select>
+            <input type="search" id="dict-search" placeholder="🔍 Buscar sinal..." />
+          </div>
+        </div>
+        <div id="dict-status-bar" class="dict-status-bar"></div>
+        <div id="dict-grid" class="dict-grid"></div>
+        <div id="dict-sentinel" class="dict-sentinel">
+          <button type="button" id="btn-dict-more" class="mini-btn" hidden>Carregar mais sinais</button>
+        </div>
+      </div>
 
       <div class="card" style="margin-top:14px;">
         <h2 data-i18n="grammar_title">🧩 Português vs. Gramática da Libras</h2>
         <p class="muted" data-i18n="grammar_desc">Veja por que Libras não é "Português sinalizado" — tempo e tópico vêm primeiro.</p>
         <div id="grammar-list" class="grammar-list"></div>
-      </div>
-
-      <div class="card" style="margin-top:14px;">
-        <div class="dict-head">
-          <h2 data-i18n="dict_title">📖 Dicionário Visual (567 Sinais)</h2>
-          <div class="dict-actions">
-            <button type="button" id="btn-print-alphabet" class="mini-btn">🖨️ <span data-i18n="print_alpha">Pôster A4 Alfabeto</span></button>
-            <input type="search" id="dict-search" placeholder="🔍 Buscar sinal..." />
-          </div>
-        </div>
-        <div id="dict-grid" class="dict-grid"></div>
       </div>
     </section>
 
@@ -378,6 +409,34 @@ $v = max(
       </div>
       <canvas id="pocket-canvas" style="width:100%;height:260px;border-radius:12px;"></canvas>
       <div id="pocket-sign-chips" class="pocket-sign-chips"></div>
+    </div>
+  </div>
+
+  <!-- Modal Reproduzir em Sequência -->
+  <div id="modal-sequence" class="modal-backdrop" hidden>
+    <div class="modal-card seq-modal-card">
+      <div class="modal-head">
+        <h2 data-i18n="seq_title">▶ Tradução em Sequência</h2>
+        <div style="display:flex;align-items:center;gap:10px;">
+          <span id="seq-counter" class="trails-pill">1 / 1</span>
+          <button type="button" class="modal-close" data-close-modal="modal-sequence">✕</button>
+        </div>
+      </div>
+      <div class="seq-stage">
+        <img id="seq-img" class="seq-img" alt="" />
+        <div id="seq-caption" class="seq-caption"></div>
+        <div class="seq-progress"><div id="seq-progress-bar"></div></div>
+      </div>
+      <div class="seq-controls">
+        <button type="button" id="btn-seq-prev" class="mini-btn" aria-label="Anterior">⏮</button>
+        <button type="button" id="btn-seq-toggle" class="primary-btn">⏸ Pausar</button>
+        <button type="button" id="btn-seq-next" class="mini-btn" aria-label="Próximo">⏭</button>
+        <div class="seq-speeds">
+          <button type="button" class="mini-btn seq-speed-btn" data-seq-speed="1400">0.5x</button>
+          <button type="button" class="mini-btn seq-speed-btn active" data-seq-speed="900">1x</button>
+          <button type="button" class="mini-btn seq-speed-btn" data-seq-speed="550">1.5x</button>
+        </div>
+      </div>
     </div>
   </div>
 
