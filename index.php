@@ -81,13 +81,13 @@ $v = max(
       <div id="trails-showcase" class="trails-showcase">
         <div class="trails-header">
           <div class="trails-heading">
-            <span class="trails-pill" data-i18n="trails_badge">✨ 43 Categorias • 489 Sinais</span>
+            <span class="trails-pill" data-i18n="trails_badge">✨ 47 Categorias • 567 Sinais</span>
             <span class="trails-hint" data-i18n="trails_hint">Escolha um tema e explore Libras com a Bia</span>
           </div>
           <div class="trails-controls">
             <button type="button" id="btn-trails-prev" class="scroll-arrow" aria-label="Anterior">‹</button>
             <button type="button" id="btn-trails-next" class="scroll-arrow" aria-label="Próximo">›</button>
-            <button type="button" id="btn-toggle-all-trails" class="mini-btn trails-all-btn">📂 <span data-i18n="trails_all">Ver Todas (43)</span></button>
+            <button type="button" id="btn-toggle-all-trails" class="mini-btn trails-all-btn">📂 <span data-i18n="trails_all">Ver Todas (47)</span></button>
           </div>
         </div>
         <div class="carousel-fade-wrap">
@@ -249,7 +249,7 @@ $v = max(
         <h2 data-i18n="speller_title">✍️ Soletrador de Nomes &amp; Ponte por Voz</h2>
         <p class="muted" data-i18n="speller_desc">Digite seu nome ou fale uma frase curta para montar a sequência visual em Libras e baixar um cartão PNG!</p>
         <div class="speller-controls">
-          <input type="text" id="speller-input" maxlength="80" placeholder="Digite seu nome ou frase (ex.: Fabiano, Oi tudo bem)..." />
+          <input type="text" id="speller-input" maxlength="1500" placeholder="Digite seu nome ou frase (ex.: Fabiano, Oi tudo bem)..." />
           <button type="button" id="btn-voice-bridge" class="mini-btn">🎙️ <span data-i18n="voice_btn">Falar</span></button>
           <button type="button" id="btn-spell-letters" class="mini-btn">🔤 <span data-i18n="spell_letters">Só soletrar</span></button>
           <button type="button" id="btn-export-speller" class="primary-btn">📸 <span data-i18n="export_png">Baixar Cartão PNG</span></button>
@@ -272,7 +272,7 @@ $v = max(
 
       <div class="card" style="margin-top:14px;">
         <div class="dict-head">
-          <h2 data-i18n="dict_title">📖 Dicionário Visual (489 Sinais)</h2>
+          <h2 data-i18n="dict_title">📖 Dicionário Visual (567 Sinais)</h2>
           <div class="dict-actions">
             <button type="button" id="btn-print-alphabet" class="mini-btn">🖨️ <span data-i18n="print_alpha">Pôster A4 Alfabeto</span></button>
             <input type="search" id="dict-search" placeholder="🔍 Buscar sinal..." />
