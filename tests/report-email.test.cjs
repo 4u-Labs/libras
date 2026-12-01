@@ -53,3 +53,12 @@ test('SMTP configuration is reused without importing portal code and plaintext t
   assert.deepEqual(result.keys,['SMTP_HOST','SMTP_PORT','SMTP_SECURE','SMTP_USER','SMTP_PASS']);
   assert.equal(result.user,'test-user');assert.equal(result.insecure,false);
 });
+
+test('SMTP sender follows the authenticated server identity while recipient stays fixed', () => {
+  const result=php(`echo json_encode([
+    libras_report_sender(['SMTP_USER'=>'sender@gmail.com']),
+    libras_report_sender(['SMTP_USER'=>'sender@gmail.com','SMTP_FROM'=>'alias@example.com']),
+    libras_report_sender(['SMTP_USER'=>'sender@gmail.com','SMTP_FROM'=>"bad@example.com\\r\\nBcc:evil@example.com"]),
+    libras_report_sender([])]);`);
+  assert.deepEqual(result,['sender@gmail.com','alias@example.com','sender@gmail.com','contato@4u.ia.br']);
+});

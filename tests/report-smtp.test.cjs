@@ -25,9 +25,9 @@ test('authenticated SMTP checks TLS, recipient, MIME message and rejection repli
  });
  server.on('tlsClientError',()=>{});
  await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
- const run=trust=>new Promise((resolve,rejectRun)=>{
+ const run=(trust,sender=null)=>new Promise((resolve,rejectRun)=>{
   const port=server.address().port;
-  const code=`require ${JSON.stringify(path.join(__dirname,'../report-service.php'))}; $r=['signId'=>'GRIPE','category'=>'image','message'=>'Synthetic local test only','name'=>'','email'=>'','lang'=>'en'];echo json_encode(libras_report_smtp(libras_report_envelope($r,'TEST0001'),['SMTP_HOST'=>'localhost','SMTP_PORT'=>'${port}','SMTP_SECURE'=>'ssl','SMTP_USER'=>'test-user','SMTP_PASS'=>'test-password']));`;
+  const code=`require ${JSON.stringify(path.join(__dirname,'../report-service.php'))}; $r=['signId'=>'GRIPE','category'=>'image','message'=>'Synthetic local test only','name'=>'','email'=>'','lang'=>'en'];echo json_encode(libras_report_smtp(libras_report_envelope($r,'TEST0001'),['SMTP_HOST'=>'localhost','SMTP_PORT'=>'${port}','SMTP_SECURE'=>'ssl','SMTP_USER'=>'test-user','SMTP_PASS'=>'test-password'${sender ? ", 'SMTP_FROM'=>" + JSON.stringify(sender) : ''}]));`;
   const args=trust?['-d',`openssl.cafile=${cert}`,'-r',code]:['-r',code];
   const child=spawn('php',args);let output='';child.stdout.on('data',chunk=>output+=chunk);child.on('error',rejectRun);child.on('exit',status=>status===0?resolve(JSON.parse(output)):rejectRun(new Error('PHP failed')));
  });
@@ -37,6 +37,9 @@ test('authenticated SMTP checks TLS, recipient, MIME message and rejection repli
   assert.ok(commands.includes('MAIL FROM:<contato@4u.ia.br>'));assert.ok(commands.includes('RCPT TO:<contato@4u.ia.br>'));
   assert.match(captured.join('\n'),/X-Libras-Report: TEST0001/);
   const body=captured.join('\n').split('\n\n').slice(1).join('\n');assert.match(Buffer.from(body,'base64').toString(),/Synthetic local test only/);
+  commands=[];captured=[];assert.equal(await run(true,'sender@gmail.com'),true);
+  assert.ok(commands.includes('MAIL FROM:<sender@gmail.com>'));assert.ok(commands.includes('RCPT TO:<contato@4u.ia.br>'));
+  assert.match(captured.join('\n'),/From: Libras Facil <sender@gmail.com>/);
   reject=true;assert.equal(await run(true),false,'authentication rejection must fail the report');
   reject='disabled';assert.equal(await run(true),false,'outbound-disabled provider must never be reported as sent');
  }finally{for(const socket of sockets)socket.destroy();await new Promise(resolve=>server.close(resolve));fs.rmSync(dir,{recursive:true,force:true});}

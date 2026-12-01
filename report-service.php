@@ -166,7 +166,7 @@ function libras_report_origin_allowed(array $server): bool
 /** Reuse the portal's existing SMTP settings without loading its API or copying secrets. */
 function libras_report_smtp_config(?string $envFile = null): ?array
 {
-    $keys = ['SMTP_HOST', 'SMTP_PORT', 'SMTP_SECURE', 'SMTP_USER', 'SMTP_PASS'];
+    $keys = ['SMTP_HOST', 'SMTP_PORT', 'SMTP_SECURE', 'SMTP_USER', 'SMTP_PASS', 'SMTP_FROM'];
     $config = [];
     $envFile ??= dirname(__DIR__, 2) . '/.env';
     if (is_readable($envFile)) {
@@ -185,9 +185,21 @@ function libras_report_smtp_config(?string $envFile = null): ?array
     return $config + ['SMTP_PORT' => '587', 'SMTP_SECURE' => 'tls'];
 }
 
+/** Use only the trusted server configuration for the outgoing identity. */
+function libras_report_sender(array $config): string
+{
+    foreach (['SMTP_FROM', 'SMTP_USER'] as $key) {
+        $value = $config[$key] ?? '';
+        if (is_string($value) && !preg_match('/[\r\n]/', $value) && filter_var($value, FILTER_VALIDATE_EMAIL)) return $value;
+    }
+    return 'contato@4u.ia.br';
+}
+
 /** Native authenticated SMTP, with TLS verification and strict reply checks. */
 function libras_report_smtp(array $envelope, array $config, ?callable $diagnostic = null): bool
 {
+    $sender = libras_report_sender($config);
+    $envelope['headers']['From'] = 'Libras Facil <' . $sender . '>';
     $host = $config['SMTP_HOST'];
     $port = filter_var($config['SMTP_PORT'], FILTER_VALIDATE_INT, ['options' => ['min_range' => 1, 'max_range' => 65535]]);
     $secure = strtolower($config['SMTP_SECURE']);
@@ -236,7 +248,7 @@ function libras_report_smtp(array $envelope, array $config, ?callable $diagnosti
         $expect($write('AUTH LOGIN'), '334');
         $expect($write(base64_encode($config['SMTP_USER'])), '334');
         $expect($write(base64_encode($config['SMTP_PASS'])), '235');
-        $expect($write('MAIL FROM:<contato@4u.ia.br>'), '250');
+        $expect($write('MAIL FROM:<' . $sender . '>'), '250');
         $recipient = $write('RCPT TO:<contato@4u.ia.br>');
         if (!str_starts_with($recipient, '250') && !str_starts_with($recipient, '251')) return false;
         $expect($write('DATA'), '354');
