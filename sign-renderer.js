@@ -15,7 +15,7 @@
   }
 
   function signImgUrl(signId) {
-    return 'assets/signs-2d/' + (signId === 'Ç' ? 'CEDILHA' : signId) + '.webp?v=37';
+    return 'assets/signs-2d/' + (signId === 'Ç' ? 'CEDILHA' : signId) + '.webp?v=38';
   }
 
   function get2DImage(signId) {

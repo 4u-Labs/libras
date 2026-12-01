@@ -45,7 +45,7 @@ test('all 48 marked cultural references disclose regional variation in both lang
     const s=SIGN_MAP[id];assert.ok(s,id);
     assert.match(s.regionPt,/Variação regional/,id);
     assert.match(s.regionEn,/Regional variation/,id);
-    assert.match(s.params.handshapePt,/Variação regional/,id);
-    assert.match(s.params.handshapeEn,/Regional variation/,id);
+    assert.doesNotMatch(s.params.handshapePt,/Variação regional:/,id);
+    assert.doesNotMatch(s.params.handshapeEn,/Regional variation:/,id);
   }
 });
