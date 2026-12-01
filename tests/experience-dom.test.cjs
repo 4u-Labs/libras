@@ -70,6 +70,18 @@ async function main(){
  postMode='success';submit('report-form');await new Promise(r=>setImmediate(r));
  assert.equal(sentBody.signId,'GRIPE');assert.equal(sentBody.csrf,'test-token');assert.equal($('report-status').dataset.tone,'success');
  checks.push('Report modal prefilled, transport failure preserves input, success confirmation');
+ $('dialog-report').close();
+ const footerEvent=new w.MouseEvent('click',{bubbles:true,cancelable:true});$('footer-support').dispatchEvent(footerEvent);
+ assert.equal(footerEvent.defaultPrevented,true);assert.equal($('dialog-report').open,true);
+ assert.equal($('report-title').textContent,'Fale com o suporte');assert.equal($('report-name').required,true);assert.equal($('report-email').required,true);
+ assert.equal($('report-category').closest('.form-field').hidden,true);
+ $('report-name').value='Visitante';$('report-email').value='reply@example.com';$('report-message').value='Dúvida geral sobre a utilização do aplicativo.';
+ submit('report-form');await new Promise(r=>setImmediate(r));
+ assert.equal(sentBody.kind,'support');assert.equal(sentBody.signId,'');assert.equal(sentBody.category,'support');assert.equal(sentBody.email,'reply@example.com');
+ assert.equal($('report-status').dataset.tone,'success');assert.equal($('btn-submit-report').textContent,'Enviar mensagem');
+ $('dialog-report').close();d.querySelector('#dict-grid [data-report="GRIPE"]').click();
+ assert.equal($('report-title').textContent,'Reportar problema');assert.equal($('report-name').required,false);assert.equal($('report-category').closest('.form-field').hidden,false);
+ checks.push('Footer support opens a general contact modal and submits without a sign; sign reports remain separate');
  $('dialog-report').close();click('btn-lang');assert.equal(d.documentElement.lang,'en');assert.equal($('tab-library').textContent.trim(),'☆ Library');
  click('tab-home');$('tab-home').dispatchEvent(new w.KeyboardEvent('keydown',{key:'ArrowRight',bubbles:true}));assert.equal($('tab-learn').getAttribute('aria-selected'),'true');
  assert.equal(d.activeElement.id,'tab-learn');assert.equal($('btn-lang').textContent,'EN | PT');

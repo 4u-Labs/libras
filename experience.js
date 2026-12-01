@@ -3,6 +3,7 @@
   'use strict';
   const TEXT = {
     pt: {
+      support_privacy: 'Ao enviar, sua mensagem, nome e e-mail serão enviados para fbr4g4@gmail.com para atendimento. Não inclua dados sensíveis. Requer internet.', support_sent: 'Mensagem recebida pelo servidor de e-mail. Obrigado! Referência: ', support_title: 'Fale com o suporte', support_intro: 'Envie sua dúvida, sugestão ou problema com o aplicativo.', name_label: 'Seu nome', email_label: 'E-mail para resposta', support_message: 'Mensagem', send_message: 'Enviar mensagem',
       more_tools: 'Mais ferramentas', home_tab: 'Início', search_tab: 'Buscar', communicate_tab: 'Comunicar', library_tab: 'Biblioteca',
       kit_tool: '🤝 Kit Boas-Vindas', arcade_tool: '⚡ Jogos', l2_tool: '🔄 Português L2',
       home_eyebrow: 'LIBRAS NO SEU DIA A DIA', home_title: 'Seu próximo sinal começa aqui.',
@@ -43,6 +44,7 @@
       delete_title: 'Excluir esta coleção?', delete_warning: 'Os sinais do catálogo e seus favoritos serão mantidos. Esta exclusão remove somente a coleção ',
     },
     en: {
+      support_privacy: 'Submitting sends your message, name and email to fbr4g4@gmail.com for support. Do not include sensitive data. Internet required.', support_sent: 'Message accepted by the mail server. Thank you! Reference: ', support_title: 'Contact support', support_intro: 'Send your question, suggestion or app issue.', name_label: 'Your name', email_label: 'Reply email', support_message: 'Message', send_message: 'Send message',
       more_tools: 'More tools', home_tab: 'Home', search_tab: 'Search', communicate_tab: 'Communicate', library_tab: 'Library',
       kit_tool: '🤝 Welcome Kit', arcade_tool: '⚡ Games', l2_tool: '🔄 Portuguese L2',
       home_eyebrow: 'LIBRAS IN YOUR DAILY LIFE', home_title: 'Your next sign starts here.',
@@ -86,8 +88,8 @@
   const escapeHtml = (value) => String(value ?? '').replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
 
   function reportMailto(report) {
-    const subject = `[Libras Fácil] Relato sobre ${report.signId}`;
-    const body = `Sinal: ${report.signLabel} (${report.signId})\nCategoria: ${report.category}\nNome: ${report.name || '-'}\nE-mail para resposta: ${report.email || '-'}\n\n${report.message}\n\nhttps://4u.ia.br/app/libras/`;
+    const subject = report.kind === 'support' ? '[Libras Fácil] Suporte geral' : `[Libras Fácil] Relato sobre ${report.signId}`;
+    const body = (report.kind === 'support' ? '' : `Sinal: ${report.signLabel} (${report.signId})\n`) + `Categoria: ${report.category}\nNome: ${report.name || '-'}\nE-mail para resposta: ${report.email || '-'}\n\n${report.message}\n\nhttps://4u.ia.br/app/libras/`;
     return 'mailto:fbr4g4@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
   }
 
@@ -101,6 +103,7 @@
     let collectionDraft = null;
     let confirmAction = null;
     let reportSign = null;
+    let reportMode = 'sign';
     let csrf = null;
     let noticeTimer = null;
     let reporting = false;
@@ -253,6 +256,7 @@
       document.querySelectorAll('[data-x-placeholder]').forEach((element) => { element.placeholder = t(element.dataset.xPlaceholder); });
       document.querySelectorAll('[data-x-aria]').forEach((element) => { element.setAttribute('aria-label', t(element.dataset.xAria)); });
       syncSign(); renderHomeSearch(); renderLibrary();
+      if ($('dialog-report').open) configureContact(reportMode === 'support');
       status('library-feedback', '');
     }
     async function fetchCsrf(signal) {
@@ -264,17 +268,38 @@
     }
     function openReport(id) {
       if (reporting || !Object.hasOwn(api.C.SIGN_MAP, id)) return;
-      if (reportSign !== id || $('report-status').dataset.tone === 'success') { $('report-form').reset(); status('report-status', ''); }
-      reportSign = id;
+      if (reportMode !== 'sign' || reportSign !== id || $('report-status').dataset.tone === 'success') { $('report-form').reset(); status('report-status', ''); }
+      reportSign = id; reportMode = 'sign'; configureContact(false);
       $('report-sign-summary').textContent = `${label(api.C.SIGN_MAP[id])} · ${id}`;
       $('btn-submit-report').disabled = false;
       showDialog('dialog-report');
       // A fresh no-store token is fetched only when needed, never cached offline.
       csrf = null;
     }
+    function configureContact(support) {
+      $('report-title').textContent = t(support ? 'support_title' : 'report_problem');
+      $('report-privacy').textContent = t(support ? 'support_privacy' : 'report_privacy');
+      $('report-category').closest('.form-field').hidden = support;
+      $('report-category').required = !support;
+      $('report-name').required = support; $('report-email').required = support;
+      document.querySelector('label[for="report-name"]').textContent = t(support ? 'name_label' : 'name_optional');
+      document.querySelector('label[for="report-email"]').textContent = t(support ? 'email_label' : 'email_optional');
+      document.querySelector('label[for="report-message"]').textContent = t(support ? 'support_message' : 'message_label');
+      $('btn-submit-report').textContent = t(support ? 'send_message' : 'send_report');
+    }
+    function openSupport() {
+      if (reporting) return;
+      if (reportMode !== 'support' || $('report-status').dataset.tone === 'success') {
+        $('report-form').reset(); status('report-status', '');
+      }
+      reportMode = 'support'; reportSign = null; csrf = null;
+      configureContact(true); $('report-sign-summary').textContent = t('support_intro');
+      showDialog('dialog-report'); $('report-name').focus();
+    }
+    $('footer-support').addEventListener('click', (event) => { event.preventDefault(); openSupport(); });
     async function submitReport(event) {
       event.preventDefault();
-      if (reporting || !reportSign) return;
+      if (reporting || (reportMode === 'sign' && !reportSign)) return;
       const message = $('report-message').value.trim();
       if (Array.from(message).length < 10 || !$('report-form').reportValidity()) {
         status('report-status', t('report_validation'), 'error'); return;
@@ -290,7 +315,7 @@
         const response = await fetch('./report.php', {
           method: 'POST', credentials: 'same-origin', cache: 'no-store', signal: controller.signal,
           headers: {'Content-Type': 'application/json', Accept: 'application/json'},
-          body: JSON.stringify({signId: reportSign, category: $('report-category').value, message,
+          body: JSON.stringify({kind: reportMode, signId: reportSign || '', category: reportMode === 'support' ? 'support' : $('report-category').value, message,
             name: $('report-name').value.trim(), email: $('report-email').value.trim(), website: $('report-website').value,
             lang: api.getLang(), csrf})
         });
@@ -302,13 +327,13 @@
             : response.status === 400 ? 'report_validation' : 'report_error'), 'error');
         } else {
           $('report-form').reset();
-          status('report-status', t('report_sent') + data.reference, 'success');
+          status('report-status', t(reportMode === 'support' ? 'support_sent' : 'report_sent') + data.reference, 'success');
         }
       } catch (_) { status('report-status', t('report_network'), 'error'); }
       finally {
         clearTimeout(timeout); reporting = false;
         $('btn-submit-report').disabled = false;
-        $('btn-submit-report').textContent = t('send_report');
+        $('btn-submit-report').textContent = t(reportMode === 'support' ? 'send_message' : 'send_report');
       }
     }
     // Delegation keeps every card action available after search/pagination.
@@ -376,11 +401,11 @@
     $('dialog-confirm').addEventListener('close', () => { confirmAction = null; });
     $('report-form').addEventListener('submit', submitReport);
     $('btn-report-email-app').addEventListener('click', () => {
-      if (!reportSign || !$('report-form').reportValidity()) return;
+      if ((reportMode === 'sign' && !reportSign) || !$('report-form').reportValidity()) return;
       if (Array.from($('report-message').value.trim()).length < 10) { status('report-status', t('report_validation'), 'error'); return; }
       const link = document.createElement('a');
-      link.href = reportMailto({signId: reportSign, signLabel: label(api.C.SIGN_MAP[reportSign]),
-        category: $('report-category').selectedOptions[0].textContent, message: $('report-message').value.trim(),
+      link.href = reportMailto({kind: reportMode, signId: reportSign || '', signLabel: reportSign ? label(api.C.SIGN_MAP[reportSign]) : '',
+        category: reportMode === 'support' ? t('support_title') : $('report-category').selectedOptions[0].textContent, message: $('report-message').value.trim(),
         name: $('report-name').value.trim(), email: $('report-email').value.trim()});
       document.body.append(link); link.click(); link.remove();
       status('report-status', t('email_draft'));
@@ -418,7 +443,8 @@
         event.preventDefault(); api.switchTab(buttons[target].dataset.tab); buttons[target].focus();
       });
     });
-    return {refresh, updateHome, syncSign, renderLibrary, card, notify};
+    if (new URLSearchParams(root.location.search).get('contact') === '1') openSupport();
+    return {refresh, updateHome, syncSign, renderLibrary, card, notify, openSupport};
   }
   root.LibrasExperience = {init, escapeHtml, reportMailto, TEXT};
   if (typeof module !== 'undefined' && module.exports) module.exports = {escapeHtml, reportMailto, TEXT};

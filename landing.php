@@ -461,7 +461,7 @@ $v = max(
       <a href="./">App Libras Fácil</a>
       <a href="privacidade.php" data-i18n="f_priv">Privacidade</a>
       <a href="termos.php" data-i18n="f_term">Termos</a>
-      <a href="suporte.php" data-i18n="f_sup">Suporte</a>
+      <a href="index.php?contact=1" data-i18n="f_sup">Suporte</a>
       <span>•</span>
       <a href="https://4u.ia.br/" target="_blank" rel="noopener">Portal 4U</a>
       <a href="https://4u.ia.br/loja/index.php" target="_blank" rel="noopener">Loja de Apps</a>

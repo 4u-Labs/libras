@@ -14,7 +14,7 @@ function libras_report_length(string $value): int
 
 function libras_report_validate(array $input, array $manifest): array
 {
-    foreach (['signId', 'category', 'message', 'name', 'email', 'website', 'lang'] as $key) {
+    foreach (['signId', 'category', 'message', 'name', 'email', 'website', 'lang', 'kind'] as $key) {
         if (isset($input[$key]) && !is_string($input[$key])) {
             return libras_report_error('invalid_request');
         }
@@ -22,12 +22,14 @@ function libras_report_validate(array $input, array $manifest): array
     if (trim($input['website'] ?? '') !== '') {
         return libras_report_error('invalid_request');
     }
+    $kind = $input['kind'] ?? 'sign';
+    if (!in_array($kind, ['sign', 'support'], true)) return libras_report_error('invalid_request');
     $signId = trim($input['signId'] ?? '');
-    if (!isset($manifest[$signId]) || !preg_match('/^[A-Z0-9_Ç]+$/uD', $signId)) {
+    if (($kind === 'support' && $signId !== '') || ($kind === 'sign' && (!isset($manifest[$signId]) || !preg_match('/^[A-Z0-9_Ç]+$/uD', $signId)))) {
         return libras_report_error('invalid_sign');
     }
     $category = $input['category'] ?? '';
-    if (!in_array($category, ['image', 'meaning', 'explanation', 'regional', 'other'], true)) {
+    if (($kind === 'support' && $category !== 'support') || ($kind === 'sign' && !in_array($category, ['image', 'meaning', 'explanation', 'regional', 'other'], true))) {
         return libras_report_error('invalid_category');
     }
     $message = trim($input['message'] ?? '');
@@ -42,10 +44,11 @@ function libras_report_validate(array $input, array $manifest): array
     if ($email !== '' && (strlen($email) > 254 || !filter_var($email, FILTER_VALIDATE_EMAIL) || preg_match('/[\r\n]/', $email))) {
         return libras_report_error('invalid_email');
     }
+    if ($kind === 'support' && ($name === '' || $email === '')) return libras_report_error('contact_required');
     if (preg_match('/[\x00-\x08\x0B\x0C\x0E-\x1F\x7F]/', $message . $name . $email)) {
         return libras_report_error('invalid_request');
     }
-    return ['data' => compact('signId', 'category', 'message', 'name', 'email') + ['lang' => ($input['lang'] ?? '') === 'en' ? 'en' : 'pt']];
+    return ['data' => compact('signId', 'category', 'message', 'name', 'email', 'kind') + ['lang' => ($input['lang'] ?? '') === 'en' ? 'en' : 'pt']];
 }
 
 /** The fixed destination cannot be changed by the request. No user text is used as a header. */
@@ -54,11 +57,12 @@ function libras_report_envelope(array $report, string $reference): array
     $categories = [
         'image' => 'Imagem / Image', 'meaning' => 'Significado / Meaning',
         'explanation' => 'Explicação / Explanation', 'regional' => 'Variação regional / Regional variation',
-        'other' => 'Outro / Other',
+        'other' => 'Outro / Other', 'support' => 'Suporte geral / General support',
     ];
-    $subject = '[Libras Facil] Relato ' . $reference . ' - ' . $report['signId'];
-    $body = "Relato de problema — Libras Fácil\n\n"
-        . "Referência: {$reference}\nSinal: {$report['signId']}\n"
+    $support = ($report['kind'] ?? 'sign') === 'support';
+    $subject = '[Libras Facil] ' . ($support ? 'Suporte ' . $reference : 'Relato ' . $reference . ' - ' . $report['signId']);
+    $body = ($support ? "Contato de suporte — Libras Fácil\n\n" : "Relato de problema — Libras Fácil\n\n")
+        . "Referência: {$reference}\n" . ($support ? '' : "Sinal: {$report['signId']}\n")
         . 'Categoria: ' . $categories[$report['category']] . "\n"
         . 'Nome: ' . ($report['name'] !== '' ? $report['name'] : '(não informado)') . "\n"
         . 'E-mail de retorno: ' . ($report['email'] !== '' ? $report['email'] : '(não informado)') . "\n"

@@ -62,3 +62,13 @@ test('SMTP sender follows the authenticated server identity while recipient stay
     libras_report_sender([])]);`);
   assert.deepEqual(result,['sender@gmail.com','alias@example.com','sender@gmail.com','fbr4g4@gmail.com']);
 });
+test('general support accepts contact details without requiring or inventing a sign', () => {
+  const result=php(`$good=['kind'=>'support','category'=>'support','signId'=>'','name'=>'Visitante','email'=>'reply@example.com','message'=>'Tenho uma dúvida sobre o aplicativo.'];
+    $ok=libras_report_validate($good,[]);$out=['validated'=>$ok,'mail'=>libras_report_envelope($ok['data'],'SUPPORT001'),'errors'=>[]];
+    foreach([['name'=>''],['email'=>''],['kind'=>'unknown'],['signId'=>'GRIPE'],['category'=>'image']] as $change)$out['errors'][]=libras_report_validate(array_merge($good,$change),['GRIPE'=>[]]);echo json_encode($out);`);
+  assert.equal(result.validated.data.kind,'support');
+  assert.equal(result.mail.to,'fbr4g4@gmail.com');
+  const body=Buffer.from(result.mail.body,'base64').toString();assert.match(body,/Contato de suporte/);assert.doesNotMatch(body,/Sinal:/);
+  assert.equal(result.mail.headers['Reply-To'],'reply@example.com');
+  for(const error of result.errors)assert.equal(error.body.ok,false);
+});

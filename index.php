@@ -382,7 +382,7 @@ $v = max(
       <a href="landing.php" data-i18n="about_link">Sobre</a>
       <a href="privacidade.php" data-i18n="privacy_link">Privacidade</a>
       <a href="termos.php" data-i18n="terms_link">Termos</a>
-      <a href="suporte.php" data-i18n="support_link">Suporte</a>
+      <a href="suporte.php" id="footer-support" data-i18n="support_link">Suporte</a>
       <span class="sep">•</span>
       <a href="https://github.com/4u-Labs" target="_blank" rel="noopener">GitHub</a>
       <a href="https://4u-labs.github.io/" target="_blank" rel="noopener">Blog Dev</a>

@@ -66,7 +66,7 @@ header("Expires: 0");
       </div>
     </div>
   </main>
-  <footer>© <?php echo date('Y'); ?> Fabiano Braga // 4u-Labs • <a href="privacidade.php">Privacidade</a> <a href="termos.php">Termos</a> <a href="suporte.php">Suporte</a></footer>
+  <footer>© <?php echo date('Y'); ?> Fabiano Braga // 4u-Labs • <a href="privacidade.php">Privacidade</a> <a href="termos.php">Termos</a> <a href="index.php?contact=1">Suporte</a></footer>
   <script>
     (() => {
       function choose(language) {

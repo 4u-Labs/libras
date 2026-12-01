@@ -42,6 +42,6 @@ header("Expires: 0");
       <p>O aplicativo é fornecido gratuitamente, sem anúncios e "como está". Consulte também <a href="https://4u.ia.br/termos.html" style="color:#2dd4bf;">4u.ia.br/termos.html</a>.</p>
     </div>
   </main>
-  <footer>© <?php echo date('Y'); ?> Fabiano Braga // 4u-Labs • <a href="privacidade.php">Privacidade</a> <a href="termos.php">Termos</a> <a href="suporte.php">Suporte</a></footer>
+  <footer>© <?php echo date('Y'); ?> Fabiano Braga // 4u-Labs • <a href="privacidade.php">Privacidade</a> <a href="termos.php">Termos</a> <a href="index.php?contact=1">Suporte</a></footer>
 </body>
 </html>
