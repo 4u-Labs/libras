@@ -16,7 +16,7 @@
       install: '📲 Instalar App',
       donate: '♡ Apoiar',
       help: '❓ Ajuda',
-      privacy_strip: '🔒 100% no navegador — sua câmera nunca é gravada nem enviada para servidores.',
+      privacy_strip: '🔒 Sua câmera fica no seu dispositivo — não gravamos nem enviamos imagens.',
       exit_kit: 'Sair do Kit',
       tab_learn: 'Aprender',
       tab_bridge: 'Tradutor & Voz',
@@ -109,7 +109,7 @@
       install: '📲 Install App',
       donate: '♡ Donate',
       help: '❓ Help',
-      privacy_strip: '🔒 100% in-browser — your webcam is never recorded or sent to any server.',
+      privacy_strip: '🔒 Your camera stays on your device — images are never recorded or uploaded.',
       exit_kit: 'Exit Kit',
       tab_learn: 'Learn',
       tab_bridge: 'Translator & Voice',
@@ -211,17 +211,19 @@
   function loadProgress() {
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
-      if (raw) return JSON.parse(raw);
+      if (raw) return window.LibrasLibrary.normalizeProgress(JSON.parse(raw), C.SIGN_MAP);
     } catch (_) {}
-    return { xp: 0, streak: 1, handedness: 'right', done: [] };
+    return window.LibrasLibrary.normalizeProgress({}, C.SIGN_MAP);
   }
   const prog = loadProgress();
+  let experience = null;
   function saveProgress() {
-    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(prog)); } catch (_) {}
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(prog)); return true; } catch (_) { return false; }
   }
 
-  let currentTrailId = C.TRAILS[0].id;
-  let currentSign = C.SIGNS[0];
+  let currentTrailId = prog.lastTrailId || C.TRAILS[0].id;
+  let currentSign = C.SIGN_MAP[prog.lastSignId] || C.SIGNS.find((sign) => sign.trail === currentTrailId) || C.SIGNS[0];
+  currentTrailId = currentSign.trail;
   let customKit = null; // { title, signIds }
   let activeSpeed = 1.0;
   let cameraAngle = 'front';
@@ -268,6 +270,7 @@
     saveProgress();
     document.getElementById('xp-val').textContent = prog.xp;
     document.getElementById('streak-val').textContent = prog.streak;
+    if (experience) experience.updateHome();
   }
 
   // --- Learn Tab ---
@@ -415,6 +418,10 @@
 
   function selectSign(sign) {
     currentSign = sign;
+    prog.lastSignId = sign.id;
+    prog.lastTrailId = sign.trail;
+    saveProgress();
+    if (experience) experience.syncSign();
     holdFrames = 0;
     signAwarded = false;
     document.getElementById('eval-bar-fill').style.width = '0%';
@@ -579,26 +586,38 @@
 
   const selectedKitIds = new Set(['OI', 'OBRIGADO', 'AGUA', 'FAMILIA', 'AMIGO', 'AJUDA']);
 
+  let kitVisibleCount = 72;
   function renderKitPicker() {
     const picker = document.getElementById('kit-picker');
     const mCls = mirrorCls();
-    picker.innerHTML = C.SIGNS.map((s) => {
+    const matches = searchCatalog(document.getElementById('kit-search')?.value || '');
+    document.getElementById('kit-search-status').textContent = lang === 'en'
+      ? `${matches.length} signs · ${Math.min(kitVisibleCount, matches.length)} shown`
+      : `${matches.length} sinais · ${Math.min(kitVisibleCount, matches.length)} exibidos`;
+    document.getElementById('btn-kit-more').hidden = kitVisibleCount >= matches.length;
+    picker.innerHTML = matches.slice(0, kitVisibleCount).map((s) => {
       const sel = selectedKitIds.has(s.id) ? 'selected' : '';
       const lbl = lang === 'en' ? s.labelEn : s.label;
-      return `<button type="button" class="kit-chip ${sel}" data-id="${s.id}"><img class="kit-thumb ${mCls}" src="${getSignThumb(s.id)}" alt="${lbl}" loading="lazy" /><span>${lbl}</span></button>`;
+      return `<button type="button" class="kit-chip ${sel}" data-id="${s.id}" aria-pressed="${selectedKitIds.has(s.id)}"><img class="kit-thumb ${mCls}" src="${getSignThumb(s.id)}" alt="${lbl}" loading="lazy" /><span>${lbl}</span></button>`;
     }).join('');
     document.getElementById('kit-selected-count').textContent = selectedKitIds.size;
-    document.getElementById('btn-launch-kit').disabled = selectedKitIds.size < 2;
+    document.getElementById('btn-launch-kit').disabled = selectedKitIds.size < 3;
+    document.getElementById('btn-gen-kit').disabled = selectedKitIds.size < 3;
+    document.getElementById('btn-print-kit').disabled = selectedKitIds.size < 3;
 
     picker.querySelectorAll('.kit-chip').forEach((btn) => {
       btn.addEventListener('click', () => {
         const id = btn.dataset.id;
         if (selectedKitIds.has(id)) selectedKitIds.delete(id);
         else if (selectedKitIds.size < 12) selectedKitIds.add(id);
+        else experience?.notify(lang === 'en' ? 'A Kit holds up to 12 signs.' : 'O Kit comporta até 12 sinais.');
         renderKitPicker();
       });
     });
   }
+
+  document.getElementById('kit-search').addEventListener('input', () => { kitVisibleCount = 72; renderKitPicker(); });
+  document.getElementById('btn-kit-more').addEventListener('click', () => { kitVisibleCount += 72; renderKitPicker(); });
 
   function encodeKitPayload(obj) {
     const json = JSON.stringify(obj);
@@ -620,7 +639,7 @@
     const title = (document.getElementById('kit-author-name').value || '').trim() ||
       (lang === 'en' ? 'Welcome! Practice these signs with me' : 'Oi! Aprenda esses sinais para conversar comigo');
     const ids = Array.from(selectedKitIds);
-    if (ids.length < 2) return;
+    if (ids.length < 3) return;
     const token = encodeKitPayload({ t: title, s: ids });
     const url = `${window.location.origin}${window.location.pathname}?kit=${token}`;
     document.getElementById('kit-url-output').value = url;
@@ -642,6 +661,8 @@
   });
 
   function activateCustomKit(title, ids) {
+    ids = [...new Set(ids)].filter((id) => Object.prototype.hasOwnProperty.call(C.SIGN_MAP, id));
+    if (!ids.length) return;
     customKit = { title, signIds: ids };
     const banner = document.getElementById('context-banner');
     document.getElementById('context-banner-text').textContent = `🤝 ${title} (${ids.length} ${lang === 'en' ? 'signs' : 'sinais'})`;
@@ -754,7 +775,7 @@
             if (sg) pocketRenderer.setSign(sg);
           });
         });
-        document.getElementById('modal-pocket').hidden = false;
+        openAppModal('modal-pocket');
       });
     });
 
@@ -801,13 +822,8 @@
     const grid = document.getElementById('dict-grid');
     if (!grid || dictShown >= dictFiltered.length) return;
     const next = dictFiltered.slice(dictShown, dictShown + DICT_PAGE_SIZE);
-    const mCls = mirrorCls();
     const html = next.map((s) => {
-      const lbl = lang === 'en' ? s.labelEn : s.label;
-      return `<button type="button" class="dict-item" data-id="${s.id}">
-        <img class="dict-thumb ${mCls}" src="${getSignThumb(s.id)}" alt="${lbl}" loading="lazy" />
-        <strong>${lbl}</strong>
-      </button>`;
+      return experience.card(s);
     }).join('');
     grid.insertAdjacentHTML('beforeend', html);
     dictShown += next.length;
@@ -820,11 +836,7 @@
     const sel = document.getElementById('dict-trail-filter');
     const q = (query !== undefined ? query : (document.getElementById('dict-search')?.value || '')).trim().toLowerCase();
     const tf = trailFilter !== undefined ? trailFilter : (sel ? sel.value : 'all');
-    dictFiltered = C.SIGNS.filter((s) => {
-      if (tf && tf !== 'all' && s.trail !== tf) return false;
-      if (!q) return true;
-      return s.label.toLowerCase().includes(q) || s.labelEn.toLowerCase().includes(q) || s.id.toLowerCase().includes(q);
-    });
+    dictFiltered = searchCatalog(q, tf);
     dictShown = 0;
     grid.innerHTML = '';
     appendDictionaryBatch();
@@ -840,7 +852,7 @@
 
     if (grid) {
       grid.addEventListener('click', (e) => {
-        const btn = e.target.closest('.dict-item');
+        const btn = e.target.closest('.sign-open');
         if (!btn) return;
         const s = C.SIGN_MAP[btn.dataset.id];
         if (!s) return;
@@ -903,12 +915,28 @@
 
   // --- Tabs, Modals, Language & PWA ---
   function switchTab(tabId) {
-    document.querySelectorAll('.tab-btn').forEach((b) => b.classList.toggle('active', b.dataset.tab === tabId));
+    document.querySelectorAll('.tab-btn').forEach((b) => {
+      const selected = b.dataset.tab === tabId;
+      b.classList.toggle('active', selected);
+      b.setAttribute('aria-selected', String(selected));
+      b.tabIndex = selected ? 0 : -1;
+    });
+    if (!document.querySelector(`.tab-btn[data-tab="${tabId}"]`)) {
+      document.getElementById('tab-home').tabIndex = 0;
+    }
+    document.querySelectorAll('[data-open-tab]').forEach((b) => {
+      if (b.dataset.openTab === tabId) b.setAttribute('aria-current', 'page');
+      else b.removeAttribute('aria-current');
+    });
+    document.getElementById('tools-menu').hidden = true;
+    document.getElementById('btn-more-tools').setAttribute('aria-expanded', 'false');
     document.querySelectorAll('.tab-panel').forEach((p) => { p.hidden = p.id !== `panel-${tabId}`; });
     if (tabId === 'dict' && !dictMounted) {
       dictMounted = true;
       renderDictionary(document.getElementById('dict-search')?.value || '');
     }
+    if (tabId === 'home') experience?.updateHome();
+    if (tabId === 'library') experience?.renderLibrary();
     if (tabId === 'bridge') renderSpeller();
     if (tabId === 'l2') renderL2Exercise();
     if (tabId === 'arcade' && !arcTarget) nextArcadeRound();
@@ -1098,6 +1126,7 @@
     document.documentElement.lang = lang === 'en' ? 'en' : 'pt-BR';
     localStorage.setItem('4u_lang', lang);
 
+    document.querySelectorAll('[data-close-modal]').forEach((button) => button.setAttribute('aria-label', lang === 'en' ? 'Close' : 'Fechar'));
     document.querySelectorAll('[data-i18n]').forEach((el) => {
       const k = el.getAttribute('data-i18n');
       if (dict[k]) el.textContent = dict[k];
@@ -1107,7 +1136,8 @@
     handBtn.innerHTML = prog.handedness === 'left'
       ? `🤚 <span>${dict.hand_left}</span>`
       : `✋ <span>${dict.hand_right}</span>`;
-    document.getElementById('btn-lang').textContent = lang === 'pt' ? '🇧🇷 PT' : '🇺🇸 EN';
+    document.getElementById('btn-lang').textContent = lang === 'pt' ? 'PT | EN' : 'EN | PT';
+    document.getElementById('btn-lang').setAttribute('aria-label', lang === 'pt' ? 'Idioma: Português. Mudar para English' : 'Language: English. Switch to Português');
 
     renderTrails();
     renderSignStrip();
@@ -1117,6 +1147,7 @@
     if (dictMounted) renderDictionary(document.getElementById('dict-search')?.value || '');
     renderHelpModal();
     if (currentSign) selectSign(currentSign);
+    if (experience) experience.refresh();
   }
 
   document.getElementById('btn-lang').addEventListener('click', () => {
@@ -1547,6 +1578,33 @@
   // them instead of misreading SOMOS as an automatic conjugation of SOMAR.
   const COPULAS_PT = new Set(['SOU', 'SOMOS', 'SAO', 'ES']);
 
+  // One catalog search for home, dictionary and kits; the same lexical maps
+  // used by the translator supply synonyms, inflections and mobile spellings.
+  function searchCatalog(query = '', trailId = 'all') {
+    const fold = (text) => normToken(text).replace(/Ç/g, 'C');
+    const q = fold(query);
+    const pool = C.SIGNS.filter((sign) => !trailId || trailId === 'all' || sign.trail === trailId);
+    if (!q) return pool;
+    const key = normToken(query);
+    const full = key.split(' ').map((word) => TEXT_FORMS_PT[word] || word).join(' ');
+    const lexicalIds = new Set([WORD_MAP_PT[key], WORD_MAP_EN[key], WORD_MAP_PT[full], WORD_MAP_EN[full]].filter(Boolean));
+    const single = lookupWordSign(key);
+    if (single) lexicalIds.add(single.id);
+    // Full phrases may contain several catalog signs. Unknown words never add
+    // alphabet entries as a side effect of fingerspelling during a search.
+    const phraseIds = new Set();
+    if (full.includes(' ')) resolveSpellerItems(query, false).items.forEach((item) => {
+      if (item.sign && item.sign.trail !== 'alfabeto') phraseIds.add(item.sign.id);
+    });
+    return pool.map((sign) => {
+      const values = [sign.label, sign.labelEn, sign.id.replace(/_/g, ' ')].map(fold);
+      let rank = lexicalIds.has(sign.id) ? 0 : values.some((value) => value === q) ? 1
+        : values.some((value) => value.startsWith(q)) ? 2
+          : values.some((value) => value.includes(q)) ? 3 : phraseIds.has(sign.id) ? 4 : 99;
+      return { sign, rank };
+    }).filter((entry) => entry.rank < 99).sort((a, b) => a.rank - b.rank).map((entry) => entry.sign);
+  }
+
   function getWordMap() {
     return lang === 'en' ? WORD_MAP_EN : WORD_MAP_PT;
   }
@@ -1578,9 +1636,9 @@
     return null;
   }
 
-  function resolveSpellerItems(rawText) {
+  function resolveSpellerItems(rawText, spellOnly = forceSpellLetters) {
     let rawStr = (rawText || 'OI LIBRAS').trim();
-    if (lang === 'en' && !forceSpellLetters) {
+    if (lang === 'en' && !spellOnly) {
       rawStr = rawStr.replace(/\bdon['’]t\b/gi, 'dont').replace(/\bi['’]m\b/gi, 'I am');
     }
     const tokens = Array.from(rawStr.matchAll(/[A-Za-zÀ-ÿ0-9]+/g))
@@ -1591,7 +1649,7 @@
       const shortNegation = word === 'N' && next &&
         !/[.!?;\n]/.test(rawStr.slice(match.index + match[0].length, next.index)) &&
         TEXT_NEGATION_FOLLOWERS_PT.has(normToken(next[0]));
-      const full = !forceSpellLetters && lang === 'pt'
+      const full = !spellOnly && lang === 'pt'
         ? (TEXT_FORMS_PT[word] || (shortNegation ? 'NAO' : word)) : word;
       const boundary = i > 0 && /[.!?;\n]/.test(
         rawStr.slice(tokens[i - 1].index + tokens[i - 1][0].length, match.index));
@@ -1616,7 +1674,7 @@
       const w1 = words[i];
       const raw1 = rawTokens[i] || '';
 
-      if (!forceSpellLetters) {
+      if (!spellOnly) {
         let phraseSign = null;
         let phraseLength = 0;
         for (let length = Math.min(MAX_PHRASE_WORDS, words.length - i); length >= 2; length--) {
@@ -1801,7 +1859,7 @@
     seqIdx = 0;
     renderSeqFrame();
     const modal = document.getElementById('modal-sequence');
-    if (modal) modal.hidden = false;
+    if (modal) openAppModal(modal.id);
     startSequenceTimer();
   }
 
@@ -2088,34 +2146,49 @@
   if (btnNewMem) btnNewMem.addEventListener('click', initMemoryGame);
 
   document.getElementById('btn-4ulabs').addEventListener('click', () => {
-    document.getElementById('modal-4ulabs').hidden = false;
+    openAppModal('modal-4ulabs');
   });
   document.getElementById('btn-help').addEventListener('click', () => {
-    document.getElementById('modal-help').hidden = false;
+    openAppModal('modal-help');
   });
-  document.querySelectorAll('[data-close-modal]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const id = btn.dataset.closeModal;
-      if (id === 'modal-sequence') stopSequencePlayer();
-      const m = document.getElementById(id);
-      if (m) m.hidden = true;
-    });
+  const modalReturnFocus = new Map();
+  function openAppModal(id) {
+    const modal = document.getElementById(id);
+    if (!modal) return;
+    modalReturnFocus.set(id, document.activeElement);
+    modal.hidden = false;
+    const card = modal.querySelector('.modal-card');
+    card.setAttribute('role', 'dialog'); card.setAttribute('aria-modal', 'true');
+    const title = card.querySelector('h2');
+    if (title) { if (!title.id) title.id = id + '-title'; card.setAttribute('aria-labelledby', title.id); }
+    card.querySelector('button, input, select, textarea, a[href]')?.focus();
+  }
+  function closeAppModal(modal) {
+    if (modal.id === 'modal-sequence') stopSequencePlayer();
+    modal.hidden = true;
+    const previous = modalReturnFocus.get(modal.id);
+    if (previous?.isConnected) previous.focus();
+  }
+  document.querySelectorAll('[data-close-modal]').forEach((button) => {
+    button.setAttribute('aria-label', lang === 'en' ? 'Close' : 'Fechar');
+    button.addEventListener('click', () => closeAppModal(document.getElementById(button.dataset.closeModal)));
   });
-  document.querySelectorAll('.modal-backdrop').forEach((m) => {
-    m.addEventListener('click', (e) => {
-      if (e.target === m) {
-        if (m.id === 'modal-sequence') stopSequencePlayer();
-        m.hidden = true;
-      }
-    });
+  document.querySelectorAll('.modal-backdrop').forEach((modal) => {
+    modal.addEventListener('click', (event) => { if (event.target === modal) closeAppModal(modal); });
   });
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') {
-      const seqModal = document.getElementById('modal-sequence');
-      if (seqModal && !seqModal.hidden) {
-        stopSequencePlayer();
-        seqModal.hidden = true;
-      }
+  document.addEventListener('keydown', (event) => {
+    if (document.querySelector('dialog[open]')) return;
+    const modal = Array.from(document.querySelectorAll('.modal-backdrop')).find((element) => !element.hidden);
+    if (!modal) return;
+    if (event.key === 'Escape') { event.preventDefault(); closeAppModal(modal); return; }
+    if (event.key !== 'Tab') return;
+    const focusable = Array.from(modal.querySelectorAll('button, input, select, textarea, a[href], [tabindex="0"]'))
+      .filter((element) => !element.disabled && element.getClientRects().length);
+    const first = focusable[0], last = focusable[focusable.length - 1];
+    if (event.shiftKey && (document.activeElement === first || !modal.contains(document.activeElement))) {
+      event.preventDefault(); last?.focus();
+    } else if (!event.shiftKey && (document.activeElement === last || !modal.contains(document.activeElement))) {
+      event.preventDefault(); first?.focus();
     }
   });
 
@@ -2150,6 +2223,38 @@
       .catch(() => {});
   }
 
+  experience = window.LibrasExperience.init({
+    C, getLang: () => lang, getProgress: () => prog, saveProgress,
+    getCurrentSign: () => currentSign, searchCatalog, getSignThumb, mirrorCls, switchTab,
+    openSign: (sign) => {
+      customKit = null;
+      document.getElementById('context-banner').hidden = true;
+      currentTrailId = sign.trail;
+      switchTab('learn'); renderTrails(); selectSign(sign);
+      document.getElementById('cur-sign-title').scrollIntoView({ block: 'center' });
+      document.getElementById('btn-favorite-sign').focus({ preventScroll: true });
+    },
+    practice: activateCustomKit,
+    getKit: () => ({ title: document.getElementById('kit-author-name').value.trim(), ids: [...selectedKitIds] }),
+    editKit: (ids, title) => {
+      selectedKitIds.clear(); ids.slice(0, 12).forEach((id) => selectedKitIds.add(id));
+      document.getElementById('kit-author-name').value = title;
+      document.getElementById('kit-search').value = ''; kitVisibleCount = 72;
+      renderKitPicker(); switchTab('kit');
+      if (ids.length > 12) experience.notify(lang === 'en' ? 'The first 12 signs were loaded into the Kit.' : 'Os primeiros 12 sinais foram carregados no Kit.');
+    },
+    replaceProgress: (next) => {
+      const previous = { ...prog };
+      Object.assign(prog, next);
+      if (!saveProgress()) { Object.assign(prog, previous); throw new Error('storage'); }
+      customKit = null; document.getElementById('context-banner').hidden = true;
+      currentSign = C.SIGN_MAP[prog.lastSignId] || C.SIGNS[0]; currentTrailId = currentSign.trail;
+      document.getElementById('xp-val').textContent = prog.xp;
+      document.getElementById('streak-val').textContent = prog.streak;
+      applyTranslations();
+    }
+  });
+
   // --- Boot & URL ?kit= / ?challenge= ---
   document.getElementById('xp-val').textContent = prog.xp;
   document.getElementById('streak-val').textContent = prog.streak;
@@ -2161,6 +2266,7 @@
   applyTranslations();
   renderSpeller();
   initMemoryGame();
+  switchTab('home');
 
   if (kitParam) {
     try {

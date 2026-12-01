@@ -15,11 +15,20 @@ Plataforma web gratuita, open-source e bilíngue (**PT-BR / EN**) para aprender 
 - **1,713 signs across 58 trails:** bilingual PT-BR/EN visual catalog, including Politics & History, Music & Instruments, and Heroes & Astrology.
 - **Referências visuais e variações:** os 312 itens das Ondas 08–11 possuem ilustrações da Bia com mãos vazias. Revisão visual não equivale a validação linguística. Cultura pop, clubes, datas e signos podem variar regionalmente; confirme com instrutores e a comunidade surda local.
 - **Visual references and variations:** the 312 Wave 08–11 entries use empty-handed Bia illustrations. Visual review is not linguistic validation. Pop culture, clubs, celebrations and zodiac signs can vary regionally; confirm with instructors and the local Deaf community.
-- **Cache PWA:** `librasfacil-4ulabs-v32`; a atualização remove somente caches antigos do próprio Libras Fácil.
+- **Cache PWA:** `librasfacil-4ulabs-v33`; a atualização remove somente caches antigos do próprio Libras Fácil.
 - **Tradutor & Voz:** reconhecimento local de expressões completas, flexões e equivalências como “gripado → gripe”, “enjoada → enjoo” e “aliviado → alívio”. Abreviações de celular como “hj”, “dps”, “qdo”, “amnh” e “pfv” são expandidas antes de reconhecer as expressões. Texto digitado e transcrição de voz usam o mesmo processamento; termos desconhecidos mantêm a soletração. É um apoio por sinais do catálogo, sem um modelo geral de tradução gramatical de Libras.
 - **Translator & Voice:** local matching of full expressions, inflections and lexical equivalents. Typed text and voice transcripts share the same resolver; unknown words remain fingerspelled. This is catalog-based assistance, not a general Libras grammar translation model.
 - **Kit de Boas-Vindas (`?kit=...`):** Pessoas surdas e familiares montam listas personalizadas de sinais e geram um link pronto para compartilhar no WhatsApp.
 - **Modo Sem Câmera, Dicionário, Construtor de Frases & Modo Português L2.**
+
+## Experiência e biblioteca pessoal
+
+- **Início / Home:** continuar do último sinal, buscar no catálogo e comunicar agora; navegação inferior no celular e ferramentas adicionais em “Mais ferramentas”.
+- **Busca unificada / Unified search:** dicionário, início e seleção de kits usam o mesmo vocabulário de sinônimos, flexões e abreviações do tradutor, com resultados filtráveis por trilha.
+- **Biblioteca / Library:** favoritos e coleções com nome, edição, remoção, prática e reaproveitamento em kits. Os dados permanecem neste navegador. Exportar gera um JSON; importar mostra uma prévia e exige confirmação antes de substituir o progresso. Limite de importação: 2 MB.
+- **Acessibilidade / Accessibility:** controles com alvo de 44 px, foco visível, navegação por teclado nas abas, formulários rotulados, estados anunciados e preferência de movimento reduzido. A implementação requer avaliação prática com usuários e tecnologias assistivas; não declara certificação WCAG.
+- **Relatos / Reports:** o modal identifica o sinal e envia o formulário a `contato@4u.ia.br` via `report.php`. O servidor reutiliza a configuração SMTP existente do portal (TLS/SSL, validação de certificado), com fallback para o transporte PHP quando SMTP não está configurado, sem credenciais no repositório, com sessão/CSRF, validação, destinatário fixo e limite por IP/sessão. Sucesso significa aceitação pelo transporte de e-mail; não comprova leitura ou chegada à caixa de entrada. Campos não são perdidos em falhas de envio. Internet é necessária; o endpoint fica fora do cache offline.
+- **Privacy:** progress stays local; submitting a report sends only the entered fields and selected sign to the support mailbox. Optional contact information is never included in progress exports. See `privacidade.php` (PT/EN).
 
 ## Licença
 - **GNU AGPL-3.0**
@@ -29,8 +38,11 @@ Plataforma web gratuita, open-source e bilíngue (**PT-BR / EN**) para aprender 
 
 ## Validação
 
+PHP CLI e Node.js são necessários para a suíte. `jsdom` é dependência exclusiva de desenvolvimento para testar os fluxos DOM; nenhum pacote npm é carregado pelo aplicativo em produção.
+
 ```bash
-node --test tests/*.test.cjs
+npm ci --ignore-scripts
+npm test
 ```
 
-Tamanho dos arquivos do app, excluindo `.git`: **57,8 MB** (PT-BR) / **57.8 MB** (EN); o cache offline é preenchido conforme os recursos são acessados.
+Tamanho dos arquivos do app, excluindo `.git` e `node_modules`: **57,9 MB** (PT-BR) / **57.9 MB** (EN); o cache offline é preenchido conforme os recursos são acessados.

@@ -2,12 +2,15 @@
  * Copyright (C) 2026 Fabiano Braga // 4u-Labs (4u.ia.br)
  * Licensed under GNU AGPL-3.0
  */
-const CACHE_NAME = 'librasfacil-4ulabs-v32';
+const CACHE_NAME = 'librasfacil-4ulabs-v33';
 const OFFLINE_ASSETS = [
   './',
   './index.php',
   './landing.php',
   './style.css',
+  './experience.css',
+  './experience.js',
+  './user-library.js',
   './curriculum.js',
   './sign-renderer.js',
   './evaluator.js',
@@ -41,6 +44,8 @@ self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
+  // Session tokens and support reports must never enter the offline cache.
+  if (url.pathname.endsWith('/report.php')) return;
 
   event.respondWith(
     fetch(event.request)

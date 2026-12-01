@@ -6,6 +6,9 @@ header("Expires: Mon, 26 Jul 1997 05:00:00 GMT");
 
 $v = max(
   @filemtime(__DIR__ . '/style.css') ?: 1,
+  @filemtime(__DIR__ . '/experience.css') ?: 1,
+  @filemtime(__DIR__ . '/experience.js') ?: 1,
+  @filemtime(__DIR__ . '/user-library.js') ?: 1,
   @filemtime(__DIR__ . '/curriculum.js') ?: 1,
   @filemtime(__DIR__ . '/sign-renderer.js') ?: 1,
   @filemtime(__DIR__ . '/evaluator.js') ?: 1,
@@ -35,8 +38,10 @@ $v = max(
   <meta property="og:description" content="Aprenda Libras com ilustrações didáticas e IA 100% local na webcam, correção dedo a dedo, Kit de Boas-Vindas e Modo Português L2." />
   <meta property="og:image" content="https://4u.ia.br/app/libras/icon-512.png" />
   <link rel="stylesheet" href="style.css?v=<?php echo $v; ?>" />
+  <link rel="stylesheet" href="experience.css?v=<?php echo $v; ?>" />
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Ir para o conteúdo / Skip to content</a>
   <!-- Topbar -->
   <header class="topbar">
     <div class="brand-group">
@@ -48,7 +53,8 @@ $v = max(
     <div class="topbar-actions">
       <button type="button" id="btn-hand" class="top-btn" title="Alternar Mão Direita / Esquerda">✋ <span data-i18n="hand_right">Destro</span></button>
       <button type="button" id="btn-pwa-install" class="top-btn install-btn" data-i18n="install">📲 Instalar App</button>
-      <button type="button" id="btn-lang" class="top-btn">🇧🇷 PT</button>
+      <button type="button" id="btn-lang" class="top-btn" aria-label="Idioma / Language">PT | EN</button>
+      <button type="button" id="btn-more-tools" class="top-btn" aria-expanded="false" aria-controls="tools-menu" data-x-i18n="more_tools">Mais ferramentas</button>
       <button type="button" id="btn-4ulabs" class="top-btn eco-btn">🌐 4u-Labs</button>
       <a href="https://www.paypal.com/ncp/payment/L7YRCS984T33N" target="_blank" rel="noopener" class="top-btn donate-btn" data-i18n="donate">♡ Apoiar</a>
       <button type="button" id="btn-help" class="top-btn" data-i18n="help">❓ Ajuda</button>
@@ -57,7 +63,7 @@ $v = max(
 
   <!-- Privacy Strip -->
   <div class="privacy-strip">
-    <span data-i18n="privacy_strip">🔒 100% no navegador — sua câmera nunca é gravada nem enviada para servidores.</span>
+    <span data-i18n="privacy_strip">🔒 Sua câmera fica no seu dispositivo — não gravamos nem enviamos imagens.</span>
   </div>
 
   <!-- Dynamic Kit / Challenge Banner -->
@@ -66,19 +72,52 @@ $v = max(
     <button type="button" id="btn-clear-context" class="mini-btn" data-i18n="exit_kit">Sair do Kit</button>
   </div>
 
-  <!-- Navigation Tabs -->
-  <nav class="mode-tabs" role="tablist">
-    <button type="button" class="tab-btn active" data-tab="learn" role="tab">🎓 <span data-i18n="tab_learn">Aprender</span></button>
-    <button type="button" class="tab-btn tab-btn-featured" data-tab="bridge" role="tab">✍️ <span data-i18n="tab_bridge">Tradutor &amp; Voz</span></button>
-    <button type="button" class="tab-btn" data-tab="dict" role="tab">📖 <span data-i18n="tab_dict_short">Dicionário</span></button>
-    <button type="button" class="tab-btn" data-tab="kit" role="tab">🤝 <span data-i18n="tab_kit">Kit Boas-Vindas</span></button>
-    <button type="button" class="tab-btn" data-tab="arcade" role="tab">⚡ <span data-i18n="tab_arcade">Arcade</span></button>
-    <button type="button" class="tab-btn" data-tab="l2" role="tab">🔄 <span data-i18n="tab_l2">Português L2</span></button>
+  <div id="tools-menu" class="tools-menu" hidden>
+    <button type="button" class="mini-btn" data-open-tab="kit" data-x-i18n="kit_tool">🤝 Kit Boas-Vindas</button>
+    <button type="button" class="mini-btn" data-open-tab="arcade" data-x-i18n="arcade_tool">⚡ Jogos</button>
+    <button type="button" class="mini-btn" data-open-tab="l2" data-x-i18n="l2_tool">🔄 Português L2</button>
+  </div>
+  <nav class="mode-tabs" role="tablist" aria-label="Navegação principal / Main navigation">
+    <button type="button" class="tab-btn active" id="tab-home" data-tab="home" role="tab" aria-selected="true" aria-controls="panel-home"><span aria-hidden="true">⌂</span><span data-x-i18n="home_tab">Início</span></button>
+    <button type="button" class="tab-btn" id="tab-learn" data-tab="learn" role="tab" aria-selected="false" aria-controls="panel-learn" tabindex="-1">🎓 <span data-i18n="tab_learn">Aprender</span></button>
+    <button type="button" class="tab-btn" id="tab-dict" data-tab="dict" role="tab" aria-selected="false" aria-controls="panel-dict" tabindex="-1">📖 <span data-x-i18n="search_tab">Buscar</span></button>
+    <button type="button" class="tab-btn" id="tab-bridge" data-tab="bridge" role="tab" aria-selected="false" aria-controls="panel-bridge" tabindex="-1">✍️ <span data-x-i18n="communicate_tab">Comunicar</span></button>
+    <button type="button" class="tab-btn" id="tab-library" data-tab="library" role="tab" aria-selected="false" aria-controls="panel-library" tabindex="-1">☆ <span data-x-i18n="library_tab">Biblioteca</span></button>
   </nav>
 
-  <main class="main-wrap">
+  <main class="main-wrap" id="main-content" tabindex="-1">
+    <section id="panel-home" class="tab-panel active" role="tabpanel" aria-labelledby="tab-home">
+      <div class="home-hero">
+        <span class="eyebrow" data-x-i18n="home_eyebrow">LIBRAS NO SEU DIA A DIA</span>
+        <h1 data-x-i18n="home_title">Seu próximo sinal começa aqui.</h1>
+        <p class="muted" data-x-i18n="home_intro">Aprenda com a Bia, encontre o que precisa e guarde seus sinais favoritos.</p>
+      </div>
+      <div class="home-actions">
+        <button type="button" class="home-action" id="btn-continue"><span class="action-icon" aria-hidden="true">🎓</span><span class="action-title" data-x-i18n="continue_title">Continuar aprendendo</span><span class="action-desc" id="continue-description">Retome de onde parou</span></button>
+        <button type="button" class="home-action" id="btn-home-search"><span class="action-icon" aria-hidden="true">⌕</span><span class="action-title" data-x-i18n="find_title">Buscar um sinal</span><span class="action-desc" data-x-i18n="find_desc">Uma palavra, expressão ou abreviação</span></button>
+        <button type="button" class="home-action" data-open-tab="bridge"><span class="action-icon" aria-hidden="true">✍️</span><span class="action-title" data-x-i18n="communicate_title">Comunicar agora</span><span class="action-desc" data-x-i18n="communicate_desc">Digite ou fale para ver os sinais</span></button>
+      </div>
+      <form id="home-search-form" class="home-search card" role="search">
+        <label for="home-search" data-x-i18n="search_label">Qual sinal você procura?</label>
+        <div class="search-row"><input id="home-search" type="search" maxlength="160" autocomplete="off" placeholder="Ex.: gripe, gripada ou hj" data-x-placeholder="search_placeholder" aria-describedby="home-search-status" /><button type="submit" class="primary-btn" data-x-i18n="search_button">Buscar</button></div>
+        <p id="home-search-status" class="muted" role="status"></p>
+        <div id="home-results" class="mini-sign-grid"></div>
+      </form>
+      <div class="home-summary card"><div><h2 data-x-i18n="your_path">Seu caminho em Libras</h2><p id="home-progress-summary" class="muted"></p></div><button type="button" class="mini-btn" data-open-tab="library" data-x-i18n="open_library">Abrir minha biblioteca</button></div>
+    </section>
+    <section id="panel-library" class="tab-panel" role="tabpanel" aria-labelledby="tab-library" hidden>
+      <div class="card">
+        <div class="section-heading"><div><h1 data-x-i18n="library_title">Minha biblioteca</h1><p class="muted" data-x-i18n="library_intro">Favoritos, coleções e progresso salvos neste dispositivo, sem precisar de conta.</p></div><div class="collection-actions"><button id="btn-export-progress" type="button" class="mini-btn" data-x-i18n="export_progress">Exportar progresso</button><label class="mini-btn file-button" for="import-progress" tabindex="0" role="button" data-x-i18n="import_progress">Importar progresso</label><input class="sr-only" id="import-progress" type="file" accept=".json,application/json" tabindex="-1" /></div></div>
+        <div class="library-toolbar"><label for="library-filter" data-x-i18n="collection_label">Exibir coleção</label><select id="library-filter"></select><button type="button" class="primary-btn" id="btn-new-collection" data-x-i18n="new_collection">Nova coleção</button></div>
+        <div class="collection-actions" id="collection-controls"><button type="button" class="mini-btn" id="btn-practice-collection" data-x-i18n="practice_collection">Praticar sinais</button><button type="button" class="mini-btn" id="btn-edit-kit" data-x-i18n="edit_kit">Usar no Kit</button><button type="button" class="mini-btn" id="btn-rename-collection" data-x-i18n="rename_collection">Renomear</button><button type="button" class="mini-btn danger-button" id="btn-delete-collection" data-x-i18n="delete_collection">Excluir coleção</button></div>
+        <p id="library-status" class="muted" role="status"></p>
+        <div id="library-signs" class="dict-grid"></div>
+        <button type="button" id="btn-library-more" class="mini-btn" data-x-i18n="load_more" hidden>Carregar mais</button>
+        <p id="library-feedback" class="status-message" role="status"></p>
+      </div>
+    </section>
     <!-- TAB 1: APRENDER -->
-    <section id="panel-learn" class="tab-panel active">
+    <section id="panel-learn" class="tab-panel" role="tabpanel" aria-labelledby="tab-learn" hidden>
       <div id="trails-showcase" class="trails-showcase">
         <div class="trails-header">
           <div class="trails-heading">
@@ -132,6 +171,11 @@ $v = max(
             <span class="region-badge" id="cur-region-note"></span>
           </div>
 
+          <div class="sign-tools" aria-label="Ações do sinal / Sign actions">
+            <button type="button" id="btn-favorite-sign" class="mini-btn" aria-pressed="false" data-x-i18n="favorite_add">☆ Favoritar</button>
+            <button type="button" id="btn-collection-sign" class="mini-btn" data-x-i18n="add_collection">＋ Coleção</button>
+            <button type="button" id="btn-report-sign" class="mini-btn" data-x-i18n="report_problem">Reportar problema</button>
+          </div>
           <div class="params-grid" id="params-grid">
             <div class="param-item"><span class="p-lbl" data-i18n="p_hs">Configuração</span><strong id="p-hs-val"></strong></div>
             <div class="param-item"><span class="p-lbl" data-i18n="p_loc">Local</span><strong id="p-loc-val"></strong></div>
@@ -198,9 +242,10 @@ $v = max(
         </div>
 
         <p class="kit-count-lbl"><span data-i18n="kit_selected">Sinais selecionados:</span> <strong id="kit-selected-count">0</strong> (3–12)</p>
-        <div id="kit-picker" class="kit-picker"></div>
+        <div class="form-field"><label for="kit-search" data-x-i18n="kit_search">Buscar sinais para o Kit</label><input id="kit-search" type="search" maxlength="160" data-x-placeholder="search_placeholder" placeholder="Ex.: gripe, gripada ou hj" /></div>
+        <p id="kit-search-status" class="muted" role="status"></p><div id="kit-picker" class="kit-picker"></div><button type="button" id="btn-kit-more" class="mini-btn" data-x-i18n="load_more" hidden>Carregar mais</button>
 
-        <div class="kit-actions">
+        <div class="kit-actions"><button type="button" id="btn-save-kit" class="mini-btn" data-x-i18n="save_kit">Salvar como coleção</button>
           <button type="button" id="btn-gen-kit" class="primary-btn">🔗 <span data-i18n="kit_gen">Gerar Link do Kit</span></button>
           <button type="button" id="btn-launch-kit" class="mini-btn" disabled>▶ <span data-i18n="kit_test">Praticar Este Kit</span></button>
           <button type="button" id="btn-print-kit" class="mini-btn">🖨️ <span data-i18n="print_kit">Imprimir Cartilha A4</span></button>
@@ -257,12 +302,12 @@ $v = max(
     </section>
 
     <!-- TAB 2: TRADUTOR DE FRASES, NOMES & VOZ -->
-    <section id="panel-bridge" class="tab-panel" hidden>
+    <section id="panel-bridge" class="tab-panel" role="tabpanel" aria-labelledby="tab-bridge" hidden>
       <div class="card speller-card">
         <h2 data-i18n="speller_title">✍️ Tradutor de Frases, Nomes &amp; Voz</h2>
         <p class="muted" data-i18n="speller_desc">Digite ou fale. A Bia reconhece expressões, sinônimos e flexões; palavras fora do catálogo são soletradas.</p>
         <div class="speller-controls">
-          <textarea id="speller-input" rows="3" maxlength="3000" placeholder="Digite ou cole uma frase longa ou texto completo para a Bia traduzir em Libras..."></textarea>
+          <label for="speller-input" class="sr-only" data-x-i18n="phrase_label">Texto para comunicar</label><textarea id="speller-input" rows="3" maxlength="3000" placeholder="Digite ou cole uma frase longa ou texto completo para a Bia traduzir em Libras..."></textarea>
           <div class="speller-actions">
             <button type="button" id="btn-play-speller" class="primary-btn">▶ <span data-i18n="play_seq">Reproduzir em Sequência</span></button>
             <button type="button" id="btn-voice-bridge" class="mini-btn">🎙️ <span data-i18n="voice_btn">Falar</span></button>
@@ -288,17 +333,17 @@ $v = max(
     </section>
 
     <!-- TAB 3: DICIONÁRIO VISUAL -->
-    <section id="panel-dict" class="tab-panel" hidden>
+    <section id="panel-dict" class="tab-panel" role="tabpanel" aria-labelledby="tab-dict" hidden>
       <div class="card">
         <div class="dict-head">
           <h2 data-i18n="dict_title">📖 Dicionário Visual (1.713 Sinais)</h2>
           <div class="dict-actions">
             <button type="button" id="btn-print-alphabet" class="mini-btn">🖨️ <span data-i18n="print_alpha">Pôster A4 Alfabeto</span></button>
-            <select id="dict-trail-filter" aria-label="Filtrar por categoria"></select>
-            <input type="search" id="dict-search" placeholder="🔍 Buscar sinal..." />
+            <select id="dict-trail-filter" data-x-aria="filter_category" aria-label="Filtrar por categoria"></select>
+            <label class="sr-only" for="dict-search" data-x-i18n="search_label">Qual sinal você procura?</label><input type="search" id="dict-search" maxlength="160" data-x-placeholder="search_placeholder" placeholder="Ex.: gripe, gripada ou hj" />
           </div>
         </div>
-        <div id="dict-status-bar" class="dict-status-bar"></div>
+        <div id="dict-status-bar" class="dict-status-bar" role="status"></div>
         <div id="dict-grid" class="dict-grid"></div>
         <div id="dict-sentinel" class="dict-sentinel">
           <button type="button" id="btn-dict-more" class="mini-btn" hidden>Carregar mais sinais</button>
@@ -439,12 +484,40 @@ $v = max(
     </div>
   </div>
 
+  <dialog id="dialog-collection" class="experience-dialog" aria-labelledby="collection-dialog-title">
+    <form id="collection-form"><div class="modal-head"><h2 id="collection-dialog-title" data-x-i18n="organize_collection">Organizar coleção</h2><button type="button" class="modal-close" data-close-dialog data-x-aria="close" aria-label="Fechar">✕</button></div>
+      <p id="collection-sign-summary" class="muted"></p>
+      <div id="collection-choice-field" class="form-field"><label for="collection-choice" data-x-i18n="choose_collection">Adicionar à coleção</label><select id="collection-choice"></select></div>
+      <div id="collection-name-field" class="form-field"><label for="collection-name" data-x-i18n="collection_name">Nome da coleção</label><input id="collection-name" maxlength="80" autocomplete="off" /></div>
+      <p id="collection-form-status" class="status-message" role="alert"></p>
+      <div class="dialog-actions"><button type="button" class="mini-btn" data-close-dialog data-x-i18n="cancel">Cancelar</button><button type="submit" class="primary-btn" data-x-i18n="save">Salvar</button></div>
+    </form>
+  </dialog>
+  <dialog id="dialog-confirm" class="experience-dialog" aria-labelledby="confirm-title">
+    <div class="modal-head"><h2 id="confirm-title"></h2><button type="button" class="modal-close" data-close-dialog data-x-aria="close" aria-label="Fechar">✕</button></div><p id="confirm-description"></p><div class="dialog-actions"><button type="button" class="mini-btn" data-close-dialog data-x-i18n="cancel">Cancelar</button><button type="button" id="btn-confirm-action" class="primary-btn" data-x-i18n="confirm">Confirmar</button></div>
+  </dialog>
+  <dialog id="dialog-report" class="experience-dialog" aria-labelledby="report-title">
+    <form id="report-form"><div class="modal-head"><h2 id="report-title" data-x-i18n="report_problem">Reportar problema</h2><button type="button" class="modal-close" data-close-dialog data-x-aria="close" aria-label="Fechar">✕</button></div>
+      <p id="report-sign-summary" class="report-sign-summary"></p>
+      <div class="form-field"><label for="report-category" data-x-i18n="problem_type">Tipo de problema</label><select id="report-category" name="category" required><option value="image" data-x-i18n="category_image">Imagem do sinal</option><option value="meaning" data-x-i18n="category_meaning">Significado</option><option value="explanation" data-x-i18n="category_explanation">Explicação</option><option value="regional" data-x-i18n="category_regional">Variação regional</option><option value="other" data-x-i18n="category_other">Outro</option></select></div>
+      <div class="form-field"><label for="report-message" data-x-i18n="message_label">Descreva o problema</label><textarea id="report-message" name="message" rows="4" minlength="10" maxlength="3000" required aria-describedby="report-privacy"></textarea></div>
+      <div class="form-grid"><div class="form-field"><label for="report-name" data-x-i18n="name_optional">Nome (opcional)</label><input id="report-name" name="name" maxlength="100" autocomplete="name" /></div><div class="form-field"><label for="report-email" data-x-i18n="email_optional">E-mail para resposta (opcional)</label><input id="report-email" name="email" type="email" maxlength="254" autocomplete="email" /></div></div>
+      <div class="honeypot" aria-hidden="true"><label for="report-website">Website</label><input id="report-website" name="website" tabindex="-1" autocomplete="off" /></div>
+      <p id="report-privacy" class="muted" data-x-i18n="report_privacy">Ao enviar, o relato, o sinal e os dados que você preencher serão enviados para contato@4u.ia.br. Não inclua dados sensíveis. Requer internet.</p>
+      <p id="report-status" class="status-message" role="status" aria-live="polite"></p>
+      <div class="dialog-actions"><button type="button" class="mini-btn" data-close-dialog data-x-i18n="cancel">Cancelar</button><button type="submit" id="btn-submit-report" class="primary-btn" data-x-i18n="send_report">Enviar relato</button></div>
+    </form>
+  </dialog>
+  <div id="app-status" class="app-status" role="status" aria-live="polite" hidden></div>
+
   <section id="print-sheet" class="print-sheet" aria-hidden="true"></section>
 
   <script src="curriculum.js?v=<?php echo $v; ?>"></script>
   <script src="sign-renderer.js?v=<?php echo $v; ?>"></script>
   <script src="evaluator.js?v=<?php echo $v; ?>"></script>
   <script src="vision.js?v=<?php echo $v; ?>"></script>
+  <script src="user-library.js?v=<?php echo $v; ?>"></script>
+  <script src="experience.js?v=<?php echo $v; ?>"></script>
   <script src="app.js?v=<?php echo $v; ?>"></script>
 </body>
 </html>

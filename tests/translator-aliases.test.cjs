@@ -179,3 +179,18 @@ test('the actual voice callback and typed input share the same phrase resolver',
   assert.deepEqual(t.voiceResult, ['HOJE','ESTAR','GRIPE']);
   assert.deepEqual(t.voiceResult, ids(t, transcript));
 });
+
+test('shared catalog search understands the same equivalents as the translator', () => {
+  const t = translator();
+  vm.runInContext('globalThis.search = searchCatalog;',t);
+  for(const [query,id] of Object.entries({hj:'HOJE',gripada:'GRIPE',enjoadas:'ENJOO','café':'CAFE',cafe:'CAFE','coração':'CORACAO',coracao:'CORACAO','até amanhã':'ATE_AMANHA','Rio Grande do Sul':'RIO_GRANDE_DO_SUL',pfv:'POR_FAVOR'})) {
+    assert.equal(t.search(query)[0]?.id,id,query);
+  }
+  assert.ok(t.search('grip').some(s=>s.id==='GRIPE'));
+  assert.equal(t.search('gripada','cores').length,0);
+  assert.equal(t.search('Zorvax').length,0);
+  assert.deepEqual(Array.from(t.search('para mim'), sign => sign.id), ['EU','PARA_DESTINO']);
+  assert.equal(t.search('').length,1713);
+  t.forceSpellLetters=true;
+  assert.equal(t.search('hj')[0].id,'HOJE','manual spelling must not disable search');
+});

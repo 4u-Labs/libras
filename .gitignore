@@ -13,3 +13,7 @@ credentials.json
 Thumbs.db
 *.bak
 *.tmp
+
+node_modules/
+
+.config.php
