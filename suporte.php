@@ -42,7 +42,7 @@ header("Expires: 0");
       <h2>Instalar como Aplicativo (PWA)</h2>
       <p>No Chrome/Edge (PC ou Android), clique em <strong>📲 Instalar App</strong>. No iOS/Safari, toque em <em>Compartilhar ➔ Adicionar à Tela de Início</em>.</p>
       <h2>Contato</h2>
-      <p>Sugestões de sinais regionais ou suporte: <a href="mailto:contato@4u.ia.br" style="color:#2dd4bf;">contato@4u.ia.br</a></p>
+      <p>Sugestões de sinais regionais ou suporte: <a href="mailto:fbr4g4@gmail.com" style="color:#2dd4bf;">fbr4g4@gmail.com</a></p>
     </div>
   </main>
   <footer>© <?php echo date('Y'); ?> Fabiano Braga // 4u-Labs • <a href="privacidade.php">Privacidade</a> <a href="termos.php">Termos</a> <a href="suporte.php">Suporte</a></footer>
