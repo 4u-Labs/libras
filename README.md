@@ -31,6 +31,14 @@ Plataforma web gratuita, open-source e bilíngue (**PT-BR / EN**) para aprender 
 - **Relatos / Reports:** o modal identifica o sinal e envia o formulário a `fbr4g4@gmail.com` via `report.php`. O servidor reutiliza a configuração SMTP existente do portal (TLS/SSL, validação de certificado), com fallback para o transporte PHP quando SMTP não está configurado, sem credenciais no repositório, com sessão/CSRF, validação, destinatário fixo e limite por IP/sessão. Sucesso significa aceitação pelo transporte de e-mail; não comprova leitura ou chegada à caixa de entrada. Campos não são perdidos em falhas de envio. Internet é necessária; o endpoint fica fora do cache offline. Se o provedor bloquear o envio, o modal preserva o texto e oferece preparar o e-mail no aplicativo da pessoa; nesse caso, ela precisa concluir o envio no próprio cliente.
 - **Privacy:** progress stays local; submitting a report sends only the entered fields and selected sign to the support mailbox. Optional contact information is never included in progress exports. See `privacidade.php` (PT/EN).
 
+## Auditoria incremental do acervo
+
+`python3 scripts/audit-acervo.py --output /caminho/relatorios --cache /caminho/cache.json`
+
+Requer Python 3 com Pillow e Node.js. Executa localmente, sem API e sem consumo de tokens. Verifica todos os arquivos contra o manifest, decodifica as imagens, verifica campos obrigatórios e mantém hashes do arquivo e metadados. Nas próximas execuções só repete a inspeção completa nos itens alterados. Use `--full` para forçar nova checagem. Os relatórios HTML/JSON ficam no destino indicado, fora da aplicação pública.
+
+Os achados visuais documentados estão em `scripts/audit-findings.json` e só são reaproveitados quando o hash da imagem e do texto continua igual; alterações invalidam a revisão. A fila inicial destaca F, T, AUTISMO, TABLET e TARTARUGA. O relatório não aprova sinais em Libras e não afirma detectar dedos, objetos ou anatomia automaticamente. O restante da revisão visual e a validação linguística permanecem pendentes. Consistência entre imagem e texto não garante correção linguística.
+
 ## Licença
 - **GNU AGPL-3.0**
 

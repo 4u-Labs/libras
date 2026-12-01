@@ -1,0 +1,37 @@
+{
+  "F": {
+    "fingerprint": "1929fa5d6925652f8e8c22e0b9425783c12e71ae746b9e9d5ed48a056f1b3deb",
+    "type": "linguistic_reference",
+    "severity": "critical",
+    "evidence": "Imagem e texto ensinam polegar e indicador fechando um círculo. A prancha brasileira do Ministério do Turismo (p.44) representa F com indicador flexionado em contato lateral com o polegar e três dedos estendidos. A variante ensinada no app não corresponde à referência consultada; precisa revisar imagem, texto e regra juntos.",
+    "method": "Inspeção visual do original e descrição; F/T comparados com referência brasileira. Sem certificação linguística."
+  },
+  "T": {
+    "fingerprint": "9f032fef30a21841fa14e9dc6174cd4f013f39732da0db2678da9575525f4603",
+    "type": "image_text_mismatch",
+    "severity": "high",
+    "evidence": "A imagem tem quatro dedos verticais unidos e polegar transversal sobre a palma. O texto diz polegar passando entre indicador e médio. A configuração visível não corresponde à descrição e tampouco à representação de T na prancha consultada.",
+    "method": "Inspeção visual do original e descrição; F/T comparados com referência brasileira. Sem certificação linguística."
+  },
+  "AUTISMO": {
+    "fingerprint": "200b675ca564a8ebfaa0096ac8238cb75664a6d475cb5f55732d2f5440168474",
+    "type": "image_text_mismatch",
+    "severity": "high",
+    "evidence": "O texto pede mão em A (punho fechado). A imagem mostra dedos curvados afastados da palma, formando mão aberta/arredondada. Não corresponde à configuração descrita. Isto não valida qual sinal de autismo deve substituí-la.",
+    "method": "Inspeção visual do original e descrição; F/T comparados com referência brasileira. Sem certificação linguística."
+  },
+  "TABLET": {
+    "fingerprint": "ad1ebd58fe683ccab2f5a89593533622fa01f3fa4dbcd5a9da1ddd034609c3e0",
+    "type": "physical_object",
+    "severity": "high",
+    "evidence": "Um tablet preto físico é segurado pelas mãos. Isso viola o padrão de mãos vazias/mímica no ar solicitado para a Bia. O próprio texto atual também descreve segurar um tablet.",
+    "method": "Inspeção visual do original e descrição; F/T comparados com referência brasileira. Sem certificação linguística."
+  },
+  "TARTARUGA": {
+    "fingerprint": "120e479865119ddc833d493d02e8a5ad42f02bd4f8382829a088ddec5f9b7dee",
+    "type": "anatomy",
+    "severity": "high",
+    "evidence": "O punho central sob a outra mão não tem ligação coerente com o braço esquerdo, que aparece descendo ao lado do corpo. Precisa refazer a anatomia; inspeção em WebP original.",
+    "method": "Inspeção visual do original e descrição; F/T comparados com referência brasileira. Sem certificação linguística."
+  }
+}
