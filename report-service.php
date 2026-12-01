@@ -65,7 +65,7 @@ function libras_report_envelope(array $report, string $reference): array
         . "Idioma: {$report['lang']}\n\nMensagem:\n{$report['message']}\n\n"
         . 'Aplicativo: https://4u.ia.br/app/libras/' . "\n";
     $headers = [
-        'From' => 'Libras Facil <contato@4u.ia.br>',
+        'From' => 'Libras Facil <fbr4g4@gmail.com>',
         'MIME-Version' => '1.0',
         'Content-Type' => 'text/plain; charset=UTF-8',
         'Content-Transfer-Encoding' => 'base64',
@@ -75,7 +75,7 @@ function libras_report_envelope(array $report, string $reference): array
         $headers['Reply-To'] = $report['email'];
     }
     return [
-        'to' => 'contato@4u.ia.br',
+        'to' => 'fbr4g4@gmail.com',
         'subject' => '=?UTF-8?B?' . base64_encode($subject) . '?=',
         'body' => chunk_split(base64_encode($body), 76, "\r\n"),
         'headers' => $headers,
@@ -126,7 +126,7 @@ function libras_report_deliver(array $report, ?callable $transport = null): arra
     $transport ??= static function (array $envelope) use (&$failure): bool {
         $smtp = libras_report_smtp_config();
         if ($smtp !== null) return libras_report_smtp($envelope, $smtp, static function (string $code) use (&$failure): void { $failure = $code; });
-        return @mail($envelope['to'], $envelope['subject'], $envelope['body'], $envelope['headers'], '-fcontato@4u.ia.br');
+        return @mail($envelope['to'], $envelope['subject'], $envelope['body'], $envelope['headers'], '-ffbr4g4@gmail.com');
     };
     try {
         if (!$transport($mail)) {
@@ -192,7 +192,7 @@ function libras_report_sender(array $config): string
         $value = $config[$key] ?? '';
         if (is_string($value) && !preg_match('/[\r\n]/', $value) && filter_var($value, FILTER_VALIDATE_EMAIL)) return $value;
     }
-    return 'contato@4u.ia.br';
+    return 'fbr4g4@gmail.com';
 }
 
 /** Native authenticated SMTP, with TLS verification and strict reply checks. */
@@ -249,10 +249,10 @@ function libras_report_smtp(array $envelope, array $config, ?callable $diagnosti
         $expect($write(base64_encode($config['SMTP_USER'])), '334');
         $expect($write(base64_encode($config['SMTP_PASS'])), '235');
         $expect($write('MAIL FROM:<' . $sender . '>'), '250');
-        $recipient = $write('RCPT TO:<contato@4u.ia.br>');
+        $recipient = $write('RCPT TO:<fbr4g4@gmail.com>');
         if (!str_starts_with($recipient, '250') && !str_starts_with($recipient, '251')) return false;
         $expect($write('DATA'), '354');
-        $headers = ['To: contato@4u.ia.br', 'Subject: ' . $envelope['subject'], 'Date: ' . date('r'),
+        $headers = ['To: fbr4g4@gmail.com', 'Subject: ' . $envelope['subject'], 'Date: ' . date('r'),
             'Message-ID: <libras-' . strtolower($envelope['headers']['X-Libras-Report']) . '@4u.ia.br>'];
         foreach ($envelope['headers'] as $key => $value) $headers[] = $key . ': ' . $value;
         $expect($write(implode("\r\n", $headers) . "\r\n\r\n" . rtrim($envelope['body']) . "\r\n."), '250');

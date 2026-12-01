@@ -66,7 +66,7 @@ async function main(){
  $('report-message').value='Teste técnico sem informações pessoais.';postMode='error';submit('report-form');await new Promise(r=>setImmediate(r));
  assert.equal($('report-status').dataset.tone,'error');assert.equal($('report-message').value,'Teste técnico sem informações pessoais.');
  postMode='html';submit('report-form');await new Promise(r=>setImmediate(r));assert.match($('report-status').textContent,/Não foi possível enviar/);
- postMode='disabled';submit('report-form');await new Promise(r=>setImmediate(r));assert.match($('report-status').textContent,/provedor/);click('btn-report-email-app');assert.equal(new URL(drafts[0]).pathname,'contato@4u.ia.br');assert.match($('report-status').textContent,/ainda não enviou/);
+ postMode='disabled';submit('report-form');await new Promise(r=>setImmediate(r));assert.match($('report-status').textContent,/provedor/);click('btn-report-email-app');assert.equal(new URL(drafts[0]).pathname,'fbr4g4@gmail.com');assert.match($('report-status').textContent,/ainda não enviou/);
  postMode='success';submit('report-form');await new Promise(r=>setImmediate(r));
  assert.equal(sentBody.signId,'GRIPE');assert.equal(sentBody.csrf,'test-token');assert.equal($('report-status').dataset.tone,'success');
  checks.push('Report modal prefilled, transport failure preserves input, success confirmation');

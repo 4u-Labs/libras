@@ -15,15 +15,15 @@ test('reports validate catalog ID, message, category and optional reply address'
 });
 test('email recipient is fixed and text is MIME encoded without header injection', () => {
   const mail = php(`$r=['signId'=>'GRIPE','category'=>'regional','message'=>"Relato com acentuação e\\nsegunda linha",'name'=>'Teste','email'=>'return@example.com','lang'=>'pt']; echo json_encode(libras_report_envelope($r,'ABC123'));`);
-  assert.equal(mail.to,'contato@4u.ia.br');
+  assert.equal(mail.to,'fbr4g4@gmail.com');
   assert.equal(mail.headers['Reply-To'],'return@example.com');
-  assert.equal(mail.headers['From'],'Libras Facil <contato@4u.ia.br>');
+  assert.equal(mail.headers['From'],'Libras Facil <fbr4g4@gmail.com>');
   assert.match(Buffer.from(mail.body,'base64').toString(),/acentuação e\nsegunda linha/);
   assert.equal(mail.headers['Content-Transfer-Encoding'],'base64');
 });
 test('transport result is checked; tests do not deliver real messages', () => {
   const results = php(`$r=['signId'=>'GRIPE','category'=>'image','message'=>'Exemplo sem dados pessoais','name'=>'','email'=>'','lang'=>'pt']; echo json_encode([
-    libras_report_deliver($r,static fn($mail)=>$mail['to']==='contato@4u.ia.br'),
+    libras_report_deliver($r,static fn($mail)=>$mail['to']==='fbr4g4@gmail.com'),
     libras_report_deliver($r,static fn($mail)=>false),
     libras_report_deliver($r,static function($mail){throw new Exception('fail');})]);`);
   assert.equal(results[0].body.ok,true);assert.match(results[0].body.reference,/^[A-F0-9]{12}$/);
@@ -60,5 +60,5 @@ test('SMTP sender follows the authenticated server identity while recipient stay
     libras_report_sender(['SMTP_USER'=>'sender@gmail.com','SMTP_FROM'=>'alias@example.com']),
     libras_report_sender(['SMTP_USER'=>'sender@gmail.com','SMTP_FROM'=>"bad@example.com\\r\\nBcc:evil@example.com"]),
     libras_report_sender([])]);`);
-  assert.deepEqual(result,['sender@gmail.com','alias@example.com','sender@gmail.com','contato@4u.ia.br']);
+  assert.deepEqual(result,['sender@gmail.com','alias@example.com','sender@gmail.com','fbr4g4@gmail.com']);
 });

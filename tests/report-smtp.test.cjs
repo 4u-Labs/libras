@@ -34,11 +34,11 @@ test('authenticated SMTP checks TLS, recipient, MIME message and rejection repli
  try{
   assert.equal(await run(false),false,'untrusted certificate must be rejected');
   assert.equal(await run(true),true);
-  assert.ok(commands.includes('MAIL FROM:<contato@4u.ia.br>'));assert.ok(commands.includes('RCPT TO:<contato@4u.ia.br>'));
+  assert.ok(commands.includes('MAIL FROM:<fbr4g4@gmail.com>'));assert.ok(commands.includes('RCPT TO:<fbr4g4@gmail.com>'));
   assert.match(captured.join('\n'),/X-Libras-Report: TEST0001/);
   const body=captured.join('\n').split('\n\n').slice(1).join('\n');assert.match(Buffer.from(body,'base64').toString(),/Synthetic local test only/);
   commands=[];captured=[];assert.equal(await run(true,'sender@gmail.com'),true);
-  assert.ok(commands.includes('MAIL FROM:<sender@gmail.com>'));assert.ok(commands.includes('RCPT TO:<contato@4u.ia.br>'));
+  assert.ok(commands.includes('MAIL FROM:<sender@gmail.com>'));assert.ok(commands.includes('RCPT TO:<fbr4g4@gmail.com>'));
   assert.match(captured.join('\n'),/From: Libras Facil <sender@gmail.com>/);
   reject=true;assert.equal(await run(true),false,'authentication rejection must fail the report');
   reject='disabled';assert.equal(await run(true),false,'outbound-disabled provider must never be reported as sent');

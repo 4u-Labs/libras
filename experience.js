@@ -20,11 +20,11 @@
       cancel: 'Cancelar', save: 'Salvar', confirm: 'Confirmar', close: 'Fechar',
       problem_type: 'Tipo de problema', category_image: 'Imagem do sinal', category_meaning: 'Significado', category_explanation: 'Explicação', category_regional: 'Variação regional', category_other: 'Outro',
       message_label: 'Descreva o problema', name_optional: 'Nome (opcional)', email_optional: 'E-mail para resposta (opcional)',
-      report_privacy: 'Ao enviar, o relato, o sinal e os dados que você preencher serão enviados para contato@4u.ia.br. Não inclua dados sensíveis. Requer internet.',
+      report_privacy: 'Ao enviar, o relato, o sinal e os dados que você preencher serão enviados para fbr4g4@gmail.com. Não inclua dados sensíveis. Requer internet.',
       email_app: 'Preparar no meu aplicativo de e-mail', email_draft: 'Rascunho preparado. Conclua o envio no seu aplicativo de e-mail; o site ainda não enviou o relato.',
       report_disabled: 'O envio automático está indisponível no provedor de e-mail. Use “Preparar no meu aplicativo de e-mail” abaixo; seu texto foi preservado.',
       send_report: 'Enviar relato', sending: 'Enviando…', report_sent: 'Relato recebido pelo servidor de e-mail. Obrigado! Referência: ',
-      report_error: 'Não foi possível enviar. Seus dados continuam no formulário. Tente novamente ou escreva para contato@4u.ia.br.',
+      report_error: 'Não foi possível enviar. Seus dados continuam no formulário. Tente novamente ou escreva para fbr4g4@gmail.com.',
       report_rate: 'Limite de envios atingido. Aguarde antes de tentar novamente.',
       report_network: 'Sem conexão com o servidor. Conecte-se à internet e tente novamente; o formulário foi preservado.',
       report_validation: 'Confira o formulário: a descrição deve ter entre 10 e 3.000 caracteres e o e-mail deve ser válido, quando preenchido.',
@@ -60,11 +60,11 @@
       cancel: 'Cancel', save: 'Save', confirm: 'Confirm', close: 'Close',
       problem_type: 'Problem type', category_image: 'Sign image', category_meaning: 'Meaning', category_explanation: 'Explanation', category_regional: 'Regional variation', category_other: 'Other',
       message_label: 'Describe the problem', name_optional: 'Name (optional)', email_optional: 'Reply email (optional)',
-      report_privacy: 'Submitting sends the report, sign and information you enter to contato@4u.ia.br. Do not include sensitive data. Internet required.',
+      report_privacy: 'Submitting sends the report, sign and information you enter to fbr4g4@gmail.com. Do not include sensitive data. Internet required.',
       email_app: 'Prepare in my email app', email_draft: 'Draft prepared. Complete sending in your email app; the website has not sent this report.',
       report_disabled: 'Automatic sending is unavailable at the email provider. Use “Prepare in my email app” below; your text has been preserved.',
       send_report: 'Send report', sending: 'Sending…', report_sent: 'Report accepted by the mail server. Thank you! Reference: ',
-      report_error: 'Could not send. Your form has been preserved. Try again or write to contato@4u.ia.br.',
+      report_error: 'Could not send. Your form has been preserved. Try again or write to fbr4g4@gmail.com.',
       report_rate: 'Sending limit reached. Please wait before trying again.',
       report_network: 'Cannot reach the server. Connect to the internet and try again; your form has been preserved.',
       report_validation: 'Check the form: the description must contain 10–3,000 characters and the optional email must be valid.',
@@ -88,7 +88,7 @@
   function reportMailto(report) {
     const subject = `[Libras Fácil] Relato sobre ${report.signId}`;
     const body = `Sinal: ${report.signLabel} (${report.signId})\nCategoria: ${report.category}\nNome: ${report.name || '-'}\nE-mail para resposta: ${report.email || '-'}\n\n${report.message}\n\nhttps://4u.ia.br/app/libras/`;
-    return 'mailto:contato@4u.ia.br?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    return 'mailto:fbr4g4@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
   }
 
   function init(api) {
