@@ -170,8 +170,8 @@
     },
     "FAMILIA": {
       "file": "FAMILIA.webp",
-      "sha256": "bdaf186e298a0ba201746e476ff7aef7ea328cd5ad5ad776aa3d6ec6140c2739",
-      "bytes": 93622,
+      "sha256": "e0b9cf846536a63f7adb06f6930891f5e09b9803a5a5dcdd3a8a3c8ce2d875d8",
+      "bytes": 81028,
       "dimensions": [
         1024,
         1024
@@ -214,8 +214,8 @@
     },
     "FEVEREIRO": {
       "file": "FEVEREIRO.webp",
-      "sha256": "d0459eb13373f3dd6a532ed8eef145c5966fb3973fee42694e4eda85928477f5",
-      "bytes": 85826,
+      "sha256": "bffc104fdf0572f7d0fcdc47446deff41d24566f5206755106a6cf4b4a22916c",
+      "bytes": 76248,
       "dimensions": [
         1024,
         1024
