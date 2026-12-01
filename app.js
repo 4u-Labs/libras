@@ -74,10 +74,10 @@
       pocket_desc: 'Precisa se comunicar agora? Toque em uma frase pronta para exibir os sinais em tela cheia.',
       grammar_title: '🧩 Português vs. Gramática da Libras',
       grammar_desc: 'Veja por que Libras não é "Português sinalizado" — tempo e tópico vêm primeiro.',
-      dict_title: '📖 Dicionário Visual (1.401 Sinais)',
-      trails_badge: '✨ 55 Categorias • 1.401 Sinais',
+      dict_title: '📖 Dicionário Visual (1.713 Sinais)',
+      trails_badge: '✨ 58 Categorias • 1.713 Sinais',
       trails_hint: 'Escolha um tema e explore Libras com a Bia',
-      trails_all: 'Ver Todas (55)',
+      trails_all: 'Ver Todas (58)',
       trails_collapse: 'Recolher',
       l2_title: '🔄 Modo Bilíngue: Libras ➔ Português (L2)',
       l2_desc: 'Pratique associar o sinal em Libras à palavra ou frase escrita em Português.',
@@ -167,10 +167,10 @@
       pocket_desc: 'Need to communicate right now? Tap a phrase to display its animated signs fullscreen.',
       grammar_title: '🧩 Portuguese vs. Libras Grammar',
       grammar_desc: 'See why Libras is not "signed Portuguese" — time and topic come first.',
-      dict_title: '📖 Visual Dictionary (1,401 Signs)',
-      trails_badge: '✨ 55 Categories • 1,401 Signs',
+      dict_title: '📖 Visual Dictionary (1,713 Signs)',
+      trails_badge: '✨ 58 Categories • 1,713 Signs',
       trails_hint: 'Pick a topic and explore Libras with Bia',
-      trails_all: 'View All (55)',
+      trails_all: 'View All (58)',
       trails_collapse: 'Collapse',
       l2_title: '🔄 Bilingual Mode: Libras ➔ Portuguese (L2)',
       l2_desc: 'Practice matching Libras signs to written Portuguese words and phrases.',
@@ -571,7 +571,7 @@
 
   // --- Tab 2: Kit de Boas-Vindas ---
   function getSignThumb(id) {
-    return `assets/signs-2d/${id === 'Ç' ? 'CEDILHA' : id}.webp?v=30`;
+    return `assets/signs-2d/${id === 'Ç' ? 'CEDILHA' : id}.webp?v=31`;
   }
   function mirrorCls() {
     return prog.handedness === 'left' ? 'mirror-left' : '';
@@ -970,9 +970,9 @@
       {
         title: '🧭 Guide to the 6 Libras Fácil Tabs',
         items: [
-          '<strong>🎓 Learn:</strong> 55 themed categories (1,401 signs) with local XP and daily streak.',
+          '<strong>🎓 Learn:</strong> 58 themed categories (1,713 signs) with local XP and daily streak.',
           '<strong>✍️ Translator & Voice:</strong> Type or paste up to 3,000 characters (or speak into the mic), watch the <strong>Sequence Playback</strong> fullscreen, export a PNG card, or use <strong>Quick Pocket Bridge</strong>.',
-          '<strong>📖 Dictionary:</strong> Search all 1,401 signs with category filter, instant scroll loading, and compare Portuguese vs. Libras grammar.',
+          '<strong>📖 Dictionary:</strong> Search all 1,713 signs with category filter, instant scroll loading, and compare Portuguese vs. Libras grammar.',
           '<strong>🤝 Welcome Kit:</strong> Pick 3–12 essential signs, generate a custom link, and share via WhatsApp with family, school, or coworkers.',
           '<strong>⚡ Arcade (60s):</strong> Match as many signs as possible in 60 seconds and send a WhatsApp family challenge.',
           '<strong>🔄 Portuguese L2:</strong> Bilingual mode (Libras ➔ written Portuguese) designed to support Deaf learners.'
@@ -1036,9 +1036,9 @@
       {
         title: '🧭 Guia das 6 Abas do Libras Fácil',
         items: [
-          '<strong>🎓 Aprender:</strong> 55 categorias temáticas (1.401 sinais) com XP e sequência diária.',
+          '<strong>🎓 Aprender:</strong> 58 categorias temáticas (1.713 sinais) com XP e sequência diária.',
           '<strong>✍️ Tradutor & Voz:</strong> digite ou cole textos longos (até 3.000 caracteres), fale no microfone, reproduza em sequência na tela cheia, baixe o cartão PNG ou use a <strong>Ponte Rápida de Bolso</strong>.',
-          '<strong>📖 Dicionário:</strong> pesquise os 1.401 sinais com filtro por categoria e compare Português vs. Gramática da Libras.',
+          '<strong>📖 Dicionário:</strong> pesquise os 1.713 sinais com filtro por categoria e compare Português vs. Gramática da Libras.',
           '<strong>🤝 Kit Boas-Vindas:</strong> selecione de 3 a 12 sinais essenciais, gere um link personalizado e envie no WhatsApp para família, escola ou colegas.',
           '<strong>⚡ Arcade (60s):</strong> acerte o máximo de sinais em 60 segundos com combo e desafie sua família no WhatsApp.',
           '<strong>🔄 Português L2:</strong> modo bilíngue (Libras ➔ Português escrito) para apoiar alunos surdos.'
@@ -1199,6 +1199,12 @@
       });
     });
 
+    // Canonical IDs must remain reachable even when an earlier label or an
+    // automatically conjugated verb happens to produce the same token.
+    C.SIGNS.forEach((s) => {
+      if (s.trail !== 'alfabeto') WORD_MAP_PT[normToken(s.id.replace(/_/g, ' '))] = s.id;
+    });
+
     const ALIASES_PT = {
       '0':'N0','ZERO':'N0','1':'N1','UM':'N1','UMA':'N1','2':'N2','DOIS':'N2','DUAS':'N2',
       '3':'N3','TRES':'N3','4':'N4','QUATRO':'N4','5':'N5','CINCO':'N5','6':'N6','SEIS':'N6',
@@ -1236,7 +1242,7 @@
       'DOR DE CABECA':'DOR_DE_CABECA','CADEIRA DE RODAS':'CADEIRA_RODAS','ESCOVAR OS DENTES':'ESCOVAR_DENTES',
       'PRESSAO ALTA':'PRESSAO_ALTA','ARCO IRIS':'ARCO_IRIS','QUANTO CUSTA':'QUANTO_CUSTA',
       'POR QUE':'POR_QUE','PORQUE':'PORQUE_MOTIVO','PQ':'POR_QUE','O QUE':'O_QUE',
-      'PARA':'PARA_DESTINO','PRA':'PARA_DESTINO','TB':'TAMBEM','TBM':'TAMBEM',
+      'PARA':'PARA','PRA':'PARA_DESTINO','PARA DESTINO':'PARA_DESTINO','TB':'TAMBEM','TBM':'TAMBEM',
       'ALI':'LA','AI':'LA','TE AMO':'TE_AMO','AMO VOCE':'TE_AMO','AMO VC':'TE_AMO',
       'BJ':'BEIJO','BJS':'BEIJO','BEIJOS':'BEIJO','ABS':'ABRACO','ABRACOS':'ABRACO',
       'TD':'TUDO','MT':'MUITO','MTO':'MUITO',
@@ -1531,6 +1537,18 @@
           matchedCount++;
           i += 1;
           continue;
+        }
+        // Keep the state Pará distinct from the preposition after accent folding.
+        // A bare catalog ID resolves to the state; an unaccented word in a phrase
+        // remains the preposition. Explicit 'para destino' / 'pra' also work.
+        if (lang === 'pt' && w1 === 'PARA') {
+          const sid = /[áàâã]/i.test(raw1) || words.length === 1 ? 'PARA' : 'PARA_DESTINO';
+          const sign = C.SIGN_MAP[sid];
+          if (sign) {
+            items.push({ sign, caption: sign.label });
+            matchedCount++;
+            continue;
+          }
         }
         const isAccentedNos = w1 === 'NOS' && /[óòô]/i.test(raw1);
         if (isSentence && omitSet.has(w1) && !isAccentedNos) {

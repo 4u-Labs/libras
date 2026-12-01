@@ -5602,5 +5602,1253 @@
   "CHAMADA_VIDEO": {
     "file": "CHAMADA_VIDEO.webp",
     "bytes": 37896
+  },
+  "POLITICA": {
+    "file": "POLITICA.webp",
+    "bytes": 30598
+  },
+  "PRESIDENTE": {
+    "file": "PRESIDENTE.webp",
+    "bytes": 31854
+  },
+  "GOVERNADOR": {
+    "file": "GOVERNADOR.webp",
+    "bytes": 28192
+  },
+  "PREFEITO": {
+    "file": "PREFEITO.webp",
+    "bytes": 26850
+  },
+  "DEPUTADO": {
+    "file": "DEPUTADO.webp",
+    "bytes": 29326
+  },
+  "SENADOR": {
+    "file": "SENADOR.webp",
+    "bytes": 30042
+  },
+  "VEREADOR": {
+    "file": "VEREADOR.webp",
+    "bytes": 30778
+  },
+  "MINISTRO": {
+    "file": "MINISTRO.webp",
+    "bytes": 28674
+  },
+  "GOVERNO": {
+    "file": "GOVERNO.webp",
+    "bytes": 28528
+  },
+  "CONGRESSO": {
+    "file": "CONGRESSO.webp",
+    "bytes": 32326
+  },
+  "CONSTITUICAO": {
+    "file": "CONSTITUICAO.webp",
+    "bytes": 31040
+  },
+  "DEMOCRACIA": {
+    "file": "DEMOCRACIA.webp",
+    "bytes": 33310
+  },
+  "PARTIDO": {
+    "file": "PARTIDO.webp",
+    "bytes": 29760
+  },
+  "CANDIDATO": {
+    "file": "CANDIDATO.webp",
+    "bytes": 28670
+  },
+  "URNA": {
+    "file": "URNA.webp",
+    "bytes": 31502
+  },
+  "CORRUPCAO": {
+    "file": "CORRUPCAO.webp",
+    "bytes": 30484
+  },
+  "PROTESTO": {
+    "file": "PROTESTO.webp",
+    "bytes": 28398
+  },
+  "GREVE": {
+    "file": "GREVE.webp",
+    "bytes": 31410
+  },
+  "CIDADAO": {
+    "file": "CIDADAO.webp",
+    "bytes": 30136
+  },
+  "JUSTICA": {
+    "file": "JUSTICA.webp",
+    "bytes": 30728
+  },
+  "GUERRA": {
+    "file": "GUERRA.webp",
+    "bytes": 32680
+  },
+  "REI": {
+    "file": "REI.webp",
+    "bytes": 28876
+  },
+  "RAINHA": {
+    "file": "RAINHA.webp",
+    "bytes": 29566
+  },
+  "INDEPENDENCIA": {
+    "file": "INDEPENDENCIA.webp",
+    "bytes": 31498
+  },
+  "REPUBLICA": {
+    "file": "REPUBLICA.webp",
+    "bytes": 31676
+  },
+  "ESCRAVIDAO": {
+    "file": "ESCRAVIDAO.webp",
+    "bytes": 30776
+  },
+  "INDIGENA": {
+    "file": "INDIGENA.webp",
+    "bytes": 29592
+  },
+  "MUSEU": {
+    "file": "MUSEU.webp",
+    "bytes": 29674
+  },
+  "CASTELO": {
+    "file": "CASTELO.webp",
+    "bytes": 31904
+  },
+  "REVOLUCAO": {
+    "file": "REVOLUCAO.webp",
+    "bytes": 32814
+  },
+  "IMPERIO": {
+    "file": "IMPERIO.webp",
+    "bytes": 30160
+  },
+  "DITADURA": {
+    "file": "DITADURA.webp",
+    "bytes": 29158
+  },
+  "ANTIGO": {
+    "file": "ANTIGO.webp",
+    "bytes": 27738
+  },
+  "SECULO": {
+    "file": "SECULO.webp",
+    "bytes": 31092
+  },
+  "DINOSSAURO": {
+    "file": "DINOSSAURO.webp",
+    "bytes": 31302
+  },
+  "PIRAMIDE": {
+    "file": "PIRAMIDE.webp",
+    "bytes": 32492
+  },
+  "RELIGIAO": {
+    "file": "RELIGIAO.webp",
+    "bytes": 30092
+  },
+  "FE": {
+    "file": "FE.webp",
+    "bytes": 29526
+  },
+  "CATOLICO": {
+    "file": "CATOLICO.webp",
+    "bytes": 30062
+  },
+  "EVANGELICO": {
+    "file": "EVANGELICO.webp",
+    "bytes": 30298
+  },
+  "ESPIRITA": {
+    "file": "ESPIRITA.webp",
+    "bytes": 30844
+  },
+  "UMBANDA": {
+    "file": "UMBANDA.webp",
+    "bytes": 31752
+  },
+  "CANDOMBLE": {
+    "file": "CANDOMBLE.webp",
+    "bytes": 33330
+  },
+  "BUDISMO": {
+    "file": "BUDISMO.webp",
+    "bytes": 30892
+  },
+  "ISLAMISMO": {
+    "file": "ISLAMISMO.webp",
+    "bytes": 31708
+  },
+  "JUDAISMO": {
+    "file": "JUDAISMO.webp",
+    "bytes": 28344
+  },
+  "ANJO": {
+    "file": "ANJO.webp",
+    "bytes": 34376
+  },
+  "CEU": {
+    "file": "CEU.webp",
+    "bytes": 28872
+  },
+  "MILAGRE": {
+    "file": "MILAGRE.webp",
+    "bytes": 33736
+  },
+  "BATISMO": {
+    "file": "BATISMO.webp",
+    "bytes": 27212
+  },
+  "BENCAO": {
+    "file": "BENCAO.webp",
+    "bytes": 31780
+  },
+  "PADRE": {
+    "file": "PADRE.webp",
+    "bytes": 27958
+  },
+  "PASTOR": {
+    "file": "PASTOR.webp",
+    "bytes": 28616
+  },
+  "CRUZ": {
+    "file": "CRUZ.webp",
+    "bytes": 30250
+  },
+  "REGIAO_NORTE": {
+    "file": "REGIAO_NORTE.webp",
+    "bytes": 30714
+  },
+  "REGIAO_NORDESTE": {
+    "file": "REGIAO_NORDESTE.webp",
+    "bytes": 30606
+  },
+  "REGIAO_CENTRO_OESTE": {
+    "file": "REGIAO_CENTRO_OESTE.webp",
+    "bytes": 30570
+  },
+  "REGIAO_SUDESTE": {
+    "file": "REGIAO_SUDESTE.webp",
+    "bytes": 29946
+  },
+  "REGIAO_SUL": {
+    "file": "REGIAO_SUL.webp",
+    "bytes": 29502
+  },
+  "DISTRITO_FEDERAL": {
+    "file": "DISTRITO_FEDERAL.webp",
+    "bytes": 30428
+  },
+  "ACRE": {
+    "file": "ACRE.webp",
+    "bytes": 28562
+  },
+  "AMAPA": {
+    "file": "AMAPA.webp",
+    "bytes": 29362
+  },
+  "AMAZONAS": {
+    "file": "AMAZONAS.webp",
+    "bytes": 30468
+  },
+  "PARA": {
+    "file": "PARA.webp",
+    "bytes": 28054
+  },
+  "RONDONIA": {
+    "file": "RONDONIA.webp",
+    "bytes": 28538
+  },
+  "RORAIMA": {
+    "file": "RORAIMA.webp",
+    "bytes": 30668
+  },
+  "ALAGOAS": {
+    "file": "ALAGOAS.webp",
+    "bytes": 31770
+  },
+  "CEARA": {
+    "file": "CEARA.webp",
+    "bytes": 28048
+  },
+  "MARANHAO": {
+    "file": "MARANHAO.webp",
+    "bytes": 30244
+  },
+  "PARAIBA": {
+    "file": "PARAIBA.webp",
+    "bytes": 30876
+  },
+  "PERNAMBUCO": {
+    "file": "PERNAMBUCO.webp",
+    "bytes": 30470
+  },
+  "PIAUI": {
+    "file": "PIAUI.webp",
+    "bytes": 28674
+  },
+  "RIO_GRANDE_DO_NORTE": {
+    "file": "RIO_GRANDE_DO_NORTE.webp",
+    "bytes": 30746
+  },
+  "SERGIPE": {
+    "file": "SERGIPE.webp",
+    "bytes": 30516
+  },
+  "TOCANTINS": {
+    "file": "TOCANTINS.webp",
+    "bytes": 30470
+  },
+  "GOIAS": {
+    "file": "GOIAS.webp",
+    "bytes": 31758
+  },
+  "MATO_GROSSO": {
+    "file": "MATO_GROSSO.webp",
+    "bytes": 31318
+  },
+  "MATO_GROSSO_DO_SUL": {
+    "file": "MATO_GROSSO_DO_SUL.webp",
+    "bytes": 31708
+  },
+  "ESPIRITO_SANTO": {
+    "file": "ESPIRITO_SANTO.webp",
+    "bytes": 29596
+  },
+  "SANTA_CATARINA": {
+    "file": "SANTA_CATARINA.webp",
+    "bytes": 29448
+  },
+  "BELO_HORIZONTE": {
+    "file": "BELO_HORIZONTE.webp",
+    "bytes": 30554
+  },
+  "SALVADOR": {
+    "file": "SALVADOR.webp",
+    "bytes": 29404
+  },
+  "PORTO_ALEGRE": {
+    "file": "PORTO_ALEGRE.webp",
+    "bytes": 29782
+  },
+  "BELEM": {
+    "file": "BELEM.webp",
+    "bytes": 28290
+  },
+  "ALEMANHA": {
+    "file": "ALEMANHA.webp",
+    "bytes": 26714
+  },
+  "ITALIA": {
+    "file": "ITALIA.webp",
+    "bytes": 28100
+  },
+  "ESPANHA": {
+    "file": "ESPANHA.webp",
+    "bytes": 30836
+  },
+  "INGLATERRA": {
+    "file": "INGLATERRA.webp",
+    "bytes": 30366
+  },
+  "SUICA": {
+    "file": "SUICA.webp",
+    "bytes": 31418
+  },
+  "HOLANDA": {
+    "file": "HOLANDA.webp",
+    "bytes": 29942
+  },
+  "CANADA": {
+    "file": "CANADA.webp",
+    "bytes": 30702
+  },
+  "MEXICO": {
+    "file": "MEXICO.webp",
+    "bytes": 30874
+  },
+  "CHILE": {
+    "file": "CHILE.webp",
+    "bytes": 30672
+  },
+  "URUGUAI": {
+    "file": "URUGUAI.webp",
+    "bytes": 30014
+  },
+  "PARAGUAI": {
+    "file": "PARAGUAI.webp",
+    "bytes": 29304
+  },
+  "COLOMBIA": {
+    "file": "COLOMBIA.webp",
+    "bytes": 30218
+  },
+  "PERU": {
+    "file": "PERU.webp",
+    "bytes": 29692
+  },
+  "BOLIVIA": {
+    "file": "BOLIVIA.webp",
+    "bytes": 31708
+  },
+  "VENEZUELA": {
+    "file": "VENEZUELA.webp",
+    "bytes": 30412
+  },
+  "CUBA": {
+    "file": "CUBA.webp",
+    "bytes": 32274
+  },
+  "AUSTRALIA": {
+    "file": "AUSTRALIA.webp",
+    "bytes": 30036
+  },
+  "ISRAEL": {
+    "file": "ISRAEL.webp",
+    "bytes": 30566
+  },
+  "CHINA": {
+    "file": "CHINA.webp",
+    "bytes": 30482
+  },
+  "COREIA_DO_SUL": {
+    "file": "COREIA_DO_SUL.webp",
+    "bytes": 28532
+  },
+  "RUSSIA": {
+    "file": "RUSSIA.webp",
+    "bytes": 32300
+  },
+  "INDIA": {
+    "file": "INDIA.webp",
+    "bytes": 26038
+  },
+  "EGITO": {
+    "file": "EGITO.webp",
+    "bytes": 30030
+  },
+  "AFRICA_DO_SUL": {
+    "file": "AFRICA_DO_SUL.webp",
+    "bytes": 29034
+  },
+  "MACACO": {
+    "file": "MACACO.webp",
+    "bytes": 33058
+  },
+  "ZEBRA": {
+    "file": "ZEBRA.webp",
+    "bytes": 31996
+  },
+  "TIGRE": {
+    "file": "TIGRE.webp",
+    "bytes": 32194
+  },
+  "LOBO": {
+    "file": "LOBO.webp",
+    "bytes": 30484
+  },
+  "RAPOSA": {
+    "file": "RAPOSA.webp",
+    "bytes": 27788
+  },
+  "PANDA": {
+    "file": "PANDA.webp",
+    "bytes": 27562
+  },
+  "COELHO": {
+    "file": "COELHO.webp",
+    "bytes": 32208
+  },
+  "RATO": {
+    "file": "RATO.webp",
+    "bytes": 28204
+  },
+  "GALINHA": {
+    "file": "GALINHA.webp",
+    "bytes": 31550
+  },
+  "GALO": {
+    "file": "GALO.webp",
+    "bytes": 27302
+  },
+  "PATO": {
+    "file": "PATO.webp",
+    "bytes": 28924
+  },
+  "OVELHA": {
+    "file": "OVELHA.webp",
+    "bytes": 31846
+  },
+  "CABRA": {
+    "file": "CABRA.webp",
+    "bytes": 31440
+  },
+  "BURRO": {
+    "file": "BURRO.webp",
+    "bytes": 36518
+  },
+  "TOURO": {
+    "file": "TOURO.webp",
+    "bytes": 32252
+  },
+  "CAMELO": {
+    "file": "CAMELO.webp",
+    "bytes": 31428
+  },
+  "PERU_AVE": {
+    "file": "PERU_AVE.webp",
+    "bytes": 28882
+  },
+  "PINTINHO": {
+    "file": "PINTINHO.webp",
+    "bytes": 29472
+  },
+  "PINGUIM": {
+    "file": "PINGUIM.webp",
+    "bytes": 31438
+  },
+  "FOCA": {
+    "file": "FOCA.webp",
+    "bytes": 30820
+  },
+  "GOLFINHO": {
+    "file": "GOLFINHO.webp",
+    "bytes": 29154
+  },
+  "POLVO": {
+    "file": "POLVO.webp",
+    "bytes": 31042
+  },
+  "ESTRELA_MAR": {
+    "file": "ESTRELA_MAR.webp",
+    "bytes": 30434
+  },
+  "AGUA_VIVA": {
+    "file": "AGUA_VIVA.webp",
+    "bytes": 29022
+  },
+  "JACARE": {
+    "file": "JACARE.webp",
+    "bytes": 33744
+  },
+  "SAPO": {
+    "file": "SAPO.webp",
+    "bytes": 29432
+  },
+  "LAGARTO": {
+    "file": "LAGARTO.webp",
+    "bytes": 30978
+  },
+  "CAPIVARA": {
+    "file": "CAPIVARA.webp",
+    "bytes": 30024
+  },
+  "TAMANDUA": {
+    "file": "TAMANDUA.webp",
+    "bytes": 30162
+  },
+  "TATU": {
+    "file": "TATU.webp",
+    "bytes": 32970
+  },
+  "PAPAGAIO": {
+    "file": "PAPAGAIO.webp",
+    "bytes": 29598
+  },
+  "ARARA": {
+    "file": "ARARA.webp",
+    "bytes": 33622
+  },
+  "TUCANO": {
+    "file": "TUCANO.webp",
+    "bytes": 31494
+  },
+  "CORUJA": {
+    "file": "CORUJA.webp",
+    "bytes": 31228
+  },
+  "AGUIA": {
+    "file": "AGUIA.webp",
+    "bytes": 28446
+  },
+  "POMBA": {
+    "file": "POMBA.webp",
+    "bytes": 33790
+  },
+  "FLAMINGO": {
+    "file": "FLAMINGO.webp",
+    "bytes": 30570
+  },
+  "PAVAO": {
+    "file": "PAVAO.webp",
+    "bytes": 35914
+  },
+  "AVESTRUZ": {
+    "file": "AVESTRUZ.webp",
+    "bytes": 30416
+  },
+  "BEIJA_FLOR": {
+    "file": "BEIJA_FLOR.webp",
+    "bytes": 30850
+  },
+  "BOTO": {
+    "file": "BOTO.webp",
+    "bytes": 30912
+  },
+  "PREGUICA_ANIMAL": {
+    "file": "PREGUICA_ANIMAL.webp",
+    "bytes": 32576
+  },
+  "BORBOLETA": {
+    "file": "BORBOLETA.webp",
+    "bytes": 31734
+  },
+  "JOANINHA": {
+    "file": "JOANINHA.webp",
+    "bytes": 31936
+  },
+  "GAFANHOTO": {
+    "file": "GAFANHOTO.webp",
+    "bytes": 30372
+  },
+  "MOSCA": {
+    "file": "MOSCA.webp",
+    "bytes": 31736
+  },
+  "MINHOCA": {
+    "file": "MINHOCA.webp",
+    "bytes": 31096
+  },
+  "CARACOL": {
+    "file": "CARACOL.webp",
+    "bytes": 31560
+  },
+  "FUTSAL": {
+    "file": "FUTSAL.webp",
+    "bytes": 31638
+  },
+  "HANDEBOL": {
+    "file": "HANDEBOL.webp",
+    "bytes": 33262
+  },
+  "ATLETISMO": {
+    "file": "ATLETISMO.webp",
+    "bytes": 31092
+  },
+  "GINASTICA": {
+    "file": "GINASTICA.webp",
+    "bytes": 31234
+  },
+  "BOXE": {
+    "file": "BOXE.webp",
+    "bytes": 29292
+  },
+  "CICLISMO": {
+    "file": "CICLISMO.webp",
+    "bytes": 31816
+  },
+  "PING_PONG": {
+    "file": "PING_PONG.webp",
+    "bytes": 31468
+  },
+  "FUTEVOLEI": {
+    "file": "FUTEVOLEI.webp",
+    "bytes": 30704
+  },
+  "VOLEI_PRAIA": {
+    "file": "VOLEI_PRAIA.webp",
+    "bytes": 31488
+  },
+  "GOLFE": {
+    "file": "GOLFE.webp",
+    "bytes": 30032
+  },
+  "BEISEBOL": {
+    "file": "BEISEBOL.webp",
+    "bytes": 29562
+  },
+  "FUTEBOL_AMERICANO": {
+    "file": "FUTEBOL_AMERICANO.webp",
+    "bytes": 30718
+  },
+  "REMO": {
+    "file": "REMO.webp",
+    "bytes": 32638
+  },
+  "HIPISMO": {
+    "file": "HIPISMO.webp",
+    "bytes": 33388
+  },
+  "ESGRIMA": {
+    "file": "ESGRIMA.webp",
+    "bytes": 30910
+  },
+  "ESCALADA": {
+    "file": "ESCALADA.webp",
+    "bytes": 34148
+  },
+  "YOGA": {
+    "file": "YOGA.webp",
+    "bytes": 32212
+  },
+  "PILATES": {
+    "file": "PILATES.webp",
+    "bytes": 32058
+  },
+  "PARAOLIMPIADAS": {
+    "file": "PARAOLIMPIADAS.webp",
+    "bytes": 33682
+  },
+  "SURDOLIMPIADAS": {
+    "file": "SURDOLIMPIADAS.webp",
+    "bytes": 31952
+  },
+  "GOL": {
+    "file": "GOL.webp",
+    "bytes": 34658
+  },
+  "ARBITRO": {
+    "file": "ARBITRO.webp",
+    "bytes": 31778
+  },
+  "CAMPEAO": {
+    "file": "CAMPEAO.webp",
+    "bytes": 32696
+  },
+  "MEDALHA": {
+    "file": "MEDALHA.webp",
+    "bytes": 29414
+  },
+  "PIANO": {
+    "file": "PIANO.webp",
+    "bytes": 33138
+  },
+  "BATERIA_MUSICA": {
+    "file": "BATERIA_MUSICA.webp",
+    "bytes": 32700
+  },
+  "GUITARRA": {
+    "file": "GUITARRA.webp",
+    "bytes": 32714
+  },
+  "VIOLINO": {
+    "file": "VIOLINO.webp",
+    "bytes": 31920
+  },
+  "FLAUTA": {
+    "file": "FLAUTA.webp",
+    "bytes": 30504
+  },
+  "TROMPETE": {
+    "file": "TROMPETE.webp",
+    "bytes": 30244
+  },
+  "SAXOFONE": {
+    "file": "SAXOFONE.webp",
+    "bytes": 34080
+  },
+  "SANFONA": {
+    "file": "SANFONA.webp",
+    "bytes": 33816
+  },
+  "PANDEIRO": {
+    "file": "PANDEIRO.webp",
+    "bytes": 32564
+  },
+  "TAMBOR": {
+    "file": "TAMBOR.webp",
+    "bytes": 32056
+  },
+  "HARPA": {
+    "file": "HARPA.webp",
+    "bytes": 32046
+  },
+  "BERIMBAU": {
+    "file": "BERIMBAU.webp",
+    "bytes": 31672
+  },
+  "CARRINHO_BRINQUEDO": {
+    "file": "CARRINHO_BRINQUEDO.webp",
+    "bytes": 31946
+  },
+  "PIPA": {
+    "file": "PIPA.webp",
+    "bytes": 31210
+  },
+  "PIAO": {
+    "file": "PIAO.webp",
+    "bytes": 31838
+  },
+  "QUEBRA_CABECA": {
+    "file": "QUEBRA_CABECA.webp",
+    "bytes": 30214
+  },
+  "LEGO": {
+    "file": "LEGO.webp",
+    "bytes": 31272
+  },
+  "URSO_PELUCIA": {
+    "file": "URSO_PELUCIA.webp",
+    "bytes": 32036
+  },
+  "BAMBOLE": {
+    "file": "BAMBOLE.webp",
+    "bytes": 33772
+  },
+  "PULAR_CORDA": {
+    "file": "PULAR_CORDA.webp",
+    "bytes": 32552
+  },
+  "PATINS": {
+    "file": "PATINS.webp",
+    "bytes": 31882
+  },
+  "XADREZ": {
+    "file": "XADREZ.webp",
+    "bytes": 31278
+  },
+  "BARALHO": {
+    "file": "BARALHO.webp",
+    "bytes": 32342
+  },
+  "DOMINO": {
+    "file": "DOMINO.webp",
+    "bytes": 31278
+  },
+  "DADO": {
+    "file": "DADO.webp",
+    "bytes": 32768
+  },
+  "MASSINHA": {
+    "file": "MASSINHA.webp",
+    "bytes": 31846
+  },
+  "BALAO_FESTA": {
+    "file": "BALAO_FESTA.webp",
+    "bytes": 31976
+  },
+  "GANGORRA": {
+    "file": "GANGORRA.webp",
+    "bytes": 31112
+  },
+  "AMARELINHA": {
+    "file": "AMARELINHA.webp",
+    "bytes": 31590
+  },
+  "ESCONDE_ESCONDE": {
+    "file": "ESCONDE_ESCONDE.webp",
+    "bytes": 32220
+  },
+  "ACAMPAR": {
+    "file": "ACAMPAR.webp",
+    "bytes": 33704
+  },
+  "BARRACA": {
+    "file": "BARRACA.webp",
+    "bytes": 32032
+  },
+  "FOGUEIRA": {
+    "file": "FOGUEIRA.webp",
+    "bytes": 32846
+  },
+  "LANTERNA": {
+    "file": "LANTERNA.webp",
+    "bytes": 28264
+  },
+  "SACO_DORMIR": {
+    "file": "SACO_DORMIR.webp",
+    "bytes": 31192
+  },
+  "BUSSOLA": {
+    "file": "BUSSOLA.webp",
+    "bytes": 31198
+  },
+  "CORDA": {
+    "file": "CORDA.webp",
+    "bytes": 31796
+  },
+  "CANIVETE": {
+    "file": "CANIVETE.webp",
+    "bytes": 31714
+  },
+  "REPELENTE": {
+    "file": "REPELENTE.webp",
+    "bytes": 31266
+  },
+  "REDE_DESCANSO": {
+    "file": "REDE_DESCANSO.webp",
+    "bytes": 29308
+  },
+  "LENHA": {
+    "file": "LENHA.webp",
+    "bytes": 30008
+  },
+  "ESCOTEIRO": {
+    "file": "ESCOTEIRO.webp",
+    "bytes": 29034
+  },
+  "AREIA": {
+    "file": "AREIA.webp",
+    "bytes": 30982
+  },
+  "ONDA": {
+    "file": "ONDA.webp",
+    "bytes": 30772
+  },
+  "CONCHA": {
+    "file": "CONCHA.webp",
+    "bytes": 31052
+  },
+  "PROTETOR_SOLAR": {
+    "file": "PROTETOR_SOLAR.webp",
+    "bytes": 30452
+  },
+  "GUARDA_SOL": {
+    "file": "GUARDA_SOL.webp",
+    "bytes": 30102
+  },
+  "CADEIRA_PRAIA": {
+    "file": "CADEIRA_PRAIA.webp",
+    "bytes": 31088
+  },
+  "BIQUINI": {
+    "file": "BIQUINI.webp",
+    "bytes": 29906
+  },
+  "SUNGA": {
+    "file": "SUNGA.webp",
+    "bytes": 30868
+  },
+  "BOIA": {
+    "file": "BOIA.webp",
+    "bytes": 32390
+  },
+  "CASTELO_AREIA": {
+    "file": "CASTELO_AREIA.webp",
+    "bytes": 29524
+  },
+  "LANCHA": {
+    "file": "LANCHA.webp",
+    "bytes": 28808
+  },
+  "SALVA_VIDAS": {
+    "file": "SALVA_VIDAS.webp",
+    "bytes": 32336
+  },
+  "DIA_DAS_MAES": {
+    "file": "DIA_DAS_MAES.webp",
+    "bytes": 31274
+  },
+  "DIA_DOS_PAIS": {
+    "file": "DIA_DOS_PAIS.webp",
+    "bytes": 31196
+  },
+  "DIA_DAS_CRIANCAS": {
+    "file": "DIA_DAS_CRIANCAS.webp",
+    "bytes": 31540
+  },
+  "DIA_NAMORADOS": {
+    "file": "DIA_NAMORADOS.webp",
+    "bytes": 31828
+  },
+  "FESTA_JUNINA": {
+    "file": "FESTA_JUNINA.webp",
+    "bytes": 31856
+  },
+  "FORMATURA": {
+    "file": "FORMATURA.webp",
+    "bytes": 31940
+  },
+  "PAPAI_NOEL": {
+    "file": "PAPAI_NOEL.webp",
+    "bytes": 32022
+  },
+  "ARVORE_NATAL": {
+    "file": "ARVORE_NATAL.webp",
+    "bytes": 33384
+  },
+  "PRESEPIO": {
+    "file": "PRESEPIO.webp",
+    "bytes": 32636
+  },
+  "RENA": {
+    "file": "RENA.webp",
+    "bytes": 34298
+  },
+  "SINO": {
+    "file": "SINO.webp",
+    "bytes": 30810
+  },
+  "GUIRLANDA": {
+    "file": "GUIRLANDA.webp",
+    "bytes": 33476
+  },
+  "CEIA": {
+    "file": "CEIA.webp",
+    "bytes": 32232
+  },
+  "PANETONE": {
+    "file": "PANETONE.webp",
+    "bytes": 31180
+  },
+  "FOGOS_ARTIFICIO": {
+    "file": "FOGOS_ARTIFICIO.webp",
+    "bytes": 36416
+  },
+  "BRINDE": {
+    "file": "BRINDE.webp",
+    "bytes": 32370
+  },
+  "MEIA_NOITE": {
+    "file": "MEIA_NOITE.webp",
+    "bytes": 32386
+  },
+  "TRENO": {
+    "file": "TRENO.webp",
+    "bytes": 32126
+  },
+  "HALLOWEEN": {
+    "file": "HALLOWEEN.webp",
+    "bytes": 32936
+  },
+  "BRUXA": {
+    "file": "BRUXA.webp",
+    "bytes": 26680
+  },
+  "FANTASMA": {
+    "file": "FANTASMA.webp",
+    "bytes": 29682
+  },
+  "VAMPIRO": {
+    "file": "VAMPIRO.webp",
+    "bytes": 27118
+  },
+  "ABOBORA": {
+    "file": "ABOBORA.webp",
+    "bytes": 30166
+  },
+  "MORCEGO": {
+    "file": "MORCEGO.webp",
+    "bytes": 32346
+  },
+  "CAVEIRA": {
+    "file": "CAVEIRA.webp",
+    "bytes": 33432
+  },
+  "MONSTRO": {
+    "file": "MONSTRO.webp",
+    "bytes": 34794
+  },
+  "ZUMBI": {
+    "file": "ZUMBI.webp",
+    "bytes": 32878
+  },
+  "SUSTO": {
+    "file": "SUSTO.webp",
+    "bytes": 33106
+  },
+  "FANTASIA": {
+    "file": "FANTASIA.webp",
+    "bytes": 31534
+  },
+  "TEIA_ARANHA": {
+    "file": "TEIA_ARANHA.webp",
+    "bytes": 33940
+  },
+  "CRUZEIRO": {
+    "file": "CRUZEIRO.webp",
+    "bytes": 31210
+  },
+  "ATLETICO_MG": {
+    "file": "ATLETICO_MG.webp",
+    "bytes": 29224
+  },
+  "FLUMINENSE": {
+    "file": "FLUMINENSE.webp",
+    "bytes": 30626
+  },
+  "EC_BAHIA": {
+    "file": "EC_BAHIA.webp",
+    "bytes": 30398
+  },
+  "VITORIA_FC": {
+    "file": "VITORIA_FC.webp",
+    "bytes": 30558
+  },
+  "ATHLETICO_PR": {
+    "file": "ATHLETICO_PR.webp",
+    "bytes": 30524
+  },
+  "CORITIBA": {
+    "file": "CORITIBA.webp",
+    "bytes": 30322
+  },
+  "FORTALEZA_FC": {
+    "file": "FORTALEZA_FC.webp",
+    "bytes": 30776
+  },
+  "CEARA_FC": {
+    "file": "CEARA_FC.webp",
+    "bytes": 28542
+  },
+  "SPORT_RECIFE": {
+    "file": "SPORT_RECIFE.webp",
+    "bytes": 29088
+  },
+  "GOIAS_FC": {
+    "file": "GOIAS_FC.webp",
+    "bytes": 29726
+  },
+  "AMERICA_MG": {
+    "file": "AMERICA_MG.webp",
+    "bytes": 32564
+  },
+  "REAL_MADRID": {
+    "file": "REAL_MADRID.webp",
+    "bytes": 31084
+  },
+  "BARCELONA": {
+    "file": "BARCELONA.webp",
+    "bytes": 30492
+  },
+  "PSG": {
+    "file": "PSG.webp",
+    "bytes": 30288
+  },
+  "MANCHESTER_CITY": {
+    "file": "MANCHESTER_CITY.webp",
+    "bytes": 30088
+  },
+  "LIVERPOOL": {
+    "file": "LIVERPOOL.webp",
+    "bytes": 29910
+  },
+  "BAYERN_MUNIQUE": {
+    "file": "BAYERN_MUNIQUE.webp",
+    "bytes": 29552
+  },
+  "JUVENTUS": {
+    "file": "JUVENTUS.webp",
+    "bytes": 29466
+  },
+  "MILAN": {
+    "file": "MILAN.webp",
+    "bytes": 29122
+  },
+  "INTER_MILAO": {
+    "file": "INTER_MILAO.webp",
+    "bytes": 29300
+  },
+  "BOCA_JUNIORS": {
+    "file": "BOCA_JUNIORS.webp",
+    "bytes": 29446
+  },
+  "RIVER_PLATE": {
+    "file": "RIVER_PLATE.webp",
+    "bytes": 28120
+  },
+  "BENFICA": {
+    "file": "BENFICA.webp",
+    "bytes": 28654
+  },
+  "SUPER_HEROI": {
+    "file": "SUPER_HEROI.webp",
+    "bytes": 32408
+  },
+  "VILAO": {
+    "file": "VILAO.webp",
+    "bytes": 34922
+  },
+  "HOMEM_ARANHA": {
+    "file": "HOMEM_ARANHA.webp",
+    "bytes": 31704
+  },
+  "BATMAN": {
+    "file": "BATMAN.webp",
+    "bytes": 30292
+  },
+  "SUPERMAN": {
+    "file": "SUPERMAN.webp",
+    "bytes": 30514
+  },
+  "MULHER_MARAVILHA": {
+    "file": "MULHER_MARAVILHA.webp",
+    "bytes": 31924
+  },
+  "HULK": {
+    "file": "HULK.webp",
+    "bytes": 33406
+  },
+  "HOMEM_FERRO": {
+    "file": "HOMEM_FERRO.webp",
+    "bytes": 27844
+  },
+  "CAPITAO_AMERICA": {
+    "file": "CAPITAO_AMERICA.webp",
+    "bytes": 30912
+  },
+  "THOR": {
+    "file": "THOR.webp",
+    "bytes": 29986
+  },
+  "WOLVERINE": {
+    "file": "WOLVERINE.webp",
+    "bytes": 27994
+  },
+  "CORINGA": {
+    "file": "CORINGA.webp",
+    "bytes": 30430
+  },
+  "SIGNO": {
+    "file": "SIGNO.webp",
+    "bytes": 30960
+  },
+  "ESTRELA": {
+    "file": "ESTRELA.webp",
+    "bytes": 32448
+  },
+  "PLANETA": {
+    "file": "PLANETA.webp",
+    "bytes": 30464
+  },
+  "ARIES": {
+    "file": "ARIES.webp",
+    "bytes": 32382
+  },
+  "GEMEOS_SIGNO": {
+    "file": "GEMEOS_SIGNO.webp",
+    "bytes": 31798
+  },
+  "CANCER_SIGNO": {
+    "file": "CANCER_SIGNO.webp",
+    "bytes": 31318
+  },
+  "VIRGEM_SIGNO": {
+    "file": "VIRGEM_SIGNO.webp",
+    "bytes": 28686
+  },
+  "LIBRA_SIGNO": {
+    "file": "LIBRA_SIGNO.webp",
+    "bytes": 28626
+  },
+  "SAGITARIO": {
+    "file": "SAGITARIO.webp",
+    "bytes": 30572
+  },
+  "CAPRICORNIO": {
+    "file": "CAPRICORNIO.webp",
+    "bytes": 26956
+  },
+  "AQUARIO": {
+    "file": "AQUARIO.webp",
+    "bytes": 30426
+  },
+  "JUPITER": {
+    "file": "JUPITER.webp",
+    "bytes": 31896
   }
 }

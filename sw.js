@@ -2,7 +2,7 @@
  * Copyright (C) 2026 Fabiano Braga // 4u-Labs (4u.ia.br)
  * Licensed under GNU AGPL-3.0
  */
-const CACHE_NAME = 'librasfacil-4ulabs-v30';
+const CACHE_NAME = 'librasfacil-4ulabs-v31';
 const OFFLINE_ASSETS = [
   './',
   './index.php',
@@ -32,7 +32,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((keys) => Promise.all(
-      keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k))
+      keys.filter((k) => k.startsWith('librasfacil-4ulabs-') && k !== CACHE_NAME).map((k) => caches.delete(k))
     )).then(() => self.clients.claim())
   );
 });

@@ -501,7 +501,10 @@
       descPt: 'Tecnologia, aplicativo, navegador, baixar, instalar, site, gratuito, acessar, equipe e redes sociais.',
       descEn: 'Technology, app, browser, download, install, website, free access, team, and social media.',
       color: '#6366f1'
-    }
+    },
+    {"id": "politica_historia", "icon": "🏛️", "titlePt": "Política & História", "titleEn": "Politics & History", "descPt": "Cidadania, instituições e conceitos históricos.", "descEn": "Citizenship, institutions and historical concepts.", "color": "#a78bfa"},
+    {"id": "musica_instrumentos", "icon": "🎵", "titlePt": "Música & Instrumentos", "titleEn": "Music & Instruments", "descPt": "Mímica visual de instrumentos e movimentos musicais.", "descEn": "Visual mime of instruments and musical movements.", "color": "#f59e0b"},
+    {"id": "herois_astrologia", "icon": "✨", "titlePt": "Heróis & Astrologia", "titleEn": "Heroes & Astrology", "descPt": "Referências de cultura pop e astrologia com variação regional.", "descEn": "Pop culture and astrology references with regional variation.", "color": "#38bdf8"}
   ];
 
   // Compact builder for sign entries
@@ -6472,6 +6475,1254 @@
     s('CHAMADA_VIDEO', 'tech_digital', 'Chamada de vídeo', 'Video call', '📹', {
       f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'face', motion: 'oscillate', face: 'happy',
       hsPt: 'Mão em tela enquanto a outra sinaliza vídeo', hsEn: 'Hand holding screen while signing video call'
+    }),
+    s('POLITICA', 'politica_historia', 'Política', 'Politics', '🏛️', {
+      f: ['bent', 'ext', 'ext', 'curled', 'curled'], loc: 'chest', motion: 'circle', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em P girando em círculo diante do peito representando gestão pública.', hsEn: 'Empty-hand mime, without props or accessories: P-hand circling before chest.'
+    }),
+    s('PRESIDENTE', 'politica_historia', 'Presidente', 'President', '🏛️', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'forehead', motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos em C/P saindo das têmporas ou faixa presidencial descendo no peito.', hsEn: 'Empty-hand mime, without props or accessories: Both curved hands beside temples lowering toward chest.'
+    }),
+    s('GOVERNADOR', 'politica_historia', 'Governador', 'Governor', '🏛️', {
+      f: ['ext', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em G tocando o ombro e descendo em faixa estadual.', hsEn: 'Empty-hand mime, without props or accessories: G-hand moving down from shoulder.'
+    }),
+    s('PREFEITO', 'politica_historia', 'Prefeito', 'Mayor', '🏛️', {
+      f: ['bent', 'ext', 'ext', 'curled', 'curled'], loc: 'forehead', motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em P tocando a testa e indicando gestão da cidade.', hsEn: 'Empty-hand mime, without props or accessories: P-hand near forehead in a short gesture.'
+    }),
+    s('DEPUTADO', 'politica_historia', 'Deputado', 'Congressperson', '🏛️', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em D descendo em faixa no peito representando parlamentar.', hsEn: 'Empty-hand mime, without props or accessories: D-hand lowering across chest.'
+    }),
+    s('SENADOR', 'politica_historia', 'Senador', 'Senator', '🏛️', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em S passando pela lateral do peito em cargo legislativo superior.', hsEn: 'Empty-hand mime, without props or accessories: Closed hand lowering beside chest.'
+    }),
+    s('VEREADOR', 'politica_historia', 'Vereador', 'City councilor', '🏛️', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chest', motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em V descendo em faixa curta sobre o peito em nível municipal.', hsEn: 'Empty-hand mime, without props or accessories: V-hand lowering briefly across chest.'
+    }),
+    s('MINISTRO', 'politica_historia', 'Ministro', 'Minister', '🏛️', {
+      f: ['curled', 'bent', 'bent', 'bent', 'curled'], loc: 'chest', motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em M apoiada no ombro ou descendo no peito em autoridade executiva.', hsEn: 'Empty-hand mime, without props or accessories: M-hand lowering from shoulder.'
+    }),
+    s('GOVERNO', 'politica_historia', 'Governo', 'Government', '🏛️', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'forehead', motion: 'circle', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dedo indicador direito tocando a lateral da testa e girando firme em comando.', hsEn: 'Empty-hand mime, without props or accessories: Index turning beside temple.'
+    }),
+    s('CONGRESSO', 'politica_historia', 'Congresso', 'Congress', '🏛️', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mãos formando cúpula e prédio amplo onde parlamentares se reúnem.', hsEn: 'Empty-hand mime, without props or accessories: Both flat hands forming an arched contour.'
+    }),
+    s('CONSTITUICAO', 'politica_historia', 'Constituição', 'Constitution', '🏛️', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em C tocando o livro de leis aberto na palma esquerda com respeito.', hsEn: 'Empty-hand mime, without props or accessories: Curved hand lowering toward the other open palm.'
+    }),
+    s('DEMOCRACIA', 'politica_historia', 'Democracia', 'Democracy', '🏛️', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'circle', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mãos em D unindo povo em círculo igualitário com direito a voto.', hsEn: 'Empty-hand mime, without props or accessories: Both hands circling toward each other.'
+    }),
+    s('PARTIDO', 'politica_historia', 'Partido político', 'Political party', '🏛️', {
+      f: ['bent', 'ext', 'ext', 'curled', 'curled'], loc: 'chest', motion: 'slide', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em P dividindo grupos organizados em siglas distintas.', hsEn: 'Empty-hand mime, without props or accessories: P-hand shifting sideways before chest.'
+    }),
+    s('CANDIDATO', 'politica_historia', 'Candidato', 'Candidate', '🏛️', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'push', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em C apresentando-se à frente em disputa eleitoral.', hsEn: 'Empty-hand mime, without props or accessories: Curved hand extending forward.'
+    }),
+    s('URNA', 'politica_historia', 'Urna eleitoral', 'Ballot box', '🏛️', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão digitando números na caixa inclinada e confirmando o voto verde.', hsEn: 'Empty-hand mime, without props or accessories: Fingers tapping above the other tilted palm.'
+    }),
+    s('CORRUPCAO', 'politica_historia', 'Corrupção', 'Corruption', '🏛️', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'slide', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'negation',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita pegando dinheiro escondido por baixo da palma esquerda.', hsEn: 'Empty-hand mime, without props or accessories: Pinching hand passing beneath the other flat palm.'
+    }),
+    s('PROTESTO', 'politica_historia', 'Protesto / Manifestação', 'Protest', '🏛️', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'up', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'negation',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Punho direito erguido em marcha com multidão avançando.', hsEn: 'Empty-hand mime, without props or accessories: Closed fist raised firmly beside head.'
+    }),
+    s('GREVE', 'politica_historia', 'Greve', 'Strike', '🏛️', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'close', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mãos cruzando-se em parada total do trabalho com braços firmes.', hsEn: 'Empty-hand mime, without props or accessories: Two forearms crossing firmly before chest.'
+    }),
+    s('CIDADAO', 'politica_historia', 'Cidadão', 'Citizen', '🏛️', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em C tocando o peito e unindo-se ao país/sociedade com direitos.', hsEn: 'Empty-hand mime, without props or accessories: Curved hand touching chest.'
+    }),
+    s('JUSTICA', 'politica_historia', 'Justiça', 'Justice', '🏛️', {
+      f: ['bent', 'bent', 'ext', 'ext', 'ext'], motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos em F equilibrando pratos de balança exatamente no mesmo nível.', hsEn: 'Empty-hand mime, without props or accessories: Both F-hands held at the same level.'
+    }),
+    s('GUERRA', 'politica_historia', 'Guerra', 'War', '🏛️', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos com dedos abertos entrelaçados avançando alternadamente em confronto.', hsEn: 'Empty-hand mime, without props or accessories: Two spread hands interleaved before chest.'
+    }),
+    s('REI', 'politica_historia', 'Rei', 'King', '🏛️', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chest', motion: 'slide', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em R descendo em faixa real do ombro esquerdo para o quadril direito.', hsEn: 'Empty-hand mime, without props or accessories: Crossed fingers tracing a diagonal across chest.'
+    }),
+    s('RAINHA', 'politica_historia', 'Rainha', 'Queen', '🏛️', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'slide', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em Q/R descendo em faixa real pelo peito com gesto de coroa na cabeça.', hsEn: 'Empty-hand mime, without props or accessories: Curved hand tracing a diagonal across chest.'
+    }),
+    s('INDEPENDENCIA', 'politica_historia', 'Independência', 'Independence', '🏛️', {
+      f: ['curled', 'curled', 'curled', 'curled', 'ext'], loc: 'chest', motion: 'open', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dois punhos em I cruzados rompendo correntes e abrindo para os lados.', hsEn: 'Empty-hand mime, without props or accessories: Crossed wrists moving apart with pinkies extended.'
+    }),
+    s('REPUBLICA', 'politica_historia', 'República', 'Republic', '🏛️', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chest', motion: 'circle', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em R girando diante do peito representando governo eleito pelo povo.', hsEn: 'Empty-hand mime, without props or accessories: Crossed fingers circling before chest.'
+    }),
+    s('ESCRAVIDAO', 'politica_historia', 'Escravidão', 'Slavery', '🏛️', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'close', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dois punhos juntos pelos pulsos mostrando correntes presas.', hsEn: 'Empty-hand mime, without props or accessories: Both fists held together at the wrists.'
+    }),
+    s('INDIGENA', 'politica_historia', 'Indígena / Índio', 'Indigenous', '🏛️', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'forehead', motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dois dedos atrás da cabeça representando cocar ou riscos tradicionais na bochecha.', hsEn: 'Empty-hand mime, without props or accessories: Two fingers raised beside the head.'
+    }),
+    s('MUSEU', 'politica_historia', 'Museu', 'Museum', '🏛️', {
+      f: ['curled', 'bent', 'bent', 'bent', 'curled'], loc: 'chest', motion: 'up', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em M formando prédio antigo com colunas preservando objetos históricos.', hsEn: 'Empty-hand mime, without props or accessories: M-hand tracing an upright movement.'
+    }),
+    s('CASTELO', 'politica_historia', 'Castelo', 'Castle', '🏛️', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], motion: 'up', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos desenhando torres altas com ameias quadradas no topo.', hsEn: 'Empty-hand mime, without props or accessories: Both flat hands tracing tall contours in empty air.'
+    }),
+    s('REVOLUCAO', 'politica_historia', 'Revolução', 'Revolution', '🏛️', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chest', motion: 'circle', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'negation',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos em R girando rápido uma ao redor da outra em mudança radical.', hsEn: 'Empty-hand mime, without props or accessories: Both crossed-finger hands rotating around each other.'
+    }),
+    s('IMPERIO', 'politica_historia', 'Império', 'Empire', '🏛️', {
+      f: ['curled', 'curled', 'curled', 'curled', 'ext'], loc: 'forehead', motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em I colocando coroa alta sobre a cabeça e estendendo domínio amplo.', hsEn: 'Empty-hand mime, without props or accessories: Raised hand tracing a broad contour above head.'
+    }),
+    s('DITADURA', 'politica_historia', 'Ditadura', 'Dictatorship', '🏛️', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'negation',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão fechada impondo força para baixo fechando a boca em censura.', hsEn: 'Empty-hand mime, without props or accessories: Closed hand pressing firmly downward.'
+    }),
+    s('ANTIGO', 'politica_historia', 'Antigo', 'Ancient / Old', '🏛️', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em punho no queixo puxando para baixo como barba longa antiga.', hsEn: 'Empty-hand mime, without props or accessories: Fist drawing down from chin.'
+    }),
+    s('SECULO', 'politica_historia', 'Século', 'Century', '🏛️', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão fazendo 100 combinado com giro longo de anos para trás.', hsEn: 'Empty-hand mime, without props or accessories: Index tracing a broad backward arc.'
+    }),
+    s('DINOSSAURO', 'politica_historia', 'Dinossauro', 'Dinosaur', '🏛️', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Braço erguido em pescoço longo com mão em garra de mandíbula abrindo e fechando.', hsEn: 'Empty-hand mime, without props or accessories: Raised curved hand opening in a jaw-like mime.'
+    }),
+    s('PIRAMIDE', 'politica_historia', 'Pirâmide', 'Pyramid', '🏛️', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'up', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos planas inclinando-se e unindo as pontas no alto em triângulo gigante.', hsEn: 'Empty-hand mime, without props or accessories: Inclined hands joining fingertips in a triangle.'
+    }),
+    s('RELIGIAO', 'fe', 'Religião', 'Religion', '🙏', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chest', motion: 'up', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em R saindo do coração subindo em arco respeitoso.', hsEn: 'Empty-hand mime, without props or accessories: Crossed fingers rising from chest.'
+    }),
+    s('FE', 'fe', 'Fé', 'Faith', '🙏', {
+      f: ['bent', 'bent', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em F tocando a testa e unindo-se firme com a esquerda à frente.', hsEn: 'Empty-hand mime, without props or accessories: F-hand near forehead lowering toward other hand.'
+    }),
+    s('CATOLICO', 'fe', 'Católico', 'Catholic', '🙏', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'slide', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dedo desenhando o sinal da cruz diante do corpo ou mão em C em oração.', hsEn: 'Empty-hand mime, without props or accessories: Index tracing short perpendicular movements.'
+    }),
+    s('EVANGELICO', 'fe', 'Evangélico / Protestante', 'Evangelical', '🙏', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em E sobre a Bíblia aberta na palma esquerda com foco.', hsEn: 'Empty-hand mime, without props or accessories: E-hand above the other open palm.'
+    }),
+    s('ESPIRITA', 'fe', 'Espírita', 'Spiritist', '🙏', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos abertas irradiando luz suave do alto para a cabeça e peito.', hsEn: 'Empty-hand mime, without props or accessories: Both open hands lowering toward head and chest.'
+    }),
+    s('UMBANDA', 'fe', 'Umbanda', 'Umbanda', '🙏', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chest', motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em U realizando saudação serena e batida leve de atabaque espiritual.', hsEn: 'Empty-hand mime, without props or accessories: U-hand moving softly above the other palm.'
+    }),
+    s('CANDOMBLE', 'fe', 'Candomblé', 'Candomblé', '🙏', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos batendo ritmo tradicional de atabaque com reverência cultural.', hsEn: 'Empty-hand mime, without props or accessories: Both palms tapping alternately in empty air.'
+    }),
+    s('BUDISMO', 'fe', 'Budismo', 'Buddhism', '🙏', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Palmas unidas em meditação diante do peito com leve inclinação.', hsEn: 'Empty-hand mime, without props or accessories: Palms joined calmly before chest.'
+    }),
+    s('ISLAMISMO', 'fe', 'Islamismo / Muçulmano', 'Islam', '🙏', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'up', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos voltadas para cima em prece seguido de inclinação serena.', hsEn: 'Empty-hand mime, without props or accessories: Both open palms facing upward in prayer.'
+    }),
+    s('JUDAISMO', 'fe', 'Judaísmo / Judeu', 'Judaism', '🙏', {
+      f: ['curled', 'curled', 'curled', 'curled', 'ext'], loc: 'chin', motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em J ou desenhando barba/solidéu tradicional no alto da cabeça.', hsEn: 'Empty-hand mime, without props or accessories: Extended pinky tracing a short curve beside chin.'
+    }),
+    s('ANJO', 'fe', 'Anjo', 'Angel', '🙏', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos abertas atrás dos ombros batendo suavemente como asas brancas.', hsEn: 'Empty-hand mime, without props or accessories: Both open hands fluttering beside shoulders.'
+    }),
+    s('CEU', 'fe', 'Céu', 'Heaven / Sky', '🙏', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita plana deslizando em arco amplo no alto sobre a cabeça.', hsEn: 'Empty-hand mime, without props or accessories: Flat hand tracing a wide overhead arc.'
+    }),
+    s('MILAGRE', 'fe', 'Milagre', 'Miracle', '🙏', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'surprise',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos fechadas abrindo brilhantes do céu para baixo em acontecimento extraordinário.', hsEn: 'Empty-hand mime, without props or accessories: Both hands opening downward from shoulder height.'
+    }),
+    s('BATISMO', 'fe', 'Batismo', 'Baptism', '🙏', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'forehead', motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em concha despejando água suave sobre a cabeça ou mergulhando leve.', hsEn: 'Empty-hand mime, without props or accessories: Cupped hand tilting above head.'
+    }),
+    s('BENCAO', 'fe', 'Bênção / Abençoar', 'Blessing', '🙏', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'face', motion: 'push', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos abertas saindo da boca/testa descendo em proteção sobre alguém à frente.', hsEn: 'Empty-hand mime, without props or accessories: Both open hands extending forward from face.'
+    }),
+    s('PADRE', 'fe', 'Padre', 'Priest', '🙏', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'neck', motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Polegar e indicador marcando o colarinho branco no pescoço seguido de pessoa.', hsEn: 'Empty-hand mime, without props or accessories: Thumb and index near the normal shirt collar.'
+    }),
+    s('PASTOR', 'fe', 'Pastor', 'Pastor', '🙏', {
+      f: ['bent', 'ext', 'ext', 'curled', 'curled'], loc: 'chest', motion: 'push', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em P tocando o coração e estendendo em orientação espiritual.', hsEn: 'Empty-hand mime, without props or accessories: P-hand extending forward from chest.'
+    }),
+    s('CRUZ', 'fe', 'Cruz', 'Cross', '🙏', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'close', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dois dedos indicadores cruzando-se em ângulo reto diante do peito.', hsEn: 'Empty-hand mime, without props or accessories: Both index fingers crossing at right angles.'
+    }),
+    s('REGIAO_NORTE', 'estados', 'Região Norte', 'North Region', '🗺️', {
+      f: ['curled', 'bent', 'bent', 'curled', 'curled'], motion: 'up', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em N apontando para o alto do mapa imaginário do Brasil.', hsEn: 'Empty-hand mime, without props or accessories: N-hand indicating high signing space.'
+    }),
+    s('REGIAO_NORDESTE', 'estados', 'Região Nordeste', 'Northeast Region', '🗺️', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita apontando para o canto superior direito do mapa com gesto de sol forte.', hsEn: 'Empty-hand mime, without props or accessories: Index pointing diagonally upward.'
+    }),
+    s('REGIAO_CENTRO_OESTE', 'estados', 'Região Centro-Oeste', 'Central-West Region', '🗺️', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em C apontando para o centro do mapa do Brasil diante do peito.', hsEn: 'Empty-hand mime, without props or accessories: C-hand indicating central signing space.'
+    }),
+    s('REGIAO_SUDESTE', 'estados', 'Região Sudeste', 'Southeast Region', '🗺️', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'slide', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em S indicando o lado direito inferior do mapa do Brasil.', hsEn: 'Empty-hand mime, without props or accessories: Closed hand indicating lower-right signing space.'
+    }),
+    s('REGIAO_SUL', 'estados', 'Região Sul', 'South Region', '🗺️', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em S apontando para baixo no extremo sul do mapa com leve gesto de frio.', hsEn: 'Empty-hand mime, without props or accessories: Closed hand indicating low signing space.'
+    }),
+    s('DISTRITO_FEDERAL', 'estados', 'Distrito Federal', 'Federal District', '🗺️', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita fazendo D-F e indicando o centro exato do mapa.', hsEn: 'Empty-hand mime, without props or accessories: D-hand indicating the center before chest.'
+    }),
+    s('ACRE', 'estados', 'Acre', 'Acre', '🗺️', {
+      f: ['ext', 'curled', 'curled', 'curled', 'curled'], motion: 'slide', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em A girando ou apontando para a ponta extrema esquerda do mapa do Norte.', hsEn: 'Empty-hand mime, without props or accessories: A-hand rotating toward left signing space.'
+    }),
+    s('AMAPA', 'estados', 'Amapá', 'Amapá', '🗺️', {
+      f: ['ext', 'curled', 'curled', 'curled', 'curled'], motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em A-P no extremo norte junto à linha do Equador no mapa.', hsEn: 'Empty-hand mime, without props or accessories: A-hand marking high signing space.'
+    }),
+    s('AMAZONAS', 'estados', 'Amazonas', 'Amazonas', '🗺️', {
+      f: ['ext', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em A desenhando o curso sinuoso de um grande rio e floresta verde.', hsEn: 'Empty-hand mime, without props or accessories: A-hand tracing a sinuous movement.'
+    }),
+    s('PARA', 'estados', 'Pará', 'Pará', '🗺️', {
+      f: ['bent', 'ext', 'ext', 'curled', 'curled'], loc: 'forehead', motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em P tocando a lateral da testa/têmpora em sinal regional do Pará.', hsEn: 'Empty-hand mime, without props or accessories: P-hand touching the side of temple.'
+    }),
+    s('RONDONIA', 'estados', 'Rondônia', 'Rondônia', '🗺️', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em R marcando a parte oeste da região Norte com movimento firme.', hsEn: 'Empty-hand mime, without props or accessories: Crossed fingers marking left signing space.'
+    }),
+    s('RORAIMA', 'estados', 'Roraima', 'Roraima', '🗺️', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'up', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos em R apontando para o ponto mais alto ao norte do Brasil.', hsEn: 'Empty-hand mime, without props or accessories: Both crossed-finger hands rising together.'
+    }),
+    s('ALAGOAS', 'estados', 'Alagoas', 'Alagoas', '🗺️', {
+      f: ['ext', 'curled', 'curled', 'curled', 'curled'], motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em A desenhando lagoas costeiras no litoral nordestino.', hsEn: 'Empty-hand mime, without props or accessories: A-hand tracing a shallow sinuous movement.'
+    }),
+    s('CEARA', 'estados', 'Ceará', 'Ceará', '🗺️', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'forehead', motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em C tocando a testa em chapéu de sol ou sinal regional cearense.', hsEn: 'Empty-hand mime, without props or accessories: C-hand gently touching forehead.'
+    }),
+    s('MARANHAO', 'estados', 'Maranhão', 'Maranhão', '🗺️', {
+      f: ['curled', 'bent', 'bent', 'bent', 'curled'], loc: 'chest', motion: 'slide', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em M deslizando na altura do ombro/peito marcando o estado nordestino.', hsEn: 'Empty-hand mime, without props or accessories: M-hand gliding at shoulder height.'
+    }),
+    s('PARAIBA', 'estados', 'Paraíba', 'Paraíba', '🗺️', {
+      f: ['bent', 'ext', 'ext', 'curled', 'curled'], motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em P balançando no ponto mais oriental do mapa do Nordeste.', hsEn: 'Empty-hand mime, without props or accessories: P-hand rocking beside chest.'
+    }),
+    s('PERNAMBUCO', 'estados', 'Pernambuco', 'Pernambuco', '🗺️', {
+      f: ['bent', 'ext', 'ext', 'curled', 'curled'], loc: 'chest', motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em P/sombrinha de frevo balançando alegremente no ombro.', hsEn: 'Empty-hand mime, without props or accessories: P-hand rocking near shoulder.'
+    }),
+    s('PIAUI', 'estados', 'Piauí', 'Piauí', '🗺️', {
+      f: ['bent', 'ext', 'ext', 'curled', 'curled'], loc: 'chin', motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em P tocando o queixo e descendo leve em sinal regional nordestino.', hsEn: 'Empty-hand mime, without props or accessories: P-hand lowering gently from chin.'
+    }),
+    s('RIO_GRANDE_DO_NORTE', 'estados', 'Rio Grande do Norte', 'Rio Grande do Norte', '🗺️', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em R-N marcando a curva do mapa no Nordeste com gesto de brisa.', hsEn: 'Empty-hand mime, without props or accessories: Crossed fingers tracing a short curve.'
+    }),
+    s('SERGIPE', 'estados', 'Sergipe', 'Sergipe', '🗺️', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em S desenhando o menor estado no litoral leste nordestino.', hsEn: 'Empty-hand mime, without props or accessories: Closed hand making a short side movement.'
+    }),
+    s('TOCANTINS', 'estados', 'Tocantins', 'Tocantins', '🗺️', {
+      f: ['bent', 'curled', 'curled', 'curled', 'curled'], motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em T descendo firme pelo centro-norte do mapa.', hsEn: 'Empty-hand mime, without props or accessories: T-hand lowering through central signing space.'
+    }),
+    s('GOIAS', 'estados', 'Goiás', 'Goiás', '🗺️', {
+      f: ['ext', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'circle', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em G girando suavemente diante do peito em sinal do estado de Goiás.', hsEn: 'Empty-hand mime, without props or accessories: G-hand rotating before chest.'
+    }),
+    s('MATO_GROSSO', 'estados', 'Mato Grosso', 'Mato Grosso', '🗺️', {
+      f: ['curled', 'bent', 'bent', 'bent', 'curled'], motion: 'slide', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em M deslizando sobre a mão em G marcando o Centro-Oeste.', hsEn: 'Empty-hand mime, without props or accessories: M-hand gliding over the other G-hand.'
+    }),
+    s('MATO_GROSSO_DO_SUL', 'estados', 'Mato Grosso do Sul', 'Mato Grosso do Sul', '🗺️', {
+      f: ['curled', 'bent', 'bent', 'bent', 'curled'], motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Sinal de Mato Grosso descendo para a parte sul do Centro-Oeste.', hsEn: 'Empty-hand mime, without props or accessories: M-hand lowering above the other G-hand.'
+    }),
+    s('ESPIRITO_SANTO', 'estados', 'Espírito Santo', 'Espírito Santo', '🗺️', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'slide', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em E-S deslizando no litoral sudeste ou sinal de pomba suave.', hsEn: 'Empty-hand mime, without props or accessories: E-hand gliding through side signing space.'
+    }),
+    s('SANTA_CATARINA', 'estados', 'Santa Catarina', 'Santa Catarina', '🗺️', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em S-C marcando o litoral sul abaixo do Paraná.', hsEn: 'Empty-hand mime, without props or accessories: Closed hand lowering before chest.'
+    }),
+    s('BELO_HORIZONTE', 'estados', 'Belo Horizonte', 'Belo Horizonte', '🗺️', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em B-H desenhando montanhas suaves no horizonte mineiro.', hsEn: 'Empty-hand mime, without props or accessories: Flat hand tracing a soft horizon-like arc.'
+    }),
+    s('SALVADOR', 'estados', 'Salvador', 'Salvador', '🗺️', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'neck', motion: 'circle', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em S girando junto ao pescoço/peito representando o Elevador Lacerda e a capital baiana.', hsEn: 'Empty-hand mime, without props or accessories: Closed hand rotating near neck and chest.'
+    }),
+    s('PORTO_ALEGRE', 'estados', 'Porto Alegre', 'Porto Alegre', '🗺️', {
+      f: ['bent', 'ext', 'ext', 'curled', 'curled'], motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em P-A marcando a capital gaúcha com gesto de lago/porto ao sul.', hsEn: 'Empty-hand mime, without props or accessories: P-hand tracing a low curved movement.'
+    }),
+    s('BELEM', 'estados', 'Belém', 'Belém', '🗺️', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], loc: 'cheek', motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em B tocando o rosto ou ombro marcando a capital paraense na Amazônia.', hsEn: 'Empty-hand mime, without props or accessories: Flat hand gently touching cheek.'
+    }),
+    s('ALEMANHA', 'paises', 'Alemanha', 'Germany', '🌎', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'forehead', motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita fechada com indicador estendido tocando o centro da testa como capacete prussiano.', hsEn: 'Empty-hand mime, without props or accessories: Index touching the center of forehead.'
+    }),
+    s('ITALIA', 'paises', 'Itália', 'Italy', '🌎', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'face', motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Ponta do dedo indicador direito descendo pelo nariz e contornando a ponta em gancho.', hsEn: 'Empty-hand mime, without props or accessories: Index tracing a short curve by nose.'
+    }),
+    s('ESPANHA', 'paises', 'Espanha', 'Spain', '🌎', {
+      f: ['curled', 'bent', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'close', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mãos em X tocando os ombros e cruzando na frente como capa de toureiro ou castanholas.', hsEn: 'Empty-hand mime, without props or accessories: Both bent-index hands crossing near shoulders.'
+    }),
+    s('INGLATERRA', 'paises', 'Inglaterra / Reino Unido', 'England / UK', '🌎', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita aberta cobrindo e segurando suavemente o dorso da mão esquerda firme.', hsEn: 'Empty-hand mime, without props or accessories: Open right hand covering the back of left hand.'
+    }),
+    s('SUICA', 'paises', 'Suíça', 'Switzerland', '🌎', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'close', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dedos indicadores desenhando uma cruz curta no centro do peito ou ombro.', hsEn: 'Empty-hand mime, without props or accessories: Index fingers crossing briefly near chest.'
+    }),
+    s('HOLANDA', 'paises', 'Holanda / Países Baixos', 'Netherlands', '🌎', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'forehead', motion: 'circle', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em H girando ou desenhando abas de chapéu tradicional perto da cabeça.', hsEn: 'Empty-hand mime, without props or accessories: Parallel index and middle rotating beside head.'
+    }),
+    s('CANADA', 'paises', 'Canadá', 'Canada', '🌎', {
+      f: ['ext', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em A batendo duas vezes na lateral do peito perto do ombro.', hsEn: 'Empty-hand mime, without props or accessories: A-hand tapping upper chest near shoulder.'
+    }),
+    s('MEXICO', 'paises', 'México', 'Mexico', '🌎', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'forehead', motion: 'open', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dedos polegar e indicador em V/M deslizando dos lados da testa ou bigode em aba de sombrero.', hsEn: 'Empty-hand mime, without props or accessories: Thumb and index opening beside forehead.'
+    }),
+    s('CHILE', 'paises', 'Chile', 'Chile', '🌎', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em C descendo em linha fina e longa na lateral do mapa sul-americano.', hsEn: 'Empty-hand mime, without props or accessories: C-hand descending through side signing space.'
+    }),
+    s('URUGUAI', 'paises', 'Uruguai', 'Uruguay', '🌎', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chin', motion: 'circle', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em U girando suavemente perto do queixo ou lateral do peito.', hsEn: 'Empty-hand mime, without props or accessories: U-hand rotating beside chin.'
+    }),
+    s('PARAGUAI', 'paises', 'Paraguai', 'Paraguay', '🌎', {
+      f: ['bent', 'ext', 'ext', 'curled', 'curled'], loc: 'cheek', motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em P balançando suavemente ao lado do rosto.', hsEn: 'Empty-hand mime, without props or accessories: P-hand rocking gently beside cheek.'
+    }),
+    s('COLOMBIA', 'paises', 'Colômbia', 'Colombia', '🌎', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'cheek', motion: 'circle', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em C girando perto da bochecha/têmpora em sinal do país andino.', hsEn: 'Empty-hand mime, without props or accessories: C-hand rotating beside cheek and temple.'
+    }),
+    s('PERU', 'paises', 'Peru', 'Peru', '🌎', {
+      f: ['bent', 'ext', 'ext', 'curled', 'curled'], loc: 'forehead', motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em P tocando a lateral da testa descendo leve em direção ao queixo.', hsEn: 'Empty-hand mime, without props or accessories: P-hand lowering from temple toward chin.'
+    }),
+    s('BOLIVIA', 'paises', 'Bolívia', 'Bolivia', '🌎', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em B desenhando o formato do chapéu tradicional acima da cabeça.', hsEn: 'Empty-hand mime, without props or accessories: Flat hand tracing a short contour above head.'
+    }),
+    s('VENEZUELA', 'paises', 'Venezuela', 'Venezuela', '🌎', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'cheek', motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em V deslizando suavemente na lateral do rosto/queixo.', hsEn: 'Empty-hand mime, without props or accessories: V-hand gliding beside cheek and chin.'
+    }),
+    s('CUBA', 'paises', 'Cuba', 'Cuba', '🌎', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'forehead', motion: 'circle', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em C girando perto da lateral da cabeça em ilha caribenha.', hsEn: 'Empty-hand mime, without props or accessories: C-hand rotating beside head.'
+    }),
+    s('AUSTRALIA', 'paises', 'Austrália', 'Australia', '🌎', {
+      f: ['ext', 'curled', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em A balançando no queixo ou em salto curto como canguru distante.', hsEn: 'Empty-hand mime, without props or accessories: A-hand making a short arc near chin.'
+    }),
+    s('ISRAEL', 'paises', 'Israel', 'Israel', '🌎', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dois dedos descendo pelos dois lados do queixo desenhando barba tradicional.', hsEn: 'Empty-hand mime, without props or accessories: Both index fingers tracing down beside chin.'
+    }),
+    s('CHINA', 'paises', 'China', 'China', '🌎', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'slide', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dedo indicador direito tocando o ombro esquerdo, ombro direito e descendo na cintura (túnica chinesa).', hsEn: 'Empty-hand mime, without props or accessories: Index moving between shoulders and down chest.'
+    }),
+    s('COREIA_DO_SUL', 'paises', 'Coreia do Sul', 'South Korea', '🌎', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'face', motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em C/K tocando levemente o canto externo do olho e girando para baixo.', hsEn: 'Empty-hand mime, without props or accessories: Curved hand rotating near outer eye corner.'
+    }),
+    s('RUSSIA', 'paises', 'Rússia', 'Russia', '🌎', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos abertas batendo juntas na altura da cintura como dança tradicional russa.', hsEn: 'Empty-hand mime, without props or accessories: Both open hands meeting before lower chest.'
+    }),
+    s('INDIA', 'paises', 'Índia', 'India', '🌎', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'forehead', motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Ponta do dedo indicador direito tocando suavemente o centro da testa entre as sobrancelhas.', hsEn: 'Empty-hand mime, without props or accessories: Index touching the center of forehead.'
+    }),
+    s('EGITO', 'paises', 'Egito', 'Egypt', '🌎', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita desenhando o contorno de pirâmide ou perfil faraônico diante do peito.', hsEn: 'Empty-hand mime, without props or accessories: Hand tracing a triangular movement in empty air.'
+    }),
+    s('AFRICA_DO_SUL', 'paises', 'África do Sul', 'South Africa', '🌎', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], loc: 'cheek', motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Sinal de África no rosto seguido de mão descendo para o sul do mapa.', hsEn: 'Empty-hand mime, without props or accessories: Open hand lowering from cheek.'
+    }),
+    s('MACACO', 'animais', 'Macaco', 'Monkey', '🐾', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos em garra coçando alternadamente as costelas abaixo das axilas.', hsEn: 'Empty-hand mime, without props or accessories: Both curved hands scratching alternately beside ribs.'
+    }),
+    s('ZEBRA', 'animais', 'Zebra', 'Zebra', '🐾', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'slide', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'question',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dedos abertos da mão direita riscando listras paralelas pelo peito e braço.', hsEn: 'Empty-hand mime, without props or accessories: Spread fingers moving across chest and arm.'
+    }),
+    s('TIGRE', 'animais', 'Tigre', 'Tiger', '🐾', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'cheek', motion: 'open', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'negation',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos em garra puxando listras das bochechas para os lados como bigodes e garras.', hsEn: 'Empty-hand mime, without props or accessories: Both curved hands pulling outward beside cheeks.'
+    }),
+    s('LOBO', 'animais', 'Lobo', 'Wolf', '🐾', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chin', motion: 'push', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão aberta na frente da boca fechando em focinho comprido enquanto uiva para o alto.', hsEn: 'Empty-hand mime, without props or accessories: Hand curling forward before mouth.'
+    }),
+    s('RAPOSA', 'animais', 'Raposa', 'Fox', '🐾', {
+      f: ['bent', 'bent', 'ext', 'ext', 'ext'], loc: 'face', motion: 'circle', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em F/pinça girando diante do nariz imitando focinho fino e astuto.', hsEn: 'Empty-hand mime, without props or accessories: Pinching hand rotating near nose.'
+    }),
+    s('PANDA', 'animais', 'Panda', 'Panda', '🐾', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'face', motion: 'circle', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em O/C desenhando mancha redonda ao redor do olho e bochechas cheias.', hsEn: 'Empty-hand mime, without props or accessories: Curved hand framing one eye gently.'
+    }),
+    s('COELHO', 'animais', 'Coelho', 'Rabbit', '🐾', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'forehead', motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos em V atrás ou acima das têmporas dobrando os dedos como orelhas compridas.', hsEn: 'Empty-hand mime, without props or accessories: Both V-hands bending beside temples.'
+    }),
+    s('RATO', 'animais', 'Rato', 'Mouse / Rat', '🐾', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'face', motion: 'slide', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Ponta do indicador direito raspando lateralmente a ponta do nariz como focinho pequeno.', hsEn: 'Empty-hand mime, without props or accessories: Index sweeping beside nose tip.'
+    }),
+    s('GALINHA', 'animais', 'Galinha', 'Chicken / Hen', '🐾', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'close', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em bico diante da boca abrindo e fechando enquanto o outro braço bate como asa.', hsEn: 'Empty-hand mime, without props or accessories: Gathered fingertips opening and closing before mouth.'
+    }),
+    s('GALO', 'animais', 'Galo', 'Rooster', '🐾', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'up', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão aberta com polegar na testa formando crista alta abrindo o peito em canto.', hsEn: 'Empty-hand mime, without props or accessories: Open hand with thumb near forehead and fingers raised.'
+    }),
+    s('PATO', 'animais', 'Pato', 'Duck', '🐾', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chin', motion: 'open', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Polegar e dois dedos diante da boca abrindo e fechando como bico achatado de pato.', hsEn: 'Empty-hand mime, without props or accessories: Thumb and two fingers opening before mouth.'
+    }),
+    s('OVELHA', 'animais', 'Ovelha', 'Sheep', '🐾', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'arm', motion: 'up', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dois dedos da mão direita simulando tesoura tosquiando lã ao longo do antebraço esquerdo.', hsEn: 'Empty-hand mime, without props or accessories: V-shaped fingers moving along opposite forearm.'
+    }),
+    s('CABRA', 'animais', 'Cabra / Bode', 'Goat', '🐾', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chin', motion: 'up', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em V no queixo (barbinha) subindo à testa em chifres curtos.', hsEn: 'Empty-hand mime, without props or accessories: V-hand moving upward from chin.'
+    }),
+    s('BURRO', 'animais', 'Burro', 'Donkey', '🐾', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'question',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos planas encostadas nas laterais da cabeça balançando para frente como orelhas grandes.', hsEn: 'Empty-hand mime, without props or accessories: Both flat hands tilting beside head.'
+    }),
+    s('TOURO', 'animais', 'Touro', 'Bull', '🐾', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'forehead', motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos em Y/indicadores curvados saindo das têmporas em grandes chifres para frente.', hsEn: 'Empty-hand mime, without props or accessories: Both curved index fingers extending from temples.'
+    }),
+    s('CAMELO', 'animais', 'Camelo', 'Camel', '🐾', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita desenhando duas corcovas onduladas no ar diante do peito.', hsEn: 'Empty-hand mime, without props or accessories: Flat hand tracing two shallow wave movements.'
+    }),
+    s('PERU_AVE', 'animais', 'Peru (ave)', 'Turkey', '🐾', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], loc: 'chin', motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita pendurada abaixo do nariz balançando como papo de peru.', hsEn: 'Empty-hand mime, without props or accessories: Hand hanging gently below nose.'
+    }),
+    s('PINTINHO', 'animais', 'Pintinho', 'Chick', '🐾', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'open', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Polegar e indicador diante da boca abrindo bem pequenininho em piado delicado.', hsEn: 'Empty-hand mime, without props or accessories: Thumb and index opening a tiny gap before mouth.'
+    }),
+    s('PINGUIM', 'animais', 'Pinguim', 'Penguin', '🐾', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dois braços retos colados ao tronco com palmas viradas para fora balançando os ombros.', hsEn: 'Empty-hand mime, without props or accessories: Both palms turned outward beside torso.'
+    }),
+    s('FOCA', 'animais', 'Foca', 'Seal', '🐾', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'close', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos planas batendo palmas alegres diante do peito como foca equilibrista.', hsEn: 'Empty-hand mime, without props or accessories: Both flat palms meeting in a clapping pose.'
+    }),
+    s('GOLFINHO', 'animais', 'Golfinho', 'Dolphin', '🐾', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita plana mergulhando em grandes saltos em arco sobre as ondas.', hsEn: 'Empty-hand mime, without props or accessories: Flat hand tracing a broad diving arc.'
+    }),
+    s('POLVO', 'animais', 'Polvo', 'Octopus', '🐾', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'question',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão esquerda em punho como cabeça com os cinco dedos da mão direita mexendo abaixo como tentáculos.', hsEn: 'Empty-hand mime, without props or accessories: Five fingers moving below the other closed hand.'
+    }),
+    s('ESTRELA_MAR', 'animais', 'Estrela-do-mar', 'Starfish', '🐾', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão aberta com cinco dedos bem esticados balançando devagar como estrela no fundo do mar.', hsEn: 'Empty-hand mime, without props or accessories: One open hand with five spread fingers.'
+    }),
+    s('AGUA_VIVA', 'animais', 'Água-viva', 'Jellyfish', '🐾', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em cúpula subindo e abrindo os dedos para baixo pulsando suavemente na água.', hsEn: 'Empty-hand mime, without props or accessories: Cupped hand pulsing gently downward.'
+    }),
+    s('JACARE', 'animais', 'Jacaré / Crocodilo', 'Alligator', '🐾', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'open', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos planas sobrepostas diante do peito abrindo e fechando como grande mandíbula dentada.', hsEn: 'Empty-hand mime, without props or accessories: Both flat hands opening like a jaw.'
+    }),
+    s('SAPO', 'animais', 'Sapo', 'Frog', '🐾', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chin', motion: 'push', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'surprise',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em V dobrada debaixo do queixo abrindo os dedos em salto para frente.', hsEn: 'Empty-hand mime, without props or accessories: Bent V-hand moving forward beneath chin.'
+    }),
+    s('LAGARTO', 'animais', 'Lagarto', 'Lizard', '🐾', {
+      f: ['curled', 'curled', 'curled', 'curled', 'ext'], loc: 'chin', motion: 'slide', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dedo mínimo saindo rápido da boca (língua) e mão deslizando sinuosa pela parede.', hsEn: 'Empty-hand mime, without props or accessories: Pinky near mouth with other hand moving sinuously.'
+    }),
+    s('CAPIVARA', 'animais', 'Capivara', 'Capybara', '🐾', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chin', motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dentes superiores visíveis com mão marcando focinho largo e corpo roliço manso.', hsEn: 'Empty-hand mime, without props or accessories: Curved hand indicating a broad contour before mouth.'
+    }),
+    s('TAMANDUA', 'animais', 'Tamanduá', 'Anteater', '🐾', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'face', motion: 'push', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'question',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Braço/mão alongando focinho bem comprido para frente com língua fina entrando no formigueiro.', hsEn: 'Empty-hand mime, without props or accessories: Gathered fingertips extending forward from face.'
+    }),
+    s('TATU', 'animais', 'Tatu', 'Armadillo', '🐾', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'close', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão esquerda em concha de casco com a outra mão enrolando por baixo em bola fechada.', hsEn: 'Empty-hand mime, without props or accessories: Cupped hand sheltering the other curled hand.'
+    }),
+    s('PAPAGAIO', 'animais', 'Papagaio', 'Parrot', '🐾', {
+      f: ['curled', 'bent', 'curled', 'curled', 'curled'], loc: 'face', motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em gancho diante do nariz formando bico curvo abrindo e fechando em tagarelice.', hsEn: 'Empty-hand mime, without props or accessories: Bent index moving near nose.'
+    }),
+    s('ARARA', 'animais', 'Arara', 'Macaw', '🐾', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'face', motion: 'open', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Bico curvo diante do rosto seguido de asas largas coloridas batendo amplamente.', hsEn: 'Empty-hand mime, without props or accessories: Curved hand near face with other open hand beside shoulder.'
+    }),
+    s('TUCANO', 'animais', 'Tucano', 'Toucan', '🐾', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'face', motion: 'push', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos unidas estendendo um bico bem longo e grosso à frente do nariz.', hsEn: 'Empty-hand mime, without props or accessories: Both hands joined and extending forward near nose.'
+    }),
+    s('CORUJA', 'animais', 'Coruja', 'Owl', '🐾', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'face', motion: 'circle', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'surprise',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos em O/C diante dos olhos girando o pescoço atento de um lado ao outro.', hsEn: 'Empty-hand mime, without props or accessories: Both curved hands framing eyes.'
+    }),
+    s('AGUIA', 'animais', 'Águia', 'Eagle', '🐾', {
+      f: ['curled', 'bent', 'curled', 'curled', 'curled'], loc: 'face', motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dedo indicador curvado na ponta do nariz em bico de rapina com olhar firme.', hsEn: 'Empty-hand mime, without props or accessories: Bent index curving near nose tip.'
+    }),
+    s('POMBA', 'animais', 'Pomba', 'Pigeon / Dove', '🐾', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos cruzadas pelos polegares batendo suavemente como asas brancas voando.', hsEn: 'Empty-hand mime, without props or accessories: Both open hands crossed at thumbs and fluttering.'
+    }),
+    s('FLAMINGO', 'animais', 'Flamingo', 'Flamingo', '🐾', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Braço longo e pescoço curvo com perna dobrada equilibrando suavemente.', hsEn: 'Empty-hand mime, without props or accessories: Curved raised forearm with gently bent wrist.'
+    }),
+    s('PAVAO', 'animais', 'Pavão', 'Peacock', '🐾', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'open', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos abertas em leque gigante atrás da cabeça/costas exibindo penas abertas.', hsEn: 'Empty-hand mime, without props or accessories: Both spread hands opening beside head.'
+    }),
+    s('AVESTRUZ', 'animais', 'Avestruz', 'Ostrich', '🐾', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'up', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Braço erguido em pescoço bem longo e cabeça pequena olhando para os lados.', hsEn: 'Empty-hand mime, without props or accessories: Upright forearm with curved hand near head.'
+    }),
+    s('BEIJA_FLOR', 'animais', 'Beija-flor', 'Hummingbird', '🐾', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Indicador fino vibrando rápido diante de uma flor na outra mão sem pousar.', hsEn: 'Empty-hand mime, without props or accessories: Index vibrating before the other cupped palm.'
+    }),
+    s('BOTO', 'animais', 'Boto', 'River dolphin', '🐾', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão fazendo salto suave em arco baixo na água amazônica com focinho fino.', hsEn: 'Empty-hand mime, without props or accessories: Flat hand tracing a soft low arc.'
+    }),
+    s('PREGUICA_ANIMAL', 'animais', 'Bicho-preguiça', 'Sloth', '🐾', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'slide', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mãos em garras penduradas movendo-se em câmera lenta extrema no galho.', hsEn: 'Empty-hand mime, without props or accessories: Both softly curled hands hanging in a slow pose.'
+    }),
+    s('BORBOLETA', 'insetos', 'Borboleta', 'Butterfly', '🦋', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos abertas cruzadas pelos polegares batendo suavemente como asas delicadas.', hsEn: 'Empty-hand mime, without props or accessories: Both open hands crossed at thumbs and fluttering.'
+    }),
+    s('JOANINHA', 'insetos', 'Joaninha', 'Ladybug', '🦋', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'arm', motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em concha pequena pousada no braço com dedos marcando pintinhas pretas nas asas.', hsEn: 'Empty-hand mime, without props or accessories: Cupped hand resting above opposite forearm.'
+    }),
+    s('GAFANHOTO', 'insetos', 'Gafanhoto', 'Grasshopper', '🦋', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'up', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dedos dobrados em patas traseiras dando um salto longo rápido para cima e à frente.', hsEn: 'Empty-hand mime, without props or accessories: Bent fingers springing upward and forward.'
+    }),
+    s('MOSCA', 'insetos', 'Mosca', 'Fly', '🦋', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'face', motion: 'circle', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dedo indicador zumbindo em voltas irritantes diante do rosto e mão espantando.', hsEn: 'Empty-hand mime, without props or accessories: Index circling before face while other palm shoos.'
+    }),
+    s('MINHOCA', 'insetos', 'Minhoca', 'Earthworm', '🦋', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'slide', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'question',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dedo indicador direito rastejando em ondas lentas sobre a palma esquerda.', hsEn: 'Empty-hand mime, without props or accessories: Index undulating above the other open palm.'
+    }),
+    s('CARACOL', 'insetos', 'Caracol', 'Snail', '🦋', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'straight', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Punho esquerdo fechado de concha com dois dedos em anteninhas saindo devagar por baixo.', hsEn: 'Empty-hand mime, without props or accessories: Two fingers extending beneath the other fist.'
+    }),
+    s('FUTSAL', 'esportes', 'Futsal', 'Futsal', '🏅', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'straight', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Sinal de futebol em quadra fechada desenhando retângulo curto com chute rápido.', hsEn: 'Empty-hand mime, without props or accessories: Hands tracing a short contour with fingers flicking forward.'
+    }),
+    s('HANDEBOL', 'esportes', 'Handebol', 'Handball', '🏅', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'push', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em concha erguida atrás do ombro arremessando a bola com força à frente.', hsEn: 'Empty-hand mime, without props or accessories: Cupped hand raised behind shoulder in throwing mime.'
+    }),
+    s('ATLETISMO', 'esportes', 'Atletismo', 'Athletics / Track', '🏅', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Braços dobrados correndo com velocidade em pista reta diante do tronco.', hsEn: 'Empty-hand mime, without props or accessories: Both bent arms alternating in a running pose.'
+    }),
+    s('GINASTICA', 'esportes', 'Ginástica', 'Gymnastics', '🏅', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Braços estendidos em equilíbrio e giro acrobático leve no ar.', hsEn: 'Empty-hand mime, without props or accessories: Both open hands extending sideways in balance.'
+    }),
+    s('BOXE', 'esportes', 'Boxe', 'Boxing', '🏅', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'face', motion: 'push', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dois punhos fechados diante do rosto alternando socos rápidos de treino no ar.', hsEn: 'Empty-hand mime, without props or accessories: Both bare fists alternating in a guard pose.'
+    }),
+    s('CICLISMO', 'esportes', 'Ciclismo', 'Cycling', '🏅', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'circle', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos segurando guidão baixo enquanto pedalam em ritmo rápido de corrida.', hsEn: 'Empty-hand mime, without props or accessories: Both empty fists rotating before lower chest.'
+    }),
+    s('PING_PONG', 'esportes', 'Tênis de mesa (Ping-pong)', 'Table tennis', '🏅', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita segurando raquete pequena rebatendo bolinha leve em vai-e-vem rápido.', hsEn: 'Empty-hand mime, without props or accessories: Closed hand making a quick sideways batting mime.'
+    }),
+    s('FUTEVOLEI', 'esportes', 'Futevôlei', 'Footvolley', '🏅', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em rede alta enquanto a outra simula cabeceio/chute passando a bola por cima.', hsEn: 'Empty-hand mime, without props or accessories: Curved hand arcing over the other upright palm.'
+    }),
+    s('VOLEI_PRAIA', 'esportes', 'Vôlei de praia', 'Beach volleyball', '🏅', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'forehead', motion: 'up', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mãos fazendo toque de vôlei para cima combinado com sinal de areia/praia.', hsEn: 'Empty-hand mime, without props or accessories: Both cupped hands rising above forehead.'
+    }),
+    s('GOLFE', 'esportes', 'Golfe', 'Golf', '🏅', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos juntas segurando taco longo realizando tacada suave em arco por baixo.', hsEn: 'Empty-hand mime, without props or accessories: Both fists together in a low swinging mime.'
+    }),
+    s('BEISEBOL', 'esportes', 'Beisebol', 'Baseball', '🏅', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'slide', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos segurando taco sobre o ombro girando firme em rebatida horizontal.', hsEn: 'Empty-hand mime, without props or accessories: Both fists beside shoulder in a horizontal swing.'
+    }),
+    s('FUTEBOL_AMERICANO', 'esportes', 'Futebol americano', 'American football', '🏅', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'push', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dedos entrelaçados chocando ombros com arremesso de bola oval à frente.', hsEn: 'Empty-hand mime, without props or accessories: Both hands loosely interlaced and moving forward.'
+    }),
+    s('REMO', 'esportes', 'Remo / Canoagem', 'Rowing', '🏅', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'close', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos puxando dois remos paralelos para trás em ritmo sincronizado.', hsEn: 'Empty-hand mime, without props or accessories: Both fists pulling toward torso together.'
+    }),
+    s('HIPISMO', 'esportes', 'Hipismo', 'Equestrian', '🏅', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos segurando rédeas à frente balançando em ritmo suave de galope a cavalo.', hsEn: 'Empty-hand mime, without props or accessories: Both curled hands rocking gently before chest.'
+    }),
+    s('ESGRIMA', 'esportes', 'Esgrima', 'Fencing', '🏅', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'push', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita avançando com florete fino reto à frente enquanto a esquerda equilibra atrás.', hsEn: 'Empty-hand mime, without props or accessories: Right fist extending straight forward.'
+    }),
+    s('ESCALADA', 'esportes', 'Escalada', 'Climbing', '🏅', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'up', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos em garra alternando pegadas subindo uma parede vertical.', hsEn: 'Empty-hand mime, without props or accessories: Both curved hands alternating upward at different heights.'
+    }),
+    s('YOGA', 'esportes', 'Yoga', 'Yoga', '🏅', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Palmas unidas diante do peito ou braços erguidos em postura equilibrada.', hsEn: 'Empty-hand mime, without props or accessories: Palms joined calmly before chest.'
+    }),
+    s('PILATES', 'esportes', 'Pilates', 'Pilates', '🏅', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], motion: 'open', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Braços estendidos em alongamento firme e respiração alinhada no centro.', hsEn: 'Empty-hand mime, without props or accessories: Both flat hands extending forward and outward.'
+    }),
+    s('PARAOLIMPIADAS', 'esportes', 'Paraolimpíadas', 'Paralympics', '🏅', {
+      f: ['bent', 'bent', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'close', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Sinal de olimpíadas em elos combinado com inclusão esportiva adaptada.', hsEn: 'Empty-hand mime, without props or accessories: Both circular finger configurations approaching.'
+    }),
+    s('SURDOLIMPIADAS', 'esportes', 'Surdolimpíadas', 'Deaflympics', '🏅', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'cheek', motion: 'circle', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Sinal de surdo combinado com aros olímpicos celebrando atletas surdos.', hsEn: 'Empty-hand mime, without props or accessories: Index near ear with other curved hand before chest.'
+    }),
+    s('GOL', 'esportes', 'Gol!', 'Goal!', '🏅', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'up', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos erguidas vibrando enquanto a bola entra na rede.', hsEn: 'Empty-hand mime, without props or accessories: Both open hands raised in celebration.'
+    }),
+    s('ARBITRO', 'esportes', 'Árbitro / Juiz esportivo', 'Referee', '🏅', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'up', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão levando apito à boca e erguendo cartão retangular acima da cabeça.', hsEn: 'Empty-hand mime, without props or accessories: Pinching hand near lips with other palm raised.'
+    }),
+    s('CAMPEAO', 'esportes', 'Campeão', 'Champion', '🏅', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'up', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dois punhos erguidos no alto celebrando o primeiro lugar no pódio.', hsEn: 'Empty-hand mime, without props or accessories: Both empty fists raised above shoulders.'
+    }),
+    s('MEDALHA', 'esportes', 'Medalha', 'Medal', '🏅', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'neck', motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mãos desenhando fita ao redor do pescoço e disco redondo apoiado no centro do peito.', hsEn: 'Empty-hand mime, without props or accessories: Both index fingers tracing from neck toward chest.'
+    }),
+    s('PIANO', 'musica_instrumentos', 'Piano / Teclado', 'Piano', '🎵', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dez dedos das duas mãos tocando teclas horizontais alternadamente no ar.', hsEn: 'Empty-hand mime, without props or accessories: Ten naturally curved fingers tapping empty air.'
+    }),
+    s('BATERIA_MUSICA', 'musica_instrumentos', 'Bateria (instrumento)', 'Drums', '🎵', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos segurando baquetas batendo em ritmo alternado nos pratos e tambores.', hsEn: 'Empty-hand mime, without props or accessories: Both empty fists making alternate downward strokes.'
+    }),
+    s('GUITARRA', 'musica_instrumentos', 'Guitarra', 'Electric guitar', '🎵', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão esquerda no braço do instrumento inclinado enquanto a direita palheta rápido as cordas.', hsEn: 'Empty-hand mime, without props or accessories: Right fingers making rhythmic strokes with left hand near shoulder.'
+    }),
+    s('VIOLINO', 'musica_instrumentos', 'Violino', 'Violin', '🎵', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'slide', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Queixo apoiado no ombro esquerdo enquanto a mão direita passa o arco suavemente vai-e-vem.', hsEn: 'Empty-hand mime, without props or accessories: Right pinching hand sliding sideways with chin tilted left.'
+    }),
+    s('FLAUTA', 'musica_instrumentos', 'Flauta', 'Flute', '🎵', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chin', motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos alinhadas na horizontal ao lado da boca dedilhando os furos da flauta transversal.', hsEn: 'Empty-hand mime, without props or accessories: Both hands aligned beside mouth with fingers bending.'
+    }),
+    s('TROMPETE', 'musica_instrumentos', 'Trompete', 'Trumpet', '🎵', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chin', motion: 'push', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mãos diante da boca pressionando três pistos no alto enquanto sopra.', hsEn: 'Empty-hand mime, without props or accessories: Hands before mouth with three fingers pressing gently.'
+    }),
+    s('SAXOFONE', 'musica_instrumentos', 'Saxofone', 'Saxophone', '🎵', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos segurando instrumento curvo descendo diante do tronco dedilhando chaves.', hsEn: 'Empty-hand mime, without props or accessories: Both curved hands staggered vertically and tapping.'
+    }),
+    s('SANFONA', 'musica_instrumentos', 'Sanfona / Acordeão', 'Accordion', '🎵', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'open', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos abertas diante do peito abrindo e fechando o fole em sanfona.', hsEn: 'Empty-hand mime, without props or accessories: Both open hands moving apart and together.'
+    }),
+    s('PANDEIRO', 'musica_instrumentos', 'Pandeiro', 'Tambourine', '🎵', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão esquerda segurando aro enquanto a direita bate e balança o pandeiro com ritmo.', hsEn: 'Empty-hand mime, without props or accessories: Right palm approaching the other upright palm.'
+    }),
+    s('TAMBOR', 'musica_instrumentos', 'Tambor', 'Drum', '🎵', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos com baquetas batendo firmemente sobre a superfície redonda de um tambor à frente.', hsEn: 'Empty-hand mime, without props or accessories: Both empty fists making downward strokes.'
+    }),
+    s('HARPA', 'musica_instrumentos', 'Harpa', 'Harp', '🎵', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos dedilhando cordas verticais de cima para baixo em movimento gracioso.', hsEn: 'Empty-hand mime, without props or accessories: Both hands plucking empty vertical space.'
+    }),
+    s('BERIMBAU', 'musica_instrumentos', 'Berimbau', 'Berimbau', '🎵', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão esquerda segurando arco vertical enquanto a direita bate com baqueta e caxixi na corda.', hsEn: 'Empty-hand mime, without props or accessories: Right pinch tapping near upright left fist.'
+    }),
+    s('CARRINHO_BRINQUEDO', 'criancas', 'Carrinho (brinquedo)', 'Toy car', '🧩', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em concha empurrando um carrinho pequeno em curvas sobre o chão/palma.', hsEn: 'Empty-hand mime, without props or accessories: Cupped hand gliding above other palm.'
+    }),
+    s('PIPA', 'criancas', 'Pipa', 'Kite', '🧩', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'close', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos segurando e puxando linha fina guiando uma pipa alta no céu.', hsEn: 'Empty-hand mime, without props or accessories: Both pinching hands staggered and pulling gently.'
+    }),
+    s('PIAO', 'criancas', 'Pião', 'Spinning top', '🧩', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'circle', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita lançando corda e indicador girando rápido em pião sobre a palma esquerda.', hsEn: 'Empty-hand mime, without props or accessories: Index rotating above the other palm.'
+    }),
+    s('QUEBRA_CABECA', 'criancas', 'Quebra-cabeça', 'Jigsaw puzzle', '🧩', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'close', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos em pinça encaixando peças recortadas juntas sobre a mesa.', hsEn: 'Empty-hand mime, without props or accessories: Both empty pinches approaching each other.'
+    }),
+    s('LEGO', 'criancas', 'Lego / Blocos', 'Building blocks', '🧩', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos empilhando e pressionando bloquinhos uns sobre os outros com encaixe firme.', hsEn: 'Empty-hand mime, without props or accessories: Curved hands pressing downward in a stacking mime.'
+    }),
+    s('URSO_PELUCIA', 'criancas', 'Urso de pelúcia', 'Teddy bear', '🧩', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'close', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Braços abraçando um ursinho macio fofo contra o peito com carinho.', hsEn: 'Empty-hand mime, without props or accessories: Both arms curved toward chest in an empty embrace.'
+    }),
+    s('BAMBOLE', 'criancas', 'Bambolê', 'Hula hoop', '🧩', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'circle', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Quadril e mãos desenhando círculo horizontal ao redor da cintura girando o aro.', hsEn: 'Empty-hand mime, without props or accessories: Both open hands tracing a horizontal circle.'
+    }),
+    s('PULAR_CORDA', 'criancas', 'Pular corda', 'Jump rope', '🧩', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'circle', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos girando as pontas da corda nos dois lados do corpo em movimento contínuo.', hsEn: 'Empty-hand mime, without props or accessories: Both empty fists rotating beside lower chest.'
+    }),
+    s('PATINS', 'criancas', 'Patins', 'Roller skates', '🧩', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], motion: 'slide', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos planas deslizando alternadamente para os lados em curvas suaves como patinando.', hsEn: 'Empty-hand mime, without props or accessories: Both flat hands sliding alternately outward.'
+    }),
+    s('XADREZ', 'criancas', 'Xadrez', 'Chess', '🧩', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'slide', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em pinça movendo peça em L ou linha reta sobre o tabuleiro quadriculado.', hsEn: 'Empty-hand mime, without props or accessories: Pinching fingers moving above the other palm.'
+    }),
+    s('BARALHO', 'criancas', 'Baralho / Cartas', 'Playing cards', '🧩', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos embaralhando cartas rapidamente e distribuindo na mesa.', hsEn: 'Empty-hand mime, without props or accessories: Both cupped hands alternating in a shuffling mime.'
+    }),
+    s('DOMINO', 'criancas', 'Dominó', 'Dominoes', '🧩', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em pinça colocando pedrinha retangular encostando na fileira da mesa.', hsEn: 'Empty-hand mime, without props or accessories: Empty pinching fingers lowering toward other palm.'
+    }),
+    s('DADO', 'criancas', 'Dado', 'Dice', '🧩', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita fechada sacudindo um dado dentro da palma e lançando sobre a mesa.', hsEn: 'Empty-hand mime, without props or accessories: Empty closed hand shaking and tilting toward other palm.'
+    }),
+    s('MASSINHA', 'criancas', 'Massinha', 'Playdough', '🧩', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'close', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos apertando e modelando massa macia em formas divertidas.', hsEn: 'Empty-hand mime, without props or accessories: Both curved hands pressing gently inward.'
+    }),
+    s('BALAO_FESTA', 'criancas', 'Bexiga / Balão', 'Balloon', '🧩', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'open', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'surprise',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos abrindo em esfera grande e amarrando o nó na base.', hsEn: 'Empty-hand mime, without props or accessories: Both curved hands expanding apart while cheeks puff.'
+    }),
+    s('GANGORRA', 'criancas', 'Gangorra', 'Seesaw', '🧩', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Braço ou antebraço inclinado balançando um lado sobe e o outro desce alternadamente.', hsEn: 'Empty-hand mime, without props or accessories: Forearms tilting alternately up and down.'
+    }),
+    s('AMARELINHA', 'criancas', 'Amarelinha', 'Hopscotch', '🧩', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'up', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dois dedos saltando alternadamente em um pé e dois pés sobre quadrados desenhados.', hsEn: 'Empty-hand mime, without props or accessories: Bent index and middle hopping above other palm.'
+    }),
+    s('ESCONDE_ESCONDE', 'criancas', 'Esconde-esconde', 'Hide and seek', '🧩', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'face', motion: 'open', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos cobrindo os olhos contando e depois abrindo rápido procurando os amigos.', hsEn: 'Empty-hand mime, without props or accessories: Both hands pulling away to reveal eyes.'
+    }),
+    s('ACAMPAR', 'natureza_viagem', 'Acampar / Acampamento', 'Camping', '🏕️', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'up', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos unindo as pontas dos dedos em triângulo de barraca montada na natureza.', hsEn: 'Empty-hand mime, without props or accessories: Both hands joining fingertips in a triangular pose.'
+    }),
+    s('BARRACA', 'natureza_viagem', 'Barraca', 'Tent', '🏕️', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos inclinadas formando teto triangular de lona com entrada aberta no centro.', hsEn: 'Empty-hand mime, without props or accessories: Both inclined flat hands forming an inverted V pose.'
+    }),
+    s('FOGUEIRA', 'natureza_viagem', 'Fogueira', 'Campfire', '🏕️', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'up', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dedos abertos das duas mãos subindo tremulando como chamas acima de lenha cruzada.', hsEn: 'Empty-hand mime, without props or accessories: Both spread hands fluttering upward.'
+    }),
+    s('LANTERNA', 'natureza_viagem', 'Lanterna', 'Flashlight', '🏕️', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'push', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em S estendida à frente abrindo feixe de luz em cone para adiante.', hsEn: 'Empty-hand mime, without props or accessories: Empty fist extending forward.'
+    }),
+    s('SACO_DORMIR', 'natureza_viagem', 'Saco de dormir', 'Sleeping bag', '🏕️', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'up', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão puxando zíper lateral subindo até o peito com gesto de dormir dentro.', hsEn: 'Empty-hand mime, without props or accessories: Pinching fingers moving upward beside chest.'
+    }),
+    s('BUSSOLA', 'natureza_viagem', 'Bússola', 'Compass', '🏕️', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'circle', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão esquerda em base redonda enquanto o indicador direito gira apontando para o Norte.', hsEn: 'Empty-hand mime, without props or accessories: Index circling above the other cupped palm.'
+    }),
+    s('CORDA', 'natureza_viagem', 'Corda', 'Rope', '🏕️', {
+      f: ['bent', 'bent', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'open', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos em F/pinça puxando e esticando um fio grosso trançado entre si.', hsEn: 'Empty-hand mime, without props or accessories: Both empty pinches pulling outward.'
+    }),
+    s('CANIVETE', 'natureza_viagem', 'Canivete', 'Pocket knife', '🏕️', {
+      f: ['ext', 'curled', 'curled', 'curled', 'curled'], motion: 'open', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Polegar abrindo uma lâmina dobrável de dentro do punho fechado da mão esquerda.', hsEn: 'Empty-hand mime, without props or accessories: Thumb opening beside the other closed fist.'
+    }),
+    s('REPELENTE', 'natureza_viagem', 'Repelente', 'Insect repellent', '🏕️', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], loc: 'arm', motion: 'slide', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão espantando mosquito seguido de spray/creme passando pelos braços.', hsEn: 'Empty-hand mime, without props or accessories: Open hand sweeping along opposite forearm.'
+    }),
+    s('REDE_DESCANSO', 'natureza_viagem', 'Rede (descanso)', 'Hammock', '🏕️', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dois braços cruzados balançando devagar de um lado para o outro em descanso.', hsEn: 'Empty-hand mime, without props or accessories: Both empty arms crossing loosely in a resting pose.'
+    }),
+    s('LENHA', 'natureza_viagem', 'Lenha', 'Firewood', '🏕️', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dois braços ou mãos carregando troncos empilhados e rachando madeira para fogo.', hsEn: 'Empty-hand mime, without props or accessories: Both cupped hands in a carrying mime.'
+    }),
+    s('ESCOTEIRO', 'natureza_viagem', 'Escoteiro', 'Scout', '🏕️', {
+      f: ['curled', 'ext', 'ext', 'ext', 'curled'], loc: 'forehead', motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita com três dedos médios erguidos na têmpora em saudação escoteira.', hsEn: 'Empty-hand mime, without props or accessories: Three upright fingers beside temple in salute.'
+    }),
+    s('AREIA', 'praia', 'Areia', 'Sand', '🏖️', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dedos esfregando suavemente os grãos finos deixando cair entre os dedos.', hsEn: 'Empty-hand mime, without props or accessories: Thumb and index rubbing above the other palm.'
+    }),
+    s('ONDA', 'praia', 'Onda', 'Wave', '🏖️', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita plana subindo e quebrando em curva alta como onda do mar.', hsEn: 'Empty-hand mime, without props or accessories: Flat hand rising and curling downward.'
+    }),
+    s('CONCHA', 'praia', 'Concha', 'Seashell', '🏖️', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'open', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos em concha unidas pela base abrindo suavemente mostrando dentro.', hsEn: 'Empty-hand mime, without props or accessories: Both cupped hands opening gently from joined bases.'
+    }),
+    s('PROTETOR_SOLAR', 'praia', 'Protetor solar', 'Sunscreen', '🏖️', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], loc: 'cheek', motion: 'slide', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão espremendo creme e espalhando suavemente sobre bochechas e braços ao sol.', hsEn: 'Empty-hand mime, without props or accessories: Open palm gliding gently along cheek.'
+    }),
+    s('GUARDA_SOL', 'praia', 'Guarda-sol', 'Beach umbrella', '🏖️', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'up', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em punho empurrando cabo para cima abrindo uma grande cobertura redonda alta.', hsEn: 'Empty-hand mime, without props or accessories: Empty fist pushing upward above shoulder.'
+    }),
+    s('CADEIRA_PRAIA', 'praia', 'Cadeira de praia', 'Beach chair', '🏖️', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mãos abrindo cadeira dobrável e inclinando para trás em descanso ao sol.', hsEn: 'Empty-hand mime, without props or accessories: Both open hands moving outward while body leans back.'
+    }),
+    s('BIQUINI', 'praia', 'Biquíni', 'Bikini', '🏖️', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'neck', motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mãos desenhando amarração nas costas/pescoço e laterais da cintura em duas peças.', hsEn: 'Empty-hand mime, without props or accessories: Both empty pinches beside neck miming a tie.'
+    }),
+    s('SUNGA', 'praia', 'Sunga', 'Swim trunks', '🏖️', {
+      f: ['ext', 'ext', 'curled', 'curled', 'curled'], motion: 'slide', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos em L marcando lateral curta na linha do quadril para banho de mar.', hsEn: 'Empty-hand mime, without props or accessories: Both L-hands marking a short low contour.'
+    }),
+    s('BOIA', 'praia', 'Boia', 'Swim ring / Float', '🏖️', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'circle', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos desenhando um círculo inflado ao redor da cintura flutuando na água.', hsEn: 'Empty-hand mime, without props or accessories: Both curved hands tracing a broad circle.'
+    }),
+    s('CASTELO_AREIA', 'praia', 'Castelo de areia', 'Sandcastle', '🏖️', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mãos virando baldinho imaginário e modelando torres na areia.', hsEn: 'Empty-hand mime, without props or accessories: Cupped hand tilting above the other palm.'
+    }),
+    s('LANCHA', 'praia', 'Lancha', 'Speedboat', '🏖️', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], motion: 'push', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em proa cortando a água em alta velocidade para frente deixando rastro.', hsEn: 'Empty-hand mime, without props or accessories: Flat joined fingers slicing forward through empty air.'
+    }),
+    s('SALVA_VIDAS', 'praia', 'Salva-vidas', 'Lifeguard', '🏖️', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'push', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mãos observando o mar e jogando boia ligada a corda para resgate.', hsEn: 'Empty-hand mime, without props or accessories: One hand shading brow while other extends forward.'
+    }),
+    s('DIA_DAS_MAES', 'cidadania_datas', 'Dia das Mães', 'Mother\'s Day', '🎉', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'cheek', motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Sinal de dia no rosto seguido de mão beijando suavemente a bochecha em mãe.', hsEn: 'Empty-hand mime, without props or accessories: Fingertips touching cheek in a gentle kiss mime.'
+    }),
+    s('DIA_DOS_PAIS', 'cidadania_datas', 'Dia dos Pais', 'Father\'s Day', '🎉', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], loc: 'chin', motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Sinal de dia seguido de mão beijando as costas da outra mão em pai.', hsEn: 'Empty-hand mime, without props or accessories: Lips approaching the back of the other hand.'
+    }),
+    s('DIA_DAS_CRIANCAS', 'cidadania_datas', 'Dia das Crianças', 'Children\'s Day', '🎉', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Sinal de dia combinado com mão marcando altura baixa de criança em festa.', hsEn: 'Empty-hand mime, without props or accessories: Flat hand marking a low height.'
+    }),
+    s('DIA_NAMORADOS', 'cidadania_datas', 'Dia dos Namorados', 'Valentine\'s Day', '🎉', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'close', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Sinal de dia seguido das mãos batendo os dedos médios e polegares em namorar.', hsEn: 'Empty-hand mime, without props or accessories: Both middle fingers and thumbs approaching gently.'
+    }),
+    s('FESTA_JUNINA', 'cidadania_datas', 'Festa Junina / São João', 'June Festival', '🎉', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mãos desenhando fogueira acesa e bandeirinhas triangulares penduradas no alto.', hsEn: 'Empty-hand mime, without props or accessories: Both open hands tracing a soft rising arc.'
+    }),
+    s('FORMATURA', 'cidadania_datas', 'Formatura', 'Graduation', '🎉', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'up', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão ajustando capelo quadrado na cabeça e jogando o canudo/chapéu para o alto.', hsEn: 'Empty-hand mime, without props or accessories: One hand near head while other rises openly.'
+    }),
+    s('PAPAI_NOEL', 'cidadania_datas', 'Papai Noel', 'Santa Claus', '🎉', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], loc: 'chin', motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos descendo do queixo em barba longa fofa e saco de presentes nas costas.', hsEn: 'Empty-hand mime, without props or accessories: Both open hands descending from sides of chin.'
+    }),
+    s('ARVORE_NATAL', 'cidadania_datas', 'Árvore de Natal', 'Christmas tree', '🎉', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'open', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos desenhando cone de pinheiro de cima para baixo com brilho de luzes.', hsEn: 'Empty-hand mime, without props or accessories: Both flat hands widening downward.'
+    }),
+    s('PRESEPIO', 'cidadania_datas', 'Presépio', 'Nativity scene', '🎉', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'close', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mãos formando cabana pequena acolhendo manjedoura no centro com respeito.', hsEn: 'Empty-hand mime, without props or accessories: Both inclined hands joining fingertips before chest.'
+    }),
+    s('RENA', 'cidadania_datas', 'Rena', 'Reindeer', '🎉', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'up', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos abertas com dedos esticados saindo das têmporas em galhos de chifres grandes.', hsEn: 'Empty-hand mime, without props or accessories: Both spread hands rising beside temples.'
+    }),
+    s('SINO', 'cidadania_datas', 'Sino', 'Bell', '🎉', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em S balançando no alto e batendo como badalo de sino natalino.', hsEn: 'Empty-hand mime, without props or accessories: Empty fist rocking above shoulder.'
+    }),
+    s('GUIRLANDA', 'cidadania_datas', 'Guirlanda', 'Wreath', '🎉', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'circle', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dois indicadores desenhando um círculo grande na parede com laço no topo.', hsEn: 'Empty-hand mime, without props or accessories: Both index fingers tracing a circular movement.'
+    }),
+    s('CEIA', 'cidadania_datas', 'Ceia', 'Christmas Eve dinner', '🎉', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'circle', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Sinal de noite escura seguido de mesa farta com família comendo junta.', hsEn: 'Empty-hand mime, without props or accessories: Gathered fingertips near mouth with other palm below.'
+    }),
+    s('PANETONE', 'cidadania_datas', 'Panetone', 'Panettone', '🎉', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mãos desenhando pão alto arredondado no topo cortando uma fatia vertical.', hsEn: 'Empty-hand mime, without props or accessories: Flat hand descending beside the other cupped palm.'
+    }),
+    s('FOGOS_ARTIFICIO', 'cidadania_datas', 'Fogos de artifício', 'Fireworks', '🎉', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'up', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'surprise',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos fechadas subindo rápido e explodindo os dedos em brilho no céu.', hsEn: 'Empty-hand mime, without props or accessories: Both spread hands opening upward.'
+    }),
+    s('BRINDE', 'cidadania_datas', 'Brinde', 'Toast (celebration)', '🎉', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'close', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos segurando taças erguidas tocando suavemente no centro em comemoração.', hsEn: 'Empty-hand mime, without props or accessories: Both empty curled hands approaching in celebration.'
+    }),
+    s('MEIA_NOITE', 'cidadania_datas', 'Meia-noite', 'Midnight', '🎉', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'arm', motion: 'up', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dois ponteiros imaginários no pulso apontando juntos exatamente para o topo (12 horas).', hsEn: 'Empty-hand mime, without props or accessories: Index pointing up above the opposite bare wrist.'
+    }),
+    s('TRENO', 'cidadania_datas', 'Trenó', 'Sleigh', '🎉', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'arc', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos segurando rédeas deslizando em esquis curvos pelo céu.', hsEn: 'Empty-hand mime, without props or accessories: Both empty fists gliding gently forward.'
+    }),
+    s('HALLOWEEN', 'cidadania_datas', 'Halloween', 'Halloween', '🎉', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'face', motion: 'circle', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos em garra curvadas diante dos olhos girando em clima assombrado. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Both curved hands rotating beside eyes. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('BRUXA', 'cidadania_datas', 'Bruxa', 'Witch', '🎉', {
+      f: ['curled', 'bent', 'curled', 'curled', 'curled'], loc: 'face', motion: 'arc', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dedo indicador curvado na ponta do nariz em nariz adunco seguido de chapéu pontudo. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Bent index curving near nose. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('FANTASMA', 'cidadania_datas', 'Fantasma', 'Ghost', '🎉', {
+      f: ['bent', 'bent', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'up', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.', face: 'surprise',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em F/garra puxando de baixo para cima ondulando como lençol flutuante. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Curved hand rising in a wavy motion. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('VAMPIRO', 'cidadania_datas', 'Vampiro', 'Vampire', '🎉', {
+      f: ['curled', 'ext', 'curled', 'curled', 'ext'], loc: 'chin', motion: 'down', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dois dedos indicador e mínimo em presas descendo da boca com capa levantada. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Index and pinky pointing down near mouth. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('ABOBORA', 'cidadania_datas', 'Abóbora', 'Pumpkin', '🎉', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'arc', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos desenhando esfera gorda com gomos verticais e tampa no topo. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Both curved hands tracing a broad round contour. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('MORCEGO', 'cidadania_datas', 'Morcego', 'Bat', '🎉', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'oscillate', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos com dedos abertos batendo asas pretas diante dos ombros pendurado ao contrário. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Both spread hands fluttering beside shoulders. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('CAVEIRA', 'cidadania_datas', 'Caveira / Esqueleto', 'Skull', '🎉', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'face', motion: 'tap', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dedos em garra marcando órbitas fundas dos olhos e maxilar ósseo. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Both curved hands framing eyes and jaw. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('MONSTRO', 'cidadania_datas', 'Monstro', 'Monster', '🎉', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'push', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.', face: 'surprise',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos em garras tensas erguidas perto dos ombros avançando em susto. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Both curved hands extending in a playful scare. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('ZUMBI', 'cidadania_datas', 'Zumbi', 'Zombie', '🎉', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], motion: 'push', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dois braços estendidos rígidos à frente em passo lento. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Both arms extended with relaxed flat hands. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('SUSTO', 'cidadania_datas', 'Susto', 'Scare / Fright', '🎉', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'open', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.', face: 'surprise',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos fechadas abrindo bruscamente no peito em sobressalto. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Both hands opening abruptly near chest. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('FANTASIA', 'cidadania_datas', 'Fantasia (traje)', 'Costume', '🎉', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'face', motion: 'tap', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mãos mostrando máscara diante dos olhos seguida de roupa festiva diferente no corpo. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Both curved hands forming a frame near eyes. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('TEIA_ARANHA', 'cidadania_datas', 'Teia de aranha', 'Spiderweb', '🎉', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'open', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.', face: 'question',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dedos abertos esticando fios radiais finos entre as duas mãos no canto. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Both spread hands stretching outward in empty air. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('CRUZEIRO', 'esportes', 'Cruzeiro', 'Cruzeiro EC', '🏅', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'slide', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita desenhando cinco estrelas ou constelação em cruz no peito.', hsEn: 'Empty-hand mime, without props or accessories: Index tracing short crossing movements near chest.'
+    }),
+    s('ATLETICO_MG', 'esportes', 'Atlético Mineiro', 'Atlético-MG', '🏅', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'up', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão na testa formando crista de galo cantando com orgulho esportivo.', hsEn: 'Empty-hand mime, without props or accessories: Open hand raised with thumb near forehead.'
+    }),
+    s('FLUMINENSE', 'esportes', 'Fluminense', 'Fluminense FC', '🏅', {
+      f: ['bent', 'bent', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em F tocando o peito com listras tricolores verticais.', hsEn: 'Empty-hand mime, without props or accessories: F-hand lowering near chest.'
+    }),
+    s('EC_BAHIA', 'esportes', 'Bahia (EC)', 'EC Bahia', '🏅', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em B tocando o lado esquerdo do peito em escudo tricolor baiano.', hsEn: 'Empty-hand mime, without props or accessories: Flat hand touching left chest.'
+    }),
+    s('VITORIA_FC', 'esportes', 'Vitória (EC)', 'EC Vitória', '🏅', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chest', motion: 'slide', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em V cruzando o peito em listras rubro-negras baianas.', hsEn: 'Empty-hand mime, without props or accessories: V-hand moving diagonally across chest.'
+    }),
+    s('ATHLETICO_PR', 'esportes', 'Athletico-PR', 'Athletico-PR', '🏅', {
+      f: ['ext', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'slide', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em A/P marcando listras diagonais no peito em escudo paranaense.', hsEn: 'Empty-hand mime, without props or accessories: A-hand moving diagonally near chest.'
+    }),
+    s('CORITIBA', 'esportes', 'Coritiba', 'Coritiba FC', '🏅', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'slide', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em C marcando duas faixas horizontais verdes no centro do peito.', hsEn: 'Empty-hand mime, without props or accessories: C-hand tracing short horizontal movements.'
+    }),
+    s('FORTALEZA_FC', 'esportes', 'Fortaleza (EC)', 'Fortaleza EC', '🏅', {
+      f: ['bent', 'bent', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'push', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em F marcando escudo tricolor e sinal de força no peito.', hsEn: 'Empty-hand mime, without props or accessories: F-hand making a firm short gesture.'
+    }),
+    s('CEARA_FC', 'esportes', 'Ceará (SC)', 'Ceará SC', '🏅', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em C no peito combinada com listras alvinegras do clube cearense.', hsEn: 'Empty-hand mime, without props or accessories: C-hand lowering near chest.'
+    }),
+    s('SPORT_RECIFE', 'esportes', 'Sport Recife', 'Sport Recife', '🏅', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'push', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em S combinada com rugido de leão em escudo rubro-negro.', hsEn: 'Empty-hand mime, without props or accessories: Closed hand near chest with strong expression.'
+    }),
+    s('GOIAS_FC', 'esportes', 'Goiás (EC)', 'Goiás EC', '🏅', {
+      f: ['ext', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em G tocando o coração em verde e branco esmeraldino.', hsEn: 'Empty-hand mime, without props or accessories: G-hand touching heart gently.'
+    }),
+    s('AMERICA_MG', 'esportes', 'América-MG', 'América-MG', '🏅', {
+      f: ['ext', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em A tocando o peito com sinal de coelho mascote do clube.', hsEn: 'Empty-hand mime, without props or accessories: A-hand near chest with other V-hand beside temple.'
+    }),
+    s('REAL_MADRID', 'esportes', 'Real Madrid', 'Real Madrid', '🏅', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'forehead', motion: 'arc', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão colocando coroa real acima da cabeça combinada com R-M no peito. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Curved hand above head with other hand near chest. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('BARCELONA', 'esportes', 'Barcelona', 'FC Barcelona', '🏅', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'down', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em B tocando o peito com faixas verticais azul-grená em sinal regional. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Flat hand sliding downward near chest. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('PSG', 'esportes', 'PSG (Paris)', 'PSG', '🏅', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'up', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão desenhando Torre Eiffel fina combinada com P-S-G no peito. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Index tracing a thin upward contour. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('MANCHESTER_CITY', 'esportes', 'Manchester City', 'Manchester City', '🏅', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'tap', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em M-C sobre o peito em azul-celeste com gesto de barco/escudo. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Curved hand making a short motion at chest. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('LIVERPOOL', 'esportes', 'Liverpool', 'Liverpool FC', '🏅', {
+      f: ['ext', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'tap', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em L batendo no coração em vermelho com gesto de ave liver bird. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: L-hand tapping heart gently. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('BAYERN_MUNIQUE', 'esportes', 'Bayern de Munique', 'Bayern Munich', '🏅', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'slide', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em B no peito desenhando losangos bávaros inclinados. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Flat hand moving diagonally near chest. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('JUVENTUS', 'esportes', 'Juventus', 'Juventus', '🏅', {
+      f: ['curled', 'curled', 'curled', 'curled', 'ext'], loc: 'chest', motion: 'down', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em J desenhando listras alvinegras verticais no peito. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Extended pinky tracing a short hooked movement. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('MILAN', 'esportes', 'Milan', 'AC Milan', '🏅', {
+      f: ['curled', 'bent', 'bent', 'bent', 'curled'], loc: 'chest', motion: 'down', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em M no peito combinada com listras rubro-negras italianas. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: M-hand moving downward near chest. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('INTER_MILAO', 'esportes', 'Inter de Milão', 'Inter Milan', '🏅', {
+      f: ['curled', 'curled', 'curled', 'curled', 'ext'], loc: 'chest', motion: 'down', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em I no peito combinada com listras azul e preto. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Extended pinky lowering near chest. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('BOCA_JUNIORS', 'esportes', 'Boca Juniors', 'Boca Juniors', '🏅', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'slide', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita marcando faixa horizontal larga amarela cruzando o peito azul. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Flat hand tracing a wide horizontal movement. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('RIVER_PLATE', 'esportes', 'River Plate', 'River Plate', '🏅', {
+      f: ['curled', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'slide', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita traçando faixa vermelha diagonal do ombro direito ao quadril esquerdo. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Flat hand tracing a diagonal across chest. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('BENFICA', 'esportes', 'Benfica', 'SL Benfica', '🏅', {
+      f: ['curled', 'bent', 'curled', 'curled', 'curled'], loc: 'face', motion: 'open', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Sinal de águia no nariz/asas seguido de B no peito em vermelho. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Curved index near nose with other flat hand near chest. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('SUPER_HEROI', 'herois_astrologia', 'Super-herói', 'Superhero', '✨', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'open', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Punhos na cintura com capa aberta e S no peito. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Both empty fists at sides in a proud stance. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('VILAO', 'herois_astrologia', 'Vilão', 'Villain', '✨', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'face', motion: 'circle', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mãos em garra curvadas diante do rosto com olhar intenso. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Both curved hands beside face with theatrical expression. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('HOMEM_ARANHA', 'herois_astrologia', 'Homem-Aranha', 'Spider-Man', '✨', {
+      f: ['ext', 'ext', 'curled', 'curled', 'ext'], motion: 'push', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão lançando teia com polegar, indicador e mínimo estendidos para frente. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Thumb index and pinky extended with two fingers folded. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('BATMAN', 'herois_astrologia', 'Batman', 'Batman', '✨', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'forehead', motion: 'up', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dois indicadores erguidos nos dois lados da cabeça formando orelhas pontudas da máscara. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Both index fingers rising beside temples. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('SUPERMAN', 'herois_astrologia', 'Superman', 'Superman', '✨', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'open', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos abrindo a camisa no peito revelando o emblema em S. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Both empty hands opening apart before intact shirt. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('MULHER_MARAVILHA', 'herois_astrologia', 'Mulher-Maravilha', 'Wonder Woman', '✨', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'close', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dois antebraços cruzados em X diante do peito com braceletes defensivos. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Both bare forearms crossed before chest. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('HULK', 'herois_astrologia', 'Hulk', 'Hulk', '✨', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'open', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.', face: 'negation',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dois punhos gigantes erguidos flexionando músculos enormes dos braços. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Both fists raised with normally proportioned arms. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('HOMEM_FERRO', 'herois_astrologia', 'Homem de Ferro', 'Iron Man', '✨', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'push', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Palma direita estendida para frente disparando repulsor do centro da mão. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Clean bare open palm extended forward. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('CAPITAO_AMERICA', 'herois_astrologia', 'Capitão América', 'Captain America', '✨', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'arc', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Braço esquerdo segurando escudo redondo à frente protegendo o peito. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Curved hand raised protectively before chest. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('THOR', 'herois_astrologia', 'Thor', 'Thor', '✨', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'up', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita girando martelo pesado pelo cabo e erguendo ao céu com raio. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Empty fist raised above shoulder. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('WOLVERINE', 'herois_astrologia', 'Wolverine', 'Wolverine', '✨', {
+      f: ['curled', 'ext', 'ext', 'ext', 'curled'], motion: 'push', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.', face: 'negation',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Três dedos esticados saindo entre os nós dos dedos como garras de metal. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Three natural fingers extended forward. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('CORINGA', 'herois_astrologia', 'Coringa', 'Joker', '✨', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'cheek', motion: 'open', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dois indicadores puxando os cantos da boca para cima em sorriso exagerado. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Both index fingers near mouth corners with broad smile. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('SIGNO', 'herois_astrologia', 'Signo / Horóscopo', 'Zodiac sign', '✨', {
+      f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'circle', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.', face: 'question',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em S girando suavemente perto das estrelas no alto indicando astrologia. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Closed hand circling gently beside head. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('ESTRELA', 'herois_astrologia', 'Estrela', 'Star', '✨', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'forehead', motion: 'tap', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dois dedos indicadores tocando-se no alto piscando alternadamente em brilho. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Both index fingertips touching above eye level. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('PLANETA', 'herois_astrologia', 'Planeta', 'Planet', '✨', {
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'circle', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão esquerda fechada em esfera enquanto o indicador direito orbita ao redor. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Index moving around the other closed fist. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('ARIES', 'herois_astrologia', 'Áries', 'Aries', '✨', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'forehead', motion: 'arc', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos curvando das têmporas para trás desenhando chifres de carneiro. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Both curved hands moving backward beside temples. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('GEMEOS_SIGNO', 'herois_astrologia', 'Gêmeos (signo)', 'Gemini', '✨', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chest', motion: 'straight', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.', face: 'happy',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Dois dedos em V mostrando duas pessoas gêmeas lado a lado no zodíaco. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Both V-hands side by side before chest. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('CANCER_SIGNO', 'herois_astrologia', 'Câncer (signo)', 'Cancer (zodiac)', '✨', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'open', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos em pinça abrindo e fechando como garras laterais de caranguejo. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Both empty thumb-index pinches opening gently. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('VIRGEM_SIGNO', 'herois_astrologia', 'Virgem (signo)', 'Virgo', '✨', {
+      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'cheek', motion: 'down', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão direita em V deslizando suavemente na lateral do queixo ou bochecha. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: V-hand gliding down beside cheek and chin. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('LIBRA_SIGNO', 'herois_astrologia', 'Libra', 'Libra', '✨', {
+      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'oscillate', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Duas mãos abertas nivelando pratos de balança em perfeito equilíbrio. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Both open palms held at equal height. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('SAGITARIO', 'herois_astrologia', 'Sagitário', 'Sagittarius', '✨', {
+      f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'close', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão esquerda estendida e direita puxando corda de arco mirando flecha ao alto. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: One hand extended while other pinches empty air near shoulder. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('CAPRICORNIO', 'herois_astrologia', 'Capricórnio', 'Capricorn', '✨', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'forehead', motion: 'arc', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em C saindo da testa em chifre curvo combinado com cauda de peixe. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: C-hand moving outward from forehead. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('AQUARIO', 'herois_astrologia', 'Aquário', 'Aquarius', '✨', {
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'down', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão inclinando jarra imaginária despejando ondas de água fluindo para baixo. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Cupped hand tilted above the other open palm. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
+    }),
+    s('JUPITER', 'herois_astrologia', 'Júpiter', 'Jupiter', '✨', {
+      f: ['curled', 'curled', 'curled', 'curled', 'ext'], motion: 'circle', regPt: 'Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', regEn: 'Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.',
+      hsPt: 'Mímica com mãos vazias, sem objetos nem adereços: Mão em J orbitando amplamente ao redor de um grande planeta imaginário no espaço. Variação regional: sinais de cultura pop, clubes, datas e signos podem variar entre regiões do Brasil; confirme com a comunidade surda local.', hsEn: 'Empty-hand mime, without props or accessories: Extended pinky circling around the other closed fist. Regional variation: signs for pop culture, clubs, celebrations and zodiac signs may differ across Brazil; confirm with the local Deaf community.'
     })
   ];
 

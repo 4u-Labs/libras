@@ -11,7 +11,11 @@ Plataforma web gratuita, open-source e bilíngue (**PT-BR / EN**) para aprender 
 - **Ilustrações Didáticas de Alta Clareza:** Sinais em estilo Pixar com setas de movimento, expressões faciais gramaticais, zoom e espelhamento instantâneo para Destro/Canhoto.
 - **IA 100% Local na Webcam (Zero-Cloud):** Rastreamento de 21 pontos da mão + expressões faciais diretamente no navegador; nenhuma imagem ou vídeo sai do dispositivo.
 - **Feedback Cirúrgico Dedo a Dedo:** Esqueleto sobreposto em verde/vermelho indicando exatamente qual dedo, orientação ou movimento ajustar.
-- **5 Trilhas Afetivas:** Alfabeto completo (estático e dinâmico `H, J, K, X, Z, Ç`) & Números, Família & Casa, Amigos & Dia a Dia, Saúde & Emergência, e Expressões Faciais & Diálogos.
+- **1.713 sinais em 58 trilhas:** Alfabeto e números, cotidiano, cidadania, países, animais, esportes e as novas trilhas Política & História, Música & Instrumentos e Heróis & Astrologia.
+- **1,713 signs across 58 trails:** bilingual PT-BR/EN visual catalog, including Politics & History, Music & Instruments, and Heroes & Astrology.
+- **Referências visuais e variações:** os 312 itens das Ondas 08–11 possuem ilustrações da Bia com mãos vazias. Revisão visual não equivale a validação linguística. Cultura pop, clubes, datas e signos podem variar regionalmente; confirme com instrutores e a comunidade surda local.
+- **Visual references and variations:** the 312 Wave 08–11 entries use empty-handed Bia illustrations. Visual review is not linguistic validation. Pop culture, clubs, celebrations and zodiac signs can vary regionally; confirm with instructors and the local Deaf community.
+- **Cache PWA:** `librasfacil-4ulabs-v31`; a atualização remove somente caches antigos do próprio Libras Fácil.
 - **Kit de Boas-Vindas (`?kit=...`):** Pessoas surdas e familiares montam listas personalizadas de sinais e geram um link pronto para compartilhar no WhatsApp.
 - **Modo Sem Câmera, Dicionário, Construtor de Frases & Modo Português L2.**
 
@@ -20,3 +24,11 @@ Plataforma web gratuita, open-source e bilíngue (**PT-BR / EN**) para aprender 
 
 ## Autor
 - **Fabiano Braga** — [4u-Labs](https://github.com/4u-Labs) | [4U.IA.BR](https://4u.ia.br) | `contato@4u.ia.br`
+
+## Validação
+
+```bash
+node --test tests/*.test.cjs
+```
+
+Tamanho dos arquivos do app, excluindo `.git`: **57,7 MB** (PT-BR) / **57.7 MB** (EN); o cache offline é preenchido conforme os recursos são acessados.
