@@ -24,8 +24,8 @@ test('46 reviewed replacements retain the selected WebP content and manifest siz
 test('asset URLs and the service worker share the new cache version', () => {
   for (const file of ['app.js', 'sign-renderer.js']) {
     const text = fs.readFileSync(path.join(root, file), 'utf8');
-    assert.match(text, /webp\?v=40/);
-    assert.doesNotMatch(text, /webp\?v=39/);
+    assert.match(text, /webp\?v=41/);
+    assert.doesNotMatch(text, /webp\?v=40/);
   }
-  assert.match(fs.readFileSync(path.join(root, 'sw.js'), 'utf8'), /librasfacil-4ulabs-v40/);
+  assert.match(fs.readFileSync(path.join(root, 'sw.js'), 'utf8'), /librasfacil-4ulabs-v41/);
 });
