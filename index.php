@@ -504,6 +504,7 @@ $v = max(
       <div class="form-grid"><div class="form-field"><label for="report-name" data-x-i18n="name_optional">Nome (opcional)</label><input id="report-name" name="name" maxlength="100" autocomplete="name" /></div><div class="form-field"><label for="report-email" data-x-i18n="email_optional">E-mail para resposta (opcional)</label><input id="report-email" name="email" type="email" maxlength="254" autocomplete="email" /></div></div>
       <div class="honeypot" aria-hidden="true"><label for="report-website">Website</label><input id="report-website" name="website" tabindex="-1" autocomplete="off" /></div>
       <p id="report-privacy" class="muted" data-x-i18n="report_privacy">Ao enviar, o relato, o sinal e os dados que você preencher serão enviados para contato@4u.ia.br. Não inclua dados sensíveis. Requer internet.</p>
+      <button type="button" id="btn-report-email-app" class="mini-btn" data-x-i18n="email_app">Preparar no meu aplicativo de e-mail</button>
       <p id="report-status" class="status-message" role="status" aria-live="polite"></p>
       <div class="dialog-actions"><button type="button" class="mini-btn" data-close-dialog data-x-i18n="cancel">Cancelar</button><button type="submit" id="btn-submit-report" class="primary-btn" data-x-i18n="send_report">Enviar relato</button></div>
     </form>

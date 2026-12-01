@@ -12,11 +12,11 @@ w.HTMLDialogElement.prototype.showModal=function(){this.open=true;};
 w.HTMLDialogElement.prototype.close=function(){this.open=false;this.dispatchEvent(new w.Event('close'));};
 w.matchMedia=()=>({matches:false,addEventListener(){}});
 w.TextEncoder=TextEncoder;w.TextDecoder=TextDecoder;w.AbortController=AbortController;
-let postMode='success',sentBody=null,blobs=[];
+let postMode='success',sentBody=null,blobs=[],drafts=[];
 w.URL.createObjectURL=blob=>{blobs.push(blob);return 'blob:test'};w.URL.revokeObjectURL=()=>{};
-w.HTMLAnchorElement.prototype.click=function(){};
+w.HTMLAnchorElement.prototype.click=function(){if(this.href.startsWith('mailto:'))drafts.push(this.href);};
 w.fetch=async(url,options={})=>{
- if(options.method==='POST') {sentBody=JSON.parse(options.body);return {ok:postMode==='success',status:postMode==='success'?200:503,json:async()=>postMode==='success'?{ok:true,reference:'DOMTEST12345'}:{ok:false,error:'mail_unavailable'}};}
+ if(options.method==='POST') {sentBody=JSON.parse(options.body);return {ok:postMode==='success',status:postMode==='success'?200:postMode==='disabled'?424:503,json:async()=>{if(postMode==='html')throw new SyntaxError('HTML error page');return postMode==='success'?{ok:true,reference:'DOMTEST12345'}:{ok:false,error:postMode==='disabled'?'mail_disabled':'mail_unavailable'};}};}
  return {ok:true,status:200,json:async()=>({csrf:'test-token'})};
 };
 // Keep existing progress to verify migration in the complete app, not only helpers.
@@ -65,6 +65,8 @@ async function main(){
  assert.equal($('dialog-report').open,true);assert.match($('report-sign-summary').textContent,/GRIPE/);
  $('report-message').value='Teste técnico sem informações pessoais.';postMode='error';submit('report-form');await new Promise(r=>setImmediate(r));
  assert.equal($('report-status').dataset.tone,'error');assert.equal($('report-message').value,'Teste técnico sem informações pessoais.');
+ postMode='html';submit('report-form');await new Promise(r=>setImmediate(r));assert.match($('report-status').textContent,/Não foi possível enviar/);
+ postMode='disabled';submit('report-form');await new Promise(r=>setImmediate(r));assert.match($('report-status').textContent,/provedor/);click('btn-report-email-app');assert.equal(new URL(drafts[0]).pathname,'contato@4u.ia.br');assert.match($('report-status').textContent,/ainda não enviou/);
  postMode='success';submit('report-form');await new Promise(r=>setImmediate(r));
  assert.equal(sentBody.signId,'GRIPE');assert.equal(sentBody.csrf,'test-token');assert.equal($('report-status').dataset.tone,'success');
  checks.push('Report modal prefilled, transport failure preserves input, success confirmation');

@@ -27,7 +27,7 @@ test('transport result is checked; tests do not deliver real messages', () => {
     libras_report_deliver($r,static fn($mail)=>false),
     libras_report_deliver($r,static function($mail){throw new Exception('fail');})]);`);
   assert.equal(results[0].body.ok,true);assert.match(results[0].body.reference,/^[A-F0-9]{12}$/);
-  assert.equal(results[1].status,503);assert.equal(results[2].body.error,'mail_unavailable');
+  assert.equal(results[1].status,424);assert.equal(results[2].body.error,'mail_unavailable');
 });
 test('cross-site requests and hostile origins are rejected', () => {
   const results=php(`echo json_encode([

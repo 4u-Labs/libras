@@ -11,9 +11,9 @@ test('authenticated SMTP checks TLS, recipient, MIME message and rejection repli
   socket.write('220 test SMTP\r\n');let buffer='',auth=0,data=false;
   socket.on('data',chunk=>{buffer+=chunk.toString();let index;
    while((index=buffer.indexOf('\r\n'))>=0){const line=buffer.slice(0,index);buffer=buffer.slice(index+2);
-    if(data){if(line==='.'){data=false;socket.write('250 accepted\r\n');}else captured.push(line);continue;}
+    if(data){if(line==='.'){data=false;socket.write(reject==='disabled'?'554 5.7.1 Outbound sending is disabled for this account\r\n':'250 accepted\r\n');}else captured.push(line);continue;}
     if(auth===1){assert.equal(Buffer.from(line,'base64').toString(),'test-user');auth=2;socket.write('334 UGFzc3dvcmQ6\r\n');continue;}
-    if(auth===2){assert.equal(Buffer.from(line,'base64').toString(),'test-password');auth=0;socket.write(reject?'535 denied\r\n':'235 authenticated\r\n');continue;}
+    if(auth===2){assert.equal(Buffer.from(line,'base64').toString(),'test-password');auth=0;socket.write(reject===true?'535 denied\r\n':'235 authenticated\r\n');continue;}
     commands.push(line);
     if(line.startsWith('EHLO'))socket.write('250-test\r\n250 AUTH LOGIN\r\n');
     else if(line==='AUTH LOGIN'){auth=1;socket.write('334 VXNlcm5hbWU6\r\n');}
@@ -38,5 +38,6 @@ test('authenticated SMTP checks TLS, recipient, MIME message and rejection repli
   assert.match(captured.join('\n'),/X-Libras-Report: TEST0001/);
   const body=captured.join('\n').split('\n\n').slice(1).join('\n');assert.match(Buffer.from(body,'base64').toString(),/Synthetic local test only/);
   reject=true;assert.equal(await run(true),false,'authentication rejection must fail the report');
+  reject='disabled';assert.equal(await run(true),false,'outbound-disabled provider must never be reported as sent');
  }finally{for(const socket of sockets)socket.destroy();await new Promise(resolve=>server.close(resolve));fs.rmSync(dir,{recursive:true,force:true});}
 });

@@ -21,6 +21,8 @@
       problem_type: 'Tipo de problema', category_image: 'Imagem do sinal', category_meaning: 'Significado', category_explanation: 'Explicação', category_regional: 'Variação regional', category_other: 'Outro',
       message_label: 'Descreva o problema', name_optional: 'Nome (opcional)', email_optional: 'E-mail para resposta (opcional)',
       report_privacy: 'Ao enviar, o relato, o sinal e os dados que você preencher serão enviados para contato@4u.ia.br. Não inclua dados sensíveis. Requer internet.',
+      email_app: 'Preparar no meu aplicativo de e-mail', email_draft: 'Rascunho preparado. Conclua o envio no seu aplicativo de e-mail; o site ainda não enviou o relato.',
+      report_disabled: 'O envio automático está indisponível no provedor de e-mail. Use “Preparar no meu aplicativo de e-mail” abaixo; seu texto foi preservado.',
       send_report: 'Enviar relato', sending: 'Enviando…', report_sent: 'Relato recebido pelo servidor de e-mail. Obrigado! Referência: ',
       report_error: 'Não foi possível enviar. Seus dados continuam no formulário. Tente novamente ou escreva para contato@4u.ia.br.',
       report_rate: 'Limite de envios atingido. Aguarde antes de tentar novamente.',
@@ -59,6 +61,8 @@
       problem_type: 'Problem type', category_image: 'Sign image', category_meaning: 'Meaning', category_explanation: 'Explanation', category_regional: 'Regional variation', category_other: 'Other',
       message_label: 'Describe the problem', name_optional: 'Name (optional)', email_optional: 'Reply email (optional)',
       report_privacy: 'Submitting sends the report, sign and information you enter to contato@4u.ia.br. Do not include sensitive data. Internet required.',
+      email_app: 'Prepare in my email app', email_draft: 'Draft prepared. Complete sending in your email app; the website has not sent this report.',
+      report_disabled: 'Automatic sending is unavailable at the email provider. Use “Prepare in my email app” below; your text has been preserved.',
       send_report: 'Send report', sending: 'Sending…', report_sent: 'Report accepted by the mail server. Thank you! Reference: ',
       report_error: 'Could not send. Your form has been preserved. Try again or write to contato@4u.ia.br.',
       report_rate: 'Sending limit reached. Please wait before trying again.',
@@ -80,6 +84,12 @@
     }
   };
   const escapeHtml = (value) => String(value ?? '').replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+
+  function reportMailto(report) {
+    const subject = `[Libras Fácil] Relato sobre ${report.signId}`;
+    const body = `Sinal: ${report.signLabel} (${report.signId})\nCategoria: ${report.category}\nNome: ${report.name || '-'}\nE-mail para resposta: ${report.email || '-'}\n\n${report.message}\n\nhttps://4u.ia.br/app/libras/`;
+    return 'mailto:contato@4u.ia.br?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  }
 
   function init(api) {
     const $ = (id) => document.getElementById(id);
@@ -284,10 +294,11 @@
             name: $('report-name').value.trim(), email: $('report-email').value.trim(), website: $('report-website').value,
             lang: api.getLang(), csrf})
         });
-        const data = await response.json();
+        let data;
+        try { data = await response.json(); } catch (_) { data = {ok: false, error: 'server_error'}; }
         if (!response.ok || !data.ok) {
           if (data.error === 'csrf_expired') csrf = null;
-          status('report-status', t(data.error === 'rate_limited' ? 'report_rate' : data.error === 'csrf_expired' ? 'report_csrf'
+          status('report-status', t(data.error === 'mail_disabled' ? 'report_disabled' : data.error === 'rate_limited' ? 'report_rate' : data.error === 'csrf_expired' ? 'report_csrf'
             : response.status === 400 ? 'report_validation' : 'report_error'), 'error');
         } else {
           $('report-form').reset();
@@ -364,6 +375,17 @@
     });
     $('dialog-confirm').addEventListener('close', () => { confirmAction = null; });
     $('report-form').addEventListener('submit', submitReport);
+    $('btn-report-email-app').addEventListener('click', () => {
+      if (!reportSign || !$('report-form').reportValidity()) return;
+      if (Array.from($('report-message').value.trim()).length < 10) { status('report-status', t('report_validation'), 'error'); return; }
+      const link = document.createElement('a');
+      link.href = reportMailto({signId: reportSign, signLabel: label(api.C.SIGN_MAP[reportSign]),
+        category: $('report-category').selectedOptions[0].textContent, message: $('report-message').value.trim(),
+        name: $('report-name').value.trim(), email: $('report-email').value.trim()});
+      document.body.append(link); link.click(); link.remove();
+      status('report-status', t('email_draft'));
+    });
+
     $('btn-export-progress').addEventListener('click', () => {
       const backup = root.LibrasLibrary.createBackup(progress(), api.C.SIGN_MAP);
       const blob = new Blob([JSON.stringify(backup, null, 2)], {type: 'application/json'});
@@ -398,6 +420,6 @@
     });
     return {refresh, updateHome, syncSign, renderLibrary, card, notify};
   }
-  root.LibrasExperience = {init, escapeHtml, TEXT};
-  if (typeof module !== 'undefined' && module.exports) module.exports = {escapeHtml, TEXT};
+  root.LibrasExperience = {init, escapeHtml, reportMailto, TEXT};
+  if (typeof module !== 'undefined' && module.exports) module.exports = {escapeHtml, reportMailto, TEXT};
 })(typeof window !== 'undefined' ? window : globalThis);

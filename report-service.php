@@ -122,17 +122,18 @@ function libras_report_deliver(array $report, ?callable $transport = null): arra
 {
     $reference = strtoupper(bin2hex(random_bytes(6)));
     $mail = libras_report_envelope($report, $reference);
-    $transport ??= static function (array $envelope): bool {
+    $failure = null;
+    $transport ??= static function (array $envelope) use (&$failure): bool {
         $smtp = libras_report_smtp_config();
-        if ($smtp !== null) return libras_report_smtp($envelope, $smtp);
+        if ($smtp !== null) return libras_report_smtp($envelope, $smtp, static function (string $code) use (&$failure): void { $failure = $code; });
         return @mail($envelope['to'], $envelope['subject'], $envelope['body'], $envelope['headers'], '-fcontato@4u.ia.br');
     };
     try {
         if (!$transport($mail)) {
-            return libras_report_error('mail_unavailable', 503);
+            return libras_report_error($failure === 'smtp_sending_disabled' ? 'mail_disabled' : 'mail_unavailable', 424);
         }
     } catch (Throwable $error) {
-        return libras_report_error('mail_unavailable', 503);
+        return libras_report_error($failure === 'smtp_sending_disabled' ? 'mail_disabled' : 'mail_unavailable', 424);
     }
     return ['status' => 200, 'body' => ['ok' => true, 'reference' => $reference]];
 }
@@ -185,7 +186,7 @@ function libras_report_smtp_config(?string $envFile = null): ?array
 }
 
 /** Native authenticated SMTP, with TLS verification and strict reply checks. */
-function libras_report_smtp(array $envelope, array $config): bool
+function libras_report_smtp(array $envelope, array $config, ?callable $diagnostic = null): bool
 {
     $host = $config['SMTP_HOST'];
     $port = filter_var($config['SMTP_PORT'], FILTER_VALIDATE_INT, ['options' => ['min_range' => 1, 'max_range' => 65535]]);
@@ -220,7 +221,9 @@ function libras_report_smtp(array $envelope, array $config): bool
         return $read();
     };
     $expect = static function (string $reply, string $code): void {
-        if (!str_starts_with($reply, $code)) throw new RuntimeException('smtp_rejected');
+        if (!str_starts_with($reply, $code)) {
+            throw new RuntimeException(stripos($reply, 'Outbound sending is disabled') !== false ? 'smtp_sending_disabled' : 'smtp_rejected');
+        }
     };
     try {
         $expect($read(), '220');
@@ -244,6 +247,7 @@ function libras_report_smtp(array $envelope, array $config): bool
         @fwrite($socket, "QUIT\r\n");
         return true;
     } catch (Throwable $error) {
+        if ($diagnostic !== null) $diagnostic($error->getMessage());
         return false;
     } finally {
         fclose($socket);

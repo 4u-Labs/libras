@@ -336,7 +336,7 @@
         renderTrails();
         requestAnimationFrame(() => {
           const activeBtn = grid.querySelector('.trail-card.active');
-          if (activeBtn) activeBtn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+          if (activeBtn) activeBtn.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', inline: 'center', block: 'nearest' });
         });
       });
     });
@@ -352,10 +352,10 @@
     const btnSignPrev = document.getElementById('btn-signs-prev');
     const btnSignNext = document.getElementById('btn-signs-next');
 
-    if (btnPrev && grid) btnPrev.addEventListener('click', () => grid.scrollBy({ left: -520, behavior: 'smooth' }));
-    if (btnNext && grid) btnNext.addEventListener('click', () => grid.scrollBy({ left: 520, behavior: 'smooth' }));
-    if (btnSignPrev && strip) btnSignPrev.addEventListener('click', () => strip.scrollBy({ left: -360, behavior: 'smooth' }));
-    if (btnSignNext && strip) btnSignNext.addEventListener('click', () => strip.scrollBy({ left: 360, behavior: 'smooth' }));
+    if (btnPrev && grid) btnPrev.addEventListener('click', () => grid.scrollBy({ left: -520, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }));
+    if (btnNext && grid) btnNext.addEventListener('click', () => grid.scrollBy({ left: 520, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }));
+    if (btnSignPrev && strip) btnSignPrev.addEventListener('click', () => strip.scrollBy({ left: -360, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }));
+    if (btnSignNext && strip) btnSignNext.addEventListener('click', () => strip.scrollBy({ left: 360, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }));
 
     if (btnAll && grid) {
       btnAll.addEventListener('click', () => {
