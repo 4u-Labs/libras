@@ -71,5 +71,625 @@
     },
     "status": "corrected_pending_linguistic_review",
     "assetSha256": "414ed1acc062096a7cbee7075ed07acc80f268a03e8be826e3b1739d90acae6f"
+  },
+  "APIMENTADO": {
+    "fingerprint": "9b6e525e4f6131de1aae559a3879b909048ef76e886c1c939b5a1d9a74049d84",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "07ac52cd0d3647670ba6124bc258c09d3e87cce2990bf06a382a097bf5a4fcda",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/apimentadoSm_Prog001.mp4"
+    ]
+  },
+  "DOENTE": {
+    "fingerprint": "943a8990be47366329a3bc0c14dabe2e2a444ecddee370e8fb3bdf0c521aee30",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "411738365cfc93d8fec568fbfea81879f7fdc882203d520107ea6057e24118ae",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/doente1Sm_Prog001.mp4",
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/doente2Sm_Prog001.mp4"
+    ]
+  },
+  "FACEBOOK": {
+    "fingerprint": "b34454b3ee7cd2dfd14651835fa22488e04f31433c8362ceb092ac7885f4765b",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "71244bf2c322b517c3ef7b9896a1ea6d1375184d4975a3d7ec00f71137bf1ab4",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://sistemas.cead.ufv.br/capes/dicionario/wp-content/uploads/2017/10/01133-facebook.mp4",
+      "https://sistemas.cead.ufv.br/capes/dicionario/?cadastros=facebook"
+    ]
+  },
+  "FIGADO": {
+    "fingerprint": "81bb0299885a44ace81c5451e7c971bdcf15161cce4d3fade882950412a66d29",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "dd80aeb633d10e0ebaab96c6cc7c5930da75b4c104912115ab26d66ae4f1ba87",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/figadoSm_Prog001.mp4"
+    ]
+  },
+  "MARANHAO": {
+    "fingerprint": "50c22bf0eaf13114d77569d5d3dd9f8cced0bf5bf3840fdf10996880fba0aaa0",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "b0d8d56deb4cf88dcdc4ff847b8b2e4723f6f90008b39a311286d0cfe86a7a6e",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/maranhaoSm_Prog001.mp4",
+      "https://clubedelibras.ufc.br/wp-content/uploads/2023/03/dic-maos-libras.pdf#page=333"
+    ]
+  },
+  "RAINHA": {
+    "fingerprint": "9a44641a47c5c6841798035a66e9913747dad5a2a161c9f583ab471164e77b65",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "7b5f7ac9c7bdf8755b41c0a9a18843e46d267d5f308867bf1b129d1f3f726a36",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://clubedelibras.ufc.br/wp-content/uploads/2023/03/dic-maos-libras.pdf#page=262"
+    ]
+  },
+  "TORNOZELO": {
+    "fingerprint": "f11ba9f21b8289fe9c58c3f1f6788ed49db89e11036664f266b0f7584072e19d",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "96fdd23a0988f5b0c9d5f5a69ef90d6bf10005486de8cbd8ef77f06f89365b16",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/tornozeloSm_Prog001.mp4"
+    ]
+  },
+  "ANIVERSARIO": {
+    "fingerprint": "a94a20a74e19ea01be3dcc4ae398e2b896b5e5097368b66accf85e72b79805c8",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "f31937802a4c0e2c90cfd7d2d4b874fef165aea1d5cadc298bac0ad44f2626d4",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/aniversario1Sm_Prog001.mp4",
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/aniversario2Sm_Prog001.mp4"
+    ]
+  },
+  "BOMBEIRO": {
+    "fingerprint": "531d5c9995ef1f92076d6c87f483fd0420d12f13505418e1580bb775f2f66768",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "4a8961638496452b471257176db94a994c9b0a921e05ad87e15cd1fa28311cdd",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/bombeiroSm_Prog001.mp4"
+    ]
+  },
+  "CARTAO": {
+    "fingerprint": "8131de1e967415c10e966550e83b89bbbe13c38a3c4c3b15b500090cf57a3865",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "12564cff2ff8efc1e85e05bf789714830f363c16454166dad21288289482348c",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/cartaoSm_Prog001.mp4",
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/cartao-de-creditoSm_Prog001.mp4"
+    ]
+  },
+  "CHURRASCO": {
+    "fingerprint": "d22794117fc5c0cbda4c609043dc8b38f2cac51a87106a5c4bd93e3d00ed4ce4",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "70c94cc7ebb9323f12009408e4a5460f05067cacff611ff81f1d9e094fd593c2",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/churrascoSm_Prog001.mp4"
+    ]
+  },
+  "COZINHEIRO": {
+    "fingerprint": "81e146ae185b8e3f5e877a501b8c851639bf4aae0203d03870bff2cf5a804ea6",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "d62667b1f198f9dcaf3980cb822a007eac095d2af7b65f246282ae14f11fe359",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/cozinharSm_Prog001.mp4",
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/cozinheiraSm_Prog001.mp4"
+    ]
+  },
+  "ECOMMERCE": {
+    "fingerprint": "3db943574dd7a96862d7af98b7ba72e32ac48b45bb9819551ece56d34b95b289",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "visual_corrected_reference_pending",
+    "assetSha256": "5411ace32d661b1a36a9bd8db5d11572f90cd8fd64e29de36a90afd095e64d7d",
+    "evidence": "Objeto físico removido e anatomia da substituição inspecionada. Referência linguística não confirmada, com aviso específico no app e avaliação automática limitada.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": []
+  },
+  "FOTO": {
+    "fingerprint": "7ab9a27c84f5a119a3a3ff27ba57306b66ab0efb36a22cc422c3cc1270efb2ac",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "9f4fecc0a5d211615eff16ba280f94c58e719c97af471ae3a4bc22a1cfe44213",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/fotoSm_Prog001.mp4",
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/fotografar1Sm_Prog001.mp4",
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/fotografar2Sm_Prog001.mp4"
+    ]
+  },
+  "LAVANDERIA": {
+    "fingerprint": "e077a74b9187e65c216d4829491e7949aaf64cdbddaa76ff3a765ad6c71dc4a1",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "9e8f46a16e9732b5ea89a316febdbe77d4fd8db17c20012408ba48f37d1ed543",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/lavar6Sm_Prog001.mp4"
+    ]
+  },
+  "MECANICO": {
+    "fingerprint": "dd9e9ed3f58a45fd7e07c31d412e2e21f909ac9693ee54f6f6faee55db4a810b",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "visual_corrected_reference_pending",
+    "assetSha256": "0ff92ca33619bfd8d71aff9d386937c78f53c4144bdbcb5ebcf7b2e694d33383",
+    "evidence": "Objeto físico removido e anatomia da substituição inspecionada. Referência linguística não confirmada, com aviso específico no app e avaliação automática limitada.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/mecânicoSm_Prog001.mp4"
+    ]
+  },
+  "MOTORISTA": {
+    "fingerprint": "c9dbeec05dd768b8a8032a24ecceff24841e88c376a59837cd51268d23823a75",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "15765a72574327fd695471ad5d106e8d482c9ad2d5e8de2cb4ab70bf66d6bb96",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/motoristaSm_Prog001.mp4"
+    ]
+  },
+  "SILVIO_SANTOS": {
+    "fingerprint": "00a3bf439ee72d81f1e69e37684abf0955a4930379800977c6c50bc08c8470a6",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "visual_corrected_reference_pending",
+    "assetSha256": "e6c7c27d8bdfdbe959f2cbeb8279aeb8b2f7b39b2eb2de109376fbac5eb5db29",
+    "evidence": "Objeto físico removido e anatomia da substituição inspecionada. Referência linguística não confirmada, com aviso específico no app e avaliação automática limitada.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": []
+  },
+  "VIDEOGAME": {
+    "fingerprint": "f93663e01654149de340abaf1e3412490ae74b099bdee64c04e3bb3b11cda60c",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "073e9e006bab716961fc20036b0888d16182ee1c8055dabb402513bd0edb1221",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/videogameSm_Prog001.mp4"
+    ]
+  },
+  "INDIGENA": {
+    "fingerprint": "31748521b182faf1c2a69ab0ee1c848a3168f121ee7d6dbfd87739b2fc8fd658",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "479b9ec777a80955aa5f9488b9b0f983d51731a5962e775259165445c3f3369d",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/indioSm_Prog001.mp4",
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/indio1Sm_Prog001.mp4"
+    ]
+  },
+  "FESTA": {
+    "fingerprint": "c0c52b65f81787106017d73240a5d6e44fc4273bf69a5e419ee6c0604fdf469f",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "e4126a17b5f16f8bf273dea961041fda1505e2fd8327791693865caa9e95d79e",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/festaSm_Prog001.mp4"
+    ]
+  },
+  "CALCANHAR": {
+    "fingerprint": "e5bfb4dbd31659881cbf4f17f757d83fb57995c3b8671a006431e94d72ac96e7",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "f45af9a1b526edbcff871f94d1e1abb2b75d8c231ea41c03a6d4471687634d6a",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/calcanharSm_Prog001.mp4"
+    ]
+  },
+  "COLUNA": {
+    "fingerprint": "07ad737310412df67a31a969c98fd2e217c97bae8cab8f7b457a917dbec1eca9",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "94e8b1039809f3c61e7c39e3d66df53a7a12e5dbb9c1d3d2f46b3c92a1b2137a",
+    "evidence": "Imagem existente comparada à referência; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/colunaSm_Prog001.mp4"
+    ]
+  },
+  "EXPLICAR": {
+    "fingerprint": "578f67ddba3e7fd80a4c122ec09fc378ea89155eb027f0e9ca1f0955fc59bdad",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "0038e62c894d1ebd71b75e88055c99ff3fef18bca4a62702809cabfec348a7eb",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/explicarSm_Prog001.mp4"
+    ]
+  },
+  "FAMILIA": {
+    "fingerprint": "2743262b77ea37fe1f26aacacf4feb9b04b533f233139404da38c83b9cad5c7e",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "bdaf186e298a0ba201746e476ff7aef7ea328cd5ad5ad776aa3d6ec6140c2739",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/familiaSm_Prog001.mp4",
+      "https://clubedelibras.ufc.br/wp-content/uploads/2023/03/dic-maos-libras.pdf#page=308"
+    ]
+  },
+  "FARMACEUTICO": {
+    "fingerprint": "d15d148c650d929567a362d831181483300afe48cf8c929237479a022cdb3774",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "438b022b7eed048274ea05193374b08caf2361fc64ea00a089292cfd2c683540",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://www.youtube.com/watch?v=ZEmfzJTNLC0",
+      "https://www.farmalibras.com.br/vocabulario"
+    ]
+  },
+  "FELIZ": {
+    "fingerprint": "37386cf1dfde924f9e9f94c441f42dee8879caeb8b9fdb30b8935d77afc16d48",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "eb4bc9f56e2f55de6ae9638846ae8c0827a888121a2dc2544f963938a095acb0",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/feliz2Sm_Prog001.mp4"
+    ]
+  },
+  "FENEIS": {
+    "fingerprint": "f04ce0754f1a5c2e28a667ac5394bd241813a6b97e822bd4b3080119841eb2b8",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "4fe2301dfe3617059252a64207cf94ac448ee70ad2310c6a7eb7cc1d632f3352",
+    "evidence": "Versão com contato confuso rejeitada pelo usuário e descartada. Substituição mostra apenas aproximação com mãos separadas; textos PT/EN explicam que o enlace vem em seguida. WebP final inspecionado; sem certificação linguística.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://www.youtube.com/watch?v=HtdHwITqsqE",
+      "https://seer.ines.gov.br/index.php/revista-espaco/issue/download/162/148#page=19"
+    ]
+  },
+  "FERIADO": {
+    "fingerprint": "37ebed116e7e587859249df1fa5ea923c83cec8bf49b4a0da39610a05f667dba",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "647d4b624fd862925627a698ec42c9e761daeebea637aa10bdcf8ffec317223f",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/feriadoSm_Prog001.mp4"
+    ]
+  },
+  "FEVEREIRO": {
+    "fingerprint": "14e1d05fa6f43618ce68ef9f680d8cfbcaac1f6b3eace339b62071a43eb0a1cc",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "d0459eb13373f3dd6a532ed8eef145c5966fb3973fee42694e4eda85928477f5",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/fevereiroSm_Prog001.mp4"
+    ]
+  },
+  "FILOSOFIA": {
+    "fingerprint": "5a0cb799bec374bc1753a1c828f9bfccf29fa8ddcbe2f654380e61ba708f0612",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "272141a9823f24fc664952be023df9b8bf74eb3a5ecf5e66b591814b49934676",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/filosofiaSm_Prog001.mp4"
+    ]
+  },
+  "FISIOTERAPIA": {
+    "fingerprint": "7902057b6abe68f74194530c1f71d6064237e09431096d48fe0d68012bfe0edf",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "107f77e816cf5eeaf3bb316d98f9790285d6d3588cf13db0f1c7c801f4f60b25",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/fisioterapeutaSm_Prog001.mp4"
+    ]
+  },
+  "FLORIANOPOLIS": {
+    "fingerprint": "57c683163505a4db1a78a4860b847ff4e91a8e232daf05303e376f5f45d9968e",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "28f265bb9216fe0496265471f472ab8d83124217d378f569913c4822147f8ded",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/florianopolisSm_Prog001.mp4",
+      "https://clubedelibras.ufc.br/wp-content/uploads/2023/03/dic-maos-libras.pdf#page=179"
+    ]
+  },
+  "FONOAUDIOLOGO": {
+    "fingerprint": "862747e0e4f4905f66ecff74f30bade4c779d5f3c9e9ae0a2e4ffabec619ed59",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "0e0e1435ff09ca27b5de85fe2b3e65d8a4310459a851fdfb6badffbb8a44f170",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/fonoaudiologoSm_Prog001.mp4",
+      "https://clubedelibras.ufc.br/wp-content/uploads/2023/03/dic-maos-libras.pdf#page=268"
+    ]
+  },
+  "FORTALEZA": {
+    "fingerprint": "01688b7e7054abbef83896ffb807adcdc96983e63677c2e45c7ba3b16187fdb9",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "02866a1ca1d5565bf7bdd0b64d261daa5abedd32ac1ff5c32be92e2c621a0083",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/fortalezaSm_Prog001.mp4",
+      "https://clubedelibras.ufc.br/wp-content/uploads/2023/03/dic-maos-libras.pdf#page=178"
+    ]
+  },
+  "FORTALEZA_FC": {
+    "fingerprint": "0858cda3d9e88fa43d4a0e4221f3ab934021a7eafb65eda9c8be5c744812be0e",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "reference_pending",
+    "assetSha256": "b96162cb82f453d7b7a4308b2a2f5b0997125e43db56e4b76bf3197efeb83fde",
+    "evidence": "Imagem preservada; não adotado automaticamente o sinal da cidade. Referência linguística não confirmada, com aviso específico no app e avaliação automática limitada.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": []
+  },
+  "FRANCA": {
+    "fingerprint": "cd19c53abc93b03bbbf03423e0c1fb2a79becca808a2e7811655145e650c6f6c",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "2d257194de7e733c7d6ad021c90f7d4faa1a23a77aed90deb0c47a63435da298",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/francaSm_Prog001.mp4",
+      "https://clubedelibras.ufc.br/wp-content/uploads/2023/03/dic-maos-libras.pdf#page=308"
+    ]
+  },
+  "FRANCES": {
+    "fingerprint": "6a88f7ca34d870da5ac5e197ae294871509287e7237cb65b809799aaa3645515",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "2d257194de7e733c7d6ad021c90f7d4faa1a23a77aed90deb0c47a63435da298",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/francesSm_Prog001.mp4"
+    ]
+  },
+  "IMPORTANTE": {
+    "fingerprint": "5a1bb46696d08ce73c12bbc96f4f492b0ff462bc78854a63355d7070ecb8aa2e",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "420475ba6df73fc8f4fa5bc73231c103fe7a97a80bbbe6ec20db277359ba6f54",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://clubedelibras.ufc.br/wp-content/uploads/2023/03/dic-maos-libras.pdf#page=224"
+    ]
+  },
+  "JUSTICA": {
+    "fingerprint": "73a0c10f3b96e0cb3460f9a93bf91742bb3f73aee96ca83405d729921f5b9df5",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "b65ad8af9198cbe0c7f7933aa2f7c53ec4e87261ea2ca1045162e25bb4e728da",
+    "evidence": "Imagem existente comparada à referência; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/justicaSm_Prog001.mp4"
+    ]
+  },
+  "PERFEITO": {
+    "fingerprint": "d5c14fc519d531e4edd699374b30701e2a21e93691d4b7a720c006ca5f6cff03",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "da627b6335ffc44a0b00df5dc9538f359894ff4f4b032029126d13a5da5f6aa6",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/perfeitoSm_Prog001.mp4"
+    ]
+  },
+  "XICARA": {
+    "fingerprint": "06236767bd79750a0e6a674069ea444eb3ef4832a69abf1ad691a3ca65104252",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "66e83da7cf3677787aba07cf881b7fd2679418f49e60fb4b560f69daec5b0004",
+    "evidence": "Imagem existente comparada à referência; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/xicaraSm_Prog001.mp4"
+    ]
+  },
+  "POLITICA": {
+    "fingerprint": "8dc1fb62c2f22ac6814a43ddf201c4c9a720d00db1a026e08e125b71d1d36ea1",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "14e3e8a752cc007348ecf0fed2b22b5ad79a4636c5928cd545a472a91568cfe5",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/politicaSm_Prog001.mp4"
+    ]
+  },
+  "PREFEITO": {
+    "fingerprint": "dcb16f7a25dd9f8d2e116518dbd2fd69d6c1df1669f4db25099db83ae80c87f0",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "b5838486e164bfc5f2582fa0ecb90638c35cc93472460bda1f850bd0f67c1682",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/prefeitoSm_Prog001.mp4"
+    ]
+  },
+  "CHA": {
+    "fingerprint": "f72cd94fe65971c350eae0c27e3d8fc2d3a84e6626f871f6e9b6a737746a98eb",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "756eadc71ddc554aac816676e87750680f81b1a08439492f8b49279ae91e92fb",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/cha1Sm_Prog001.mp4"
+    ]
+  },
+  "URGENTE": {
+    "fingerprint": "6aa515e92c9b6027336d19db3994237d30df8b3a64b9d7b59e95283c26b60d94",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "65c1aa094ec1abea0a8f4a7ad0de4688e00450d529e600f0a56812423b5d29f0",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/urgenteSm_Prog001.mp4"
+    ]
+  },
+  "ESCOLA": {
+    "fingerprint": "805873587036eb262b10d1faddce207219e6542a755bebc378c0e5b5b06c974a",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "3010f8f4252c9e65e855a5c9aace55843d122691169679cfc71b6c8f634a8835",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/escolaSm_Prog001.mp4"
+    ]
+  },
+  "SAO_PAULO": {
+    "fingerprint": "f245b91d1e2b7b37a22347d5ad24a242a6eb1f229cf104076f469297ca3da311",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "cdc170fe81523ec66f5679feaf318d57e205aac57055b1a25af9b761df499500",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/sao-pauloSm_Prog001.mp4"
+    ]
+  },
+  "SUCO": {
+    "fingerprint": "6b7d7e4efe1f79024012be0dce5484344a3cbe9bcb258a7cea2e9acccbf7c0c5",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "1728092549fb4046cafbfd831a503a8dd7373c9ac91ed51cc305b782b58d7649",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/sucoSm_Prog001.mp4"
+    ]
+  },
+  "PINGUIM": {
+    "fingerprint": "ee00afb567c38b5aeb6240fd5e2398940dca74d4b74ee1b5961a82c4d891869e",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "19551615173929728ab0440d6664f79e364d59ed3646c9337a2c21dd0dfae8f2",
+    "evidence": "Imagem substituída e WebP final inspecionado; descrições PT/EN alinhadas à variante consultada. Sem certificação linguística; webcam em prática visual.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": [
+      "https://dicionario.ines.gov.br/public/media/palavras/videos/pinguimSm_Prog001.mp4"
+    ]
+  },
+  "AYRTON_SENNA": {
+    "fingerprint": "b5f95bfa5d3180c4046a3bc972a3c0af0fe1f6eaeb07a16b8fbada7e9f4f067b",
+    "type": "visual_and_text_review",
+    "severity": "high",
+    "status": "thematic_exception",
+    "assetSha256": "241830cc17df7cc347a5ff1965d06bd9ef0cb27a0e776d0776353467d8dfb10a",
+    "evidence": "Capacete preservado como exceção lúdica solicitada; aviso PT/EN esclarece que não integra o sinal nem confirma sinal pessoal. Avaliação da webcam limitada.",
+    "method": "Inspeção visual assistida e consulta de fontes documentadas; verificações automáticas apenas de integridade e consistência editorial.",
+    "referenceUrls": []
   }
 }

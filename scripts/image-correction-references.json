@@ -1,0 +1,424 @@
+{
+  "method": "Public INES dictionary videos and handshape images; UFC illustrated dictionary; official IFRS, UFV and FarmaLibras/CFF/UNIVASF videos. Visual inspection supports a selected variant, without linguistic certification.",
+  "entries": {
+    "APIMENTADO": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/apimentadoSm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "DOENTE": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/doente1Sm_Prog001.mp4",
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/doente2Sm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "FACEBOOK": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://sistemas.cead.ufv.br/capes/dicionario/wp-content/uploads/2017/10/01133-facebook.mp4",
+        "https://sistemas.cead.ufv.br/capes/dicionario/?cadastros=facebook"
+      ],
+      "linguisticCertification": false
+    },
+    "FIGADO": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/figadoSm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "MARANHAO": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/maranhaoSm_Prog001.mp4",
+        "https://clubedelibras.ufc.br/wp-content/uploads/2023/03/dic-maos-libras.pdf#page=333"
+      ],
+      "linguisticCertification": false
+    },
+    "RAINHA": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://clubedelibras.ufc.br/wp-content/uploads/2023/03/dic-maos-libras.pdf#page=262"
+      ],
+      "linguisticCertification": false
+    },
+    "TORNOZELO": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/tornozeloSm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "ANIVERSARIO": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/aniversario1Sm_Prog001.mp4",
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/aniversario2Sm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "BOMBEIRO": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/bombeiroSm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "CARTAO": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/cartaoSm_Prog001.mp4",
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/cartao-de-creditoSm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "CHURRASCO": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/churrascoSm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "COZINHEIRO": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/cozinharSm_Prog001.mp4",
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/cozinheiraSm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "ECOMMERCE": {
+      "status": "pending_reference",
+      "action": "pending",
+      "referenceUrls": [],
+      "linguisticCertification": false
+    },
+    "FOTO": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/fotoSm_Prog001.mp4",
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/fotografar1Sm_Prog001.mp4",
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/fotografar2Sm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "LAVANDERIA": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/lavar6Sm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "MECANICO": {
+      "status": "pending_reference",
+      "action": "pending",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/mecânicoSm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "MOTORISTA": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/motoristaSm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "SILVIO_SANTOS": {
+      "status": "pending_reference",
+      "action": "pending",
+      "referenceUrls": [],
+      "linguisticCertification": false
+    },
+    "VIDEOGAME": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/videogameSm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "INDIGENA": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/indioSm_Prog001.mp4",
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/indio1Sm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "FESTA": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/festaSm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "CALCANHAR": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/calcanharSm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "COLUNA": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "text_only",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/colunaSm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "EXPLICAR": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/explicarSm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "FAMILIA": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/familiaSm_Prog001.mp4",
+        "https://clubedelibras.ufc.br/wp-content/uploads/2023/03/dic-maos-libras.pdf#page=308"
+      ],
+      "linguisticCertification": false
+    },
+    "FARMACEUTICO": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://www.youtube.com/watch?v=ZEmfzJTNLC0",
+        "https://www.farmalibras.com.br/vocabulario"
+      ],
+      "linguisticCertification": false
+    },
+    "FELIZ": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/feliz2Sm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "FENEIS": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://www.youtube.com/watch?v=HtdHwITqsqE",
+        "https://seer.ines.gov.br/index.php/revista-espaco/issue/download/162/148#page=19"
+      ],
+      "linguisticCertification": false,
+      "imageStage": "Preparatory approach only; hands separated. See primary video for linkage."
+    },
+    "FERIADO": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/feriadoSm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "FEVEREIRO": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/fevereiroSm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "FILOSOFIA": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/filosofiaSm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "FISIOTERAPIA": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/fisioterapeutaSm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "FLORIANOPOLIS": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/florianopolisSm_Prog001.mp4",
+        "https://clubedelibras.ufc.br/wp-content/uploads/2023/03/dic-maos-libras.pdf#page=179"
+      ],
+      "linguisticCertification": false
+    },
+    "FONOAUDIOLOGO": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/fonoaudiologoSm_Prog001.mp4",
+        "https://clubedelibras.ufc.br/wp-content/uploads/2023/03/dic-maos-libras.pdf#page=268"
+      ],
+      "linguisticCertification": false
+    },
+    "FORTALEZA": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/fortalezaSm_Prog001.mp4",
+        "https://clubedelibras.ufc.br/wp-content/uploads/2023/03/dic-maos-libras.pdf#page=178"
+      ],
+      "linguisticCertification": false
+    },
+    "FORTALEZA_FC": {
+      "status": "pending_reference",
+      "action": "pending",
+      "referenceUrls": [],
+      "linguisticCertification": false
+    },
+    "FRANCA": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/francaSm_Prog001.mp4",
+        "https://clubedelibras.ufc.br/wp-content/uploads/2023/03/dic-maos-libras.pdf#page=308"
+      ],
+      "linguisticCertification": false
+    },
+    "FRANCES": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/francesSm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "IMPORTANTE": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://clubedelibras.ufc.br/wp-content/uploads/2023/03/dic-maos-libras.pdf#page=224"
+      ],
+      "linguisticCertification": false
+    },
+    "JUSTICA": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "text_only",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/justicaSm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "PERFEITO": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/perfeitoSm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "XICARA": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "text_only",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/xicaraSm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "POLITICA": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/politicaSm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "PREFEITO": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/prefeitoSm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "CHA": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/cha1Sm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "URGENTE": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/urgenteSm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "ESCOLA": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/escolaSm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "SAO_PAULO": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/sao-pauloSm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "SUCO": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/sucoSm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    },
+    "PINGUIM": {
+      "status": "documented_variant_pending_linguistic_review",
+      "action": "regenerate",
+      "referenceUrls": [
+        "https://dicionario.ines.gov.br/public/media/palavras/videos/pinguimSm_Prog001.mp4"
+      ],
+      "linguisticCertification": false
+    }
+  },
+  "thematicException": {
+    "id": "AYRTON_SENNA",
+    "assessmentLimited": true,
+    "linguisticCertification": false,
+    "helmetPartOfSign": false,
+    "notePt": "Exceção temática: o capacete é um recurso lúdico da ilustração, não faz parte do sinal e não valida o sinal pessoal de Ayrton Senna.",
+    "noteEn": "Thematic exception: the helmet is a playful illustration device, is not part of the sign, and does not validate Ayrton Senna’s personal sign."
+  }
+}

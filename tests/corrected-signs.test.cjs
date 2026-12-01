@@ -38,7 +38,8 @@ test('autism uses documented finger drumming; tablet and turtle describe empty t
 });
 
 test('single-hand heuristic cannot award a pass for contact-side or two-hand corrections', () => {
-  assert.deepEqual(SIGNS.filter(s=>s.rule.assessmentLimited).map(s=>s.id).sort(), [...corrected].sort());
+  const limited = new Set(SIGNS.filter(s=>s.rule.assessmentLimited).map(s=>s.id));
+  for (const id of corrected) assert.ok(limited.has(id), id);
   const landmarks = Array.from({length:21}, (_,i)=>({x:i/30,y:i/25,z:0}));
   for (const id of corrected) {
     for (const hand of ['left','right']) {

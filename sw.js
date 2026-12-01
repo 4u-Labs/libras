@@ -2,7 +2,7 @@
  * Copyright (C) 2026 Fabiano Braga // 4u-Labs (4u.ia.br)
  * Licensed under GNU AGPL-3.0
  */
-const CACHE_NAME = 'librasfacil-4ulabs-v38';
+const CACHE_NAME = 'librasfacil-4ulabs-v39';
 const OFFLINE_ASSETS = [
   './',
   './index.php',

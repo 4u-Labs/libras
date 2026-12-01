@@ -21,7 +21,7 @@ $v = max(
   <meta property="og:site_name" content="4u-Labs" />
   <meta property="og:url" content="https://4u.ia.br/app/libras/landing.php" />
   <meta property="og:title" content="Libras Fácil — Aprenda Libras com a Bia (Estilo Pixar) e IA 100% Local" />
-  <meta property="og:description" content="1.713 sinais em 58 trilhas ilustrados com o carisma Pixar 3D da Bia, IA local na webcam (MediaPipe) sem gravar vídeo, Soletrador PNG, Cartilha A4 e PWA offline de 58,4 MB." />
+  <meta property="og:description" content="1.713 sinais em 58 trilhas ilustrados com o carisma Pixar 3D da Bia, IA local na webcam (MediaPipe) sem gravar vídeo, Soletrador PNG, Cartilha A4 e PWA offline de 61,1 MB." />
   <meta property="og:image" content="https://4u.ia.br/loja/uploads/libras-banner.webp" />
   <style>
     :root {
@@ -257,7 +257,7 @@ $v = max(
         <div class="trust-strip">
           <span class="trust-pill" data-i18n="t1">🔒 Zero envio de vídeo</span>
           <span class="trust-pill" data-i18n="t2">💸 100% Gratuito &amp; Sem Ads</span>
-          <span class="trust-pill" data-i18n="t3">📱 PWA Offline (58,4 MB)</span>
+          <span class="trust-pill" data-i18n="t3">📱 PWA Offline (61,1 MB)</span>
           <span class="trust-pill" data-i18n="t4">✋ Destro &amp; Canhoto</span>
         </div>
       </div>
@@ -384,7 +384,7 @@ $v = max(
             </tr>
             <tr>
               <td data-i18n="r6_k">Offline &amp; Leveza</td>
-              <td class="hi" data-i18n="r6_a">✅ PWA instalável (~58,4 MB totais)</td>
+              <td class="hi" data-i18n="r6_a">✅ PWA instalável (~61,1 MB totais)</td>
               <td data-i18n="r6_b">❌ Apps pesados (80–300 MB) dependentes de internet</td>
             </tr>
           </tbody>
@@ -491,7 +491,7 @@ $v = max(
           cta_main: '🚀 Começar Agora — É Grátis',
           cta_ai: '🤖 Como funciona a IA',
           cta_cmp: '⚡ Ver Comparativo',
-          t1: '🔒 Zero envio de vídeo', t2: '💸 100% Gratuito & Sem Ads', t3: '📱 PWA Offline (58,4 MB)', t4: '✋ Destro & Canhoto',
+          t1: '🔒 Zero envio de vídeo', t2: '💸 100% Gratuito & Sem Ads', t3: '📱 PWA Offline (61,1 MB)', t4: '✋ Destro & Canhoto',
           s_oi: 'Oi / Olá', s_casa: 'Casa', s_amor: 'Amor / Amar', s_obg: 'Obrigado(a)', s_ajuda: 'Ajuda / Ajudar', s_entendi: 'Entendi!',
           bia_badge: '✨ Bia • Instrutora Oficial do Libras Fácil',
           bia_m1: 'Gratidão', bia_m2: 'Empatia', bia_m3: 'Clareza',
@@ -527,7 +527,7 @@ $v = max(
           r3_k: 'Correção por Câmera', r3_a: '✅ MediaPipe IA 100% local (esqueleto dedo a dedo)', r3_b: '❌ Só vídeo passivo ou envio de câmera para nuvem',
           r4_k: 'Destro & Canhoto', r4_a: '✅ Espelhamento instantâneo (visual + webcam)', r4_b: '❌ Quase sempre fixo apenas para destros',
           r5_k: 'Ferramentas Extras', r5_a: '✅ Soletrador PNG, Voz, Kit WhatsApp, Memória e A4', r5_b: '❌ Apenas dicionário ou lições lineares',
-          r6_k: 'Offline & Leveza', r6_a: '✅ PWA instalável (~58,4 MB totais)', r6_b: '❌ Apps pesados (80–300 MB) dependentes de internet',
+          r6_k: 'Offline & Leveza', r6_a: '✅ PWA instalável (~61,1 MB totais)', r6_b: '❌ Apps pesados (80–300 MB) dependentes de internet',
           feat_title: 'Tudo em um único lugar, pronto para usar',
           feat_sub: 'Projetado para ser simples para iniciantes e poderoso para famílias e escolas.',
           f1_t: '📷 Estúdio + Webcam IA Local', f1_d: 'Veja os 5 parâmetros da Libras e treine com feedback dedo a dedo em tempo real ou no modo Sem Câmera.',
@@ -559,7 +559,7 @@ $v = max(
           cta_main: '🚀 Start Learning Free',
           cta_ai: '🤖 How the AI Works',
           cta_cmp: '⚡ See Comparison',
-          t1: '🔒 Zero video uploads', t2: '💸 100% Free & Ad-Free', t3: '📱 Offline PWA (58.4 MB)', t4: '✋ Right & Left-Handed',
+          t1: '🔒 Zero video uploads', t2: '💸 100% Free & Ad-Free', t3: '📱 Offline PWA (61.1 MB)', t4: '✋ Right & Left-Handed',
           s_oi: 'Hi / Hello', s_casa: 'Home', s_amor: 'Love', s_obg: 'Thank you', s_ajuda: 'Help', s_entendi: 'Got it!',
           bia_badge: '✨ Bia • Official Libras Fácil Instructor',
           bia_m1: 'Gratitude', bia_m2: 'Empathy', bia_m3: 'Clarity',
@@ -595,7 +595,7 @@ $v = max(
           r3_k: 'Camera Coaching', r3_a: '✅ 100% local MediaPipe AI (finger-by-finger)', r3_b: '❌ Passive video only or cloud uploads',
           r4_k: 'Right / Left-Handed', r4_a: '✅ Instant mirroring (visuals + webcam AI)', r4_b: '❌ Usually fixed right-handed only',
           r5_k: 'Extra Tools', r5_a: '✅ Name Speller PNG, Voice, Kits, Memory & A4', r5_b: '❌ Basic dictionary or linear lessons only',
-          r6_k: 'Offline & Size', r6_a: '✅ Installable PWA (~58.4 MB total)', r6_b: '❌ Heavy 80–300 MB apps needing constant data',
+          r6_k: 'Offline & Size', r6_a: '✅ Installable PWA (~61.1 MB total)', r6_b: '❌ Heavy 80–300 MB apps needing constant data',
           feat_title: 'Everything in one clean, fast web app',
           feat_sub: 'Built to be effortless for beginners and powerful for families and schools.',
           f1_t: '📷 Studio + Local Webcam AI', f1_d: 'Study all 5 Libras parameters and practice with real-time finger coaching or No-Camera visual quizzes.',

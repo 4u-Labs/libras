@@ -165,7 +165,7 @@
   },
   "FAMILIA": {
     "file": "FAMILIA.webp",
-    "bytes": 42472
+    "bytes": 93622
   },
   "MAE": {
     "file": "MAE.webp",
@@ -193,7 +193,7 @@
   },
   "FELIZ": {
     "file": "FELIZ.webp",
-    "bytes": 39742
+    "bytes": 96278
   },
   "CANSADO": {
     "file": "CANSADO.webp",
@@ -269,7 +269,7 @@
   },
   "URGENTE": {
     "file": "URGENTE.webp",
-    "bytes": 45028
+    "bytes": 84866
   },
   "HOSPITAL": {
     "file": "HOSPITAL.webp",
@@ -349,7 +349,7 @@
   },
   "ESCOLA": {
     "file": "ESCOLA.webp",
-    "bytes": 45694
+    "bytes": 93940
   },
   "PROFESSOR": {
     "file": "PROFESSOR.webp",
@@ -393,7 +393,7 @@
   },
   "SUCO": {
     "file": "SUCO.webp",
-    "bytes": 45480
+    "bytes": 87438
   },
   "BRASIL": {
     "file": "BRASIL.webp",
@@ -417,11 +417,11 @@
   },
   "FRANCA": {
     "file": "FRANCA.webp",
-    "bytes": 31906
+    "bytes": 90032
   },
   "SAO_PAULO": {
     "file": "SAO_PAULO.webp",
-    "bytes": 44680
+    "bytes": 88498
   },
   "RIO_DE_JANEIRO": {
     "file": "RIO_DE_JANEIRO.webp",
@@ -453,7 +453,7 @@
   },
   "SILVIO_SANTOS": {
     "file": "SILVIO_SANTOS.webp",
-    "bytes": 33878
+    "bytes": 85720
   },
   "XUXA": {
     "file": "XUXA.webp",
@@ -729,7 +729,7 @@
   },
   "FRANCES": {
     "file": "FRANCES.webp",
-    "bytes": 34130
+    "bytes": 90032
   },
   "COPA_DO_MUNDO": {
     "file": "COPA_DO_MUNDO.webp",
@@ -901,7 +901,7 @@
   },
   "DOENTE": {
     "file": "DOENTE.webp",
-    "bytes": 34508
+    "bytes": 94398
   },
   "SAUDAVEL": {
     "file": "SAUDAVEL.webp",
@@ -1021,11 +1021,11 @@
   },
   "ECOMMERCE": {
     "file": "ECOMMERCE.webp",
-    "bytes": 35174
+    "bytes": 94706
   },
   "LAVANDERIA": {
     "file": "LAVANDERIA.webp",
-    "bytes": 35238
+    "bytes": 92382
   },
   "TABACARIA": {
     "file": "TABACARIA.webp",
@@ -1033,15 +1033,15 @@
   },
   "CHURRASCO": {
     "file": "CHURRASCO.webp",
-    "bytes": 36674
+    "bytes": 86008
   },
   "FESTA": {
     "file": "FESTA.webp",
-    "bytes": 38358
+    "bytes": 112438
   },
   "ANIVERSARIO": {
     "file": "ANIVERSARIO.webp",
-    "bytes": 37256
+    "bytes": 97934
   },
   "SURDO": {
     "file": "SURDO.webp",
@@ -1149,7 +1149,7 @@
   },
   "VIDEOGAME": {
     "file": "VIDEOGAME.webp",
-    "bytes": 42172
+    "bytes": 94000
   },
   "CINEMA": {
     "file": "CINEMA.webp",
@@ -1165,7 +1165,7 @@
   },
   "FOTO": {
     "file": "FOTO.webp",
-    "bytes": 39710
+    "bytes": 91838
   },
   "VIDEO": {
     "file": "VIDEO.webp",
@@ -1209,7 +1209,7 @@
   },
   "CARTAO": {
     "file": "CARTAO.webp",
-    "bytes": 39018
+    "bytes": 85944
   },
   "EMPREGO": {
     "file": "EMPREGO.webp",
@@ -1293,19 +1293,19 @@
   },
   "BOMBEIRO": {
     "file": "BOMBEIRO.webp",
-    "bytes": 41722
+    "bytes": 90864
   },
   "MOTORISTA": {
     "file": "MOTORISTA.webp",
-    "bytes": 41608
+    "bytes": 90032
   },
   "COZINHEIRO": {
     "file": "COZINHEIRO.webp",
-    "bytes": 41950
+    "bytes": 94616
   },
   "MECANICO": {
     "file": "MECANICO.webp",
-    "bytes": 40048
+    "bytes": 96928
   },
   "PSICOLOGO": {
     "file": "PSICOLOGO.webp",
@@ -1857,7 +1857,7 @@
   },
   "IMPORTANTE": {
     "file": "IMPORTANTE.webp",
-    "bytes": 38666
+    "bytes": 88420
   },
   "JANEIRO": {
     "file": "JANEIRO.webp",
@@ -1865,7 +1865,7 @@
   },
   "FEVEREIRO": {
     "file": "FEVEREIRO.webp",
-    "bytes": 33630
+    "bytes": 85826
   },
   "MARCO": {
     "file": "MARCO.webp",
@@ -2297,7 +2297,7 @@
   },
   "FERIADO": {
     "file": "FERIADO.webp",
-    "bytes": 29378
+    "bytes": 96280
   },
   "FERIAS": {
     "file": "FERIAS.webp",
@@ -2421,7 +2421,7 @@
   },
   "EXPLICAR": {
     "file": "EXPLICAR.webp",
-    "bytes": 32500
+    "bytes": 99816
   },
   "PAGAR": {
     "file": "PAGAR.webp",
@@ -2973,7 +2973,7 @@
   },
   "FORTALEZA": {
     "file": "FORTALEZA.webp",
-    "bytes": 29558
+    "bytes": 84938
   },
   "CURITIBA": {
     "file": "CURITIBA.webp",
@@ -2985,7 +2985,7 @@
   },
   "FLORIANOPOLIS": {
     "file": "FLORIANOPOLIS.webp",
-    "bytes": 29694
+    "bytes": 99888
   },
   "INCLUSAO": {
     "file": "INCLUSAO.webp",
@@ -3633,7 +3633,7 @@
   },
   "APIMENTADO": {
     "file": "APIMENTADO.webp",
-    "bytes": 29762
+    "bytes": 85442
   },
   "GORDO": {
     "file": "GORDO.webp",
@@ -3669,7 +3669,7 @@
   },
   "PERFEITO": {
     "file": "PERFEITO.webp",
-    "bytes": 33436
+    "bytes": 86400
   },
   "SIMPATICO": {
     "file": "SIMPATICO.webp",
@@ -3905,11 +3905,11 @@
   },
   "TORNOZELO": {
     "file": "TORNOZELO.webp",
-    "bytes": 31804
+    "bytes": 95310
   },
   "CALCANHAR": {
     "file": "CALCANHAR.webp",
-    "bytes": 32108
+    "bytes": 88938
   },
   "OSSO": {
     "file": "OSSO.webp",
@@ -3937,7 +3937,7 @@
   },
   "FIGADO": {
     "file": "FIGADO.webp",
-    "bytes": 28550
+    "bytes": 78824
   },
   "RIM": {
     "file": "RIM.webp",
@@ -4217,7 +4217,7 @@
   },
   "CHA": {
     "file": "CHA.webp",
-    "bytes": 30386
+    "bytes": 78674
   },
   "CERVEJA": {
     "file": "CERVEJA.webp",
@@ -5053,11 +5053,11 @@
   },
   "FISIOTERAPIA": {
     "file": "FISIOTERAPIA.webp",
-    "bytes": 33072
+    "bytes": 100198
   },
   "FONOAUDIOLOGO": {
     "file": "FONOAUDIOLOGO.webp",
-    "bytes": 29050
+    "bytes": 108762
   },
   "NUTRICIONISTA": {
     "file": "NUTRICIONISTA.webp",
@@ -5197,7 +5197,7 @@
   },
   "FENEIS": {
     "file": "FENEIS.webp",
-    "bytes": 34286
+    "bytes": 102292
   },
   "DIA_LIBRAS": {
     "file": "DIA_LIBRAS.webp",
@@ -5257,7 +5257,7 @@
   },
   "FILOSOFIA": {
     "file": "FILOSOFIA.webp",
-    "bytes": 28198
+    "bytes": 80502
   },
   "SOCIOLOGIA": {
     "file": "SOCIOLOGIA.webp",
@@ -5349,7 +5349,7 @@
   },
   "FARMACEUTICO": {
     "file": "FARMACEUTICO.webp",
-    "bytes": 33454
+    "bytes": 108406
   },
   "CONTADOR": {
     "file": "CONTADOR.webp",
@@ -5541,7 +5541,7 @@
   },
   "FACEBOOK": {
     "file": "FACEBOOK.webp",
-    "bytes": 29560
+    "bytes": 103268
   },
   "LINKEDIN": {
     "file": "LINKEDIN.webp",
@@ -5605,7 +5605,7 @@
   },
   "POLITICA": {
     "file": "POLITICA.webp",
-    "bytes": 30598
+    "bytes": 88368
   },
   "PRESIDENTE": {
     "file": "PRESIDENTE.webp",
@@ -5617,7 +5617,7 @@
   },
   "PREFEITO": {
     "file": "PREFEITO.webp",
-    "bytes": 26850
+    "bytes": 84582
   },
   "DEPUTADO": {
     "file": "DEPUTADO.webp",
@@ -5693,7 +5693,7 @@
   },
   "RAINHA": {
     "file": "RAINHA.webp",
-    "bytes": 29566
+    "bytes": 78052
   },
   "INDEPENDENCIA": {
     "file": "INDEPENDENCIA.webp",
@@ -5709,7 +5709,7 @@
   },
   "INDIGENA": {
     "file": "INDIGENA.webp",
-    "bytes": 29592
+    "bytes": 99882
   },
   "MUSEU": {
     "file": "MUSEU.webp",
@@ -5877,7 +5877,7 @@
   },
   "MARANHAO": {
     "file": "MARANHAO.webp",
-    "bytes": 30244
+    "bytes": 81950
   },
   "PARAIBA": {
     "file": "PARAIBA.webp",
@@ -6109,7 +6109,7 @@
   },
   "PINGUIM": {
     "file": "PINGUIM.webp",
-    "bytes": 31438
+    "bytes": 64806
   },
   "FOCA": {
     "file": "FOCA.webp",

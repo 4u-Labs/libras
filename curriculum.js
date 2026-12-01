@@ -842,9 +842,31 @@
       regPt: 'Em algumas regiões usa-se a mão em S no peito.', regEn: 'Some regions use an S-hand circling the chest.'
     }),
     s('FAMILIA', 'familia', 'Família', 'Family', '👨‍👩‍👧', {
-      f: ['bent', 'bent', 'ext', 'ext', 'ext'], pinch: true, motion: 'circle', face: 'happy',
-      hsPt: 'Mão em F desenhando um círculo unindo o grupo', hsEn: 'F handshape tracing a circle together',
-      movPt: 'Movimento circular à frente', movEn: 'Circular motion in front'
+      "f": [
+        "bent",
+        "bent",
+        "ext",
+        "ext",
+        "ext"
+      ],
+      "pinch": true,
+      "motion": "arc",
+      "face": "neutral",
+      "hsPt": "Duas mãos com indicador flexionado e polegar em contato lateral; médio, anular e mínimo estendidos",
+      "hsEn": "Both hands with bent index and thumb in lateral contact; middle, ring and pinky extended",
+      "movPt": "Fazer semicírculos simétricos e unir os lados das mãos",
+      "movEn": "Make symmetric semicircles and bring the sides of the hands together",
+      "locPt": "À frente do peito",
+      "locEn": "In front of the chest",
+      "oriPt": "Palmas voltadas uma para a outra",
+      "oriEn": "Palms facing each other",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Variante ilustrada conforme INES e UFC, p.308; o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows INES and UFC, p.308; the text describes the sequence and the image shows a key frame.",
+      "loc": "chest",
+      "palm": "side",
+      "assessmentLimited": true
     }),
     s('MAE', 'familia', 'Mãe', 'Mother', '👩', {
       f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'cheek', motion: 'tap', face: 'happy',
@@ -878,9 +900,31 @@
       locPt: 'Boca / Queixo', locEn: 'Mouth / Chin'
     }),
     s('FELIZ', 'familia', 'Feliz', 'Happy', '😄', {
-      f: ['bent', 'bent', 'ext', 'ext', 'ext'], pinch: true, loc: 'chest', motion: 'nod', face: 'happy',
-      hsPt: 'Mão em F subindo próximo ao peito com sorriso', hsEn: 'F handshape rising near chest with smile',
-      locPt: 'Peito', locEn: 'Chest'
+      "f": [
+        "bent",
+        "bent",
+        "ext",
+        "ext",
+        "ext"
+      ],
+      "pinch": true,
+      "loc": "face",
+      "motion": "oscillate",
+      "face": "happy",
+      "hsPt": "Duas mãos com polegar em contato lateral com indicador flexionado e três dedos estendidos",
+      "hsEn": "Both hands with thumb in lateral contact with bent index and three fingers extended",
+      "locPt": "À frente da parte superior do tronco e das laterais do rosto",
+      "locEn": "Before the upper torso and sides of the face",
+      "movPt": "Mover as duas mãos em trajetos curtos junto à parte superior do tronco/rosto",
+      "movEn": "Move both hands in short paths near the upper torso/face",
+      "oriPt": "Palmas orientadas para a frente, variando com o movimento",
+      "oriEn": "Palms oriented forward, changing with the movement",
+      "expPt": "Sorriso leve durante o movimento",
+      "expEn": "Light smile during the movement",
+      "regPt": "Variante ilustrada conforme INES, FELIZ2; o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows INES, FELIZ2; the text describes the sequence and the image shows a key frame.",
+      "palm": "front",
+      "assessmentLimited": true
     }),
     s('CANSADO', 'familia', 'Cansado(a)', 'Tired', '😮‍💨', {
       f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'forward',
@@ -967,8 +1011,31 @@
       hsPt: 'Dedos em pinça levando à boca', hsEn: 'Pinched fingers moving toward mouth'
     }),
     s('URGENTE', 'saude', 'Urgente', 'Urgent', '🚨', {
-      f: ['ext', 'ext', 'ext', 'ext', 'ext'], spread: true, motion: 'shake', face: 'question',
-      hsPt: 'Mãos abertas balançando rápido', hsEn: 'Open hands shaking quickly'
+      "f": [
+        "bent",
+        "bent",
+        "bent",
+        "bent",
+        "bent"
+      ],
+      "spread": true,
+      "motion": "close",
+      "face": "neutral",
+      "hsPt": "Mão curva com dedos flexionados e polegar oposto, como C aberto",
+      "hsEn": "Curved hand with bent fingers and opposing thumb, like an open C",
+      "locPt": "Ao lado da boca e da bochecha",
+      "locEn": "Beside the mouth and cheek",
+      "movPt": "Fechar a mão curva em movimento curto próximo ao rosto",
+      "movEn": "Close the curved hand in a short movement near the face",
+      "oriPt": "Palma para o corpo",
+      "oriEn": "Palm toward the body",
+      "expPt": "Olhos atentos e expressão de urgência, como na referência",
+      "expEn": "Alert eyes and urgent expression, as in the reference",
+      "regPt": "Variante ilustrada conforme INES; o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows INES; the text describes the sequence and the image shows a key frame.",
+      "loc": "cheek",
+      "palm": "in",
+      "assessmentLimited": true
     }),
     s('HOSPITAL', 'saude', 'Hospital', 'Hospital', '🏥', {
       f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'zig_z',
@@ -1071,9 +1138,30 @@
 
     // --- TRILHA 8: ESCOLA & ESTUDOS (6) ---
     s('ESCOLA', 'escola', 'Escola', 'School', '🏫', {
-      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'tap',
-      hsPt: 'Sinal de CASA seguido de palmas alternadas de ESTUDAR', hsEn: 'HOME roof sign followed by STUDY palm taps',
-      locPt: 'Espaço neutro (duas mãos)', locEn: 'Neutral space (two hands)'
+      "f": [
+        "bent",
+        "ext",
+        "ext",
+        "ext",
+        "ext"
+      ],
+      "motion": "tap",
+      "hsPt": "Duas mãos abertas; no quadro-chave, ativa aberta sobre palma passiva",
+      "hsEn": "Both hands open; in the key frame, open active hand above passive palm",
+      "locPt": "À frente do peito",
+      "locEn": "In front of the chest",
+      "movPt": "Fazer CASA unindo mãos como telhado; depois ESTUDAR tocando a palma passiva com a ativa. A imagem mostra somente ESTUDAR",
+      "movEn": "Sign HOUSE by joining the hands as a roof; then STUDY by tapping the passive palm with the active hand. The image shows only STUDY",
+      "oriPt": "Na etapa ESTUDAR, palma passiva para cima e ativa voltada para ela",
+      "oriEn": "In the STUDY stage, passive palm upward and active palm toward it",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Variante ilustrada conforme INES; o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows INES; the text describes the sequence and the image shows a key frame.",
+      "loc": "chest",
+      "palm": "up",
+      "face": "neutral",
+      "assessmentLimited": true
     }),
     s('PROFESSOR', 'escola', 'Professor(a)', 'Teacher', '👩‍🏫', {
       f: ['ext', 'ext', 'bent', 'curled', 'curled'], loc: 'forehead', motion: 'forward', face: 'happy',
@@ -1128,9 +1216,30 @@
       locPt: 'Boca', locEn: 'Mouth'
     }),
     s('SUCO', 'alimentos', 'Suco', 'Juice', '🧃', {
-      f: ['ext', 'curled', 'curled', 'curled', 'curled'], motion: 'arc',
-      hsPt: 'Mão em S girando (espremer) seguido de gesto de beber', hsEn: 'S-hand twisting then tipping toward mouth',
-      movPt: 'Giro + arco à boca', movEn: 'Twist + arc to mouth'
+      "f": [
+        "any",
+        "any",
+        "any",
+        "any",
+        "any"
+      ],
+      "motion": "close",
+      "hsPt": "Mão que passa de configuração curva a dedos reunidos, sem formar um copo",
+      "hsEn": "Hand changing from a curved shape to fingers brought together, without forming a cup",
+      "movPt": "Abrir e reunir os dedos em movimento curto próximo ao ombro",
+      "movEn": "Open and bring the fingers together in a short movement near the shoulder",
+      "locPt": "Ao lado do ombro, em espaço neutro",
+      "locEn": "Beside the shoulder, in neutral space",
+      "oriPt": "Palma oblíqua para a frente",
+      "oriEn": "Palm oblique and forward",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Variante ilustrada conforme INES; o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows INES; the text describes the sequence and the image shows a key frame.",
+      "loc": "neutral",
+      "palm": "front",
+      "face": "neutral",
+      "assessmentLimited": true
     }),
 
     // --- TRILHA 10: PAÍSES (6) ---
@@ -1160,16 +1269,59 @@
       locPt: 'Canto do olho', locEn: 'Corner of eye'
     }),
     s('FRANCA', 'paises', 'França', 'France', '🇫🇷', {
-      f: ['ext', 'bent', 'ext', 'ext', 'ext'], motion: 'circle', pinch: true,
-      hsPt: 'Mão em F girando suavemente o pulso à frente', hsEn: 'F-hand gently rotating wrist in front',
-      movPt: 'Giro suave de pulso', movEn: 'Gentle wrist turn'
+      "f": [
+        "bent",
+        "bent",
+        "ext",
+        "ext",
+        "ext"
+      ],
+      "motion": "twist",
+      "pinch": true,
+      "hsPt": "Indicador flexionado com polegar em contato lateral; três dedos estendidos",
+      "hsEn": "Bent index with thumb in lateral contact; three fingers extended",
+      "movPt": "Girar suavemente o punho em trajeto curto",
+      "movEn": "Gently rotate the wrist in a short path",
+      "locPt": "À frente e ao lado do tronco",
+      "locEn": "In front of and beside the torso",
+      "oriPt": "Palma para a frente, variando com o giro",
+      "oriEn": "Palm forward, changing with rotation",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Variante de França conforme INES e UFC.",
+      "regEn": "France variant follows INES and UFC.",
+      "loc": "neutral",
+      "palm": "front",
+      "face": "neutral",
+      "assessmentLimited": true
     }),
 
     // --- TRILHA 11: ESTADOS DO BRASIL (6) ---
     s('SAO_PAULO', 'estados', 'São Paulo', 'São Paulo', '🏙️', {
-      f: ['ext', 'ext', 'bent', 'curled', 'curled'], loc: 'forehead', motion: 'tap', face: 'happy',
-      hsPt: 'Mão em P tocando suavemente na têmpora e no peito', hsEn: 'P-hand tapping gently at temple and chest',
-      locPt: 'Têmpora / Peito', locEn: 'Temple / Chest'
+      "f": [
+        "any",
+        "any",
+        "any",
+        "any",
+        "any"
+      ],
+      "loc": "forehead",
+      "motion": "tap",
+      "face": "neutral",
+      "hsPt": "Indicador e médio organizados junto ao polegar destacado, conforme CM11 da fonte",
+      "hsEn": "Index and middle arranged beside the extended thumb, following source handshape CM11",
+      "locPt": "Lateral da testa e têmpora",
+      "locEn": "Side of the forehead and temple",
+      "movPt": "Fazer pequeno contato ou movimento junto à têmpora, sem descer ao peito",
+      "movEn": "Make a small contact or movement near the temple, without moving down to the chest",
+      "oriPt": "Dedos orientados para a lateral da testa",
+      "oriEn": "Fingers directed toward the side of the forehead",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Variante ilustrada conforme INES; o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows INES; the text describes the sequence and the image shows a key frame.",
+      "palm": "in",
+      "assessmentLimited": true
     }),
     s('RIO_DE_JANEIRO', 'estados', 'Rio de Janeiro', 'Rio de Janeiro', '🏖️', {
       f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'face', motion: 'down', face: 'happy',
@@ -1206,14 +1358,47 @@
       locPt: 'Cabeça / Coroa', locEn: 'Head / Crown'
     }),
     s('AYRTON_SENNA', 'famosos', 'Ayrton Senna', 'Ayrton Senna', '🏎️', {
-      f: ['ext', 'curled', 'curled', 'curled', 'curled'], motion: 'circle',
-      hsPt: "Com as duas mãos vazias, simule segurar e girar um volante.", hsEn: "With both hands empty, mime holding and turning a steering wheel.",
-      locPt: 'Espaço neutro (duas mãos)', locEn: 'Neutral space (two hands)'
+      "f": [
+        "ext",
+        "curled",
+        "curled",
+        "curled",
+        "curled"
+      ],
+      "motion": "circle",
+      "hsPt": "Com as duas mãos vazias, simule segurar e girar um volante.",
+      "hsEn": "With both hands empty, mime holding and turning a steering wheel.",
+      "locPt": "Espaço neutro (duas mãos)",
+      "locEn": "Neutral space (two hands)",
+      "assessmentLimited": true,
+      "palm": "side",
+      "oriPt": "Duas palmas voltadas uma para a outra, como ao segurar um volante vazio",
+      "oriEn": "Both palms facing each other, as if holding an empty steering wheel",
+      "regPt": "Exceção temática: o capacete é um recurso lúdico da ilustração, não faz parte do sinal e não valida o sinal pessoal de Ayrton Senna.",
+      "regEn": "Thematic exception: the helmet is a playful illustration device, is not part of the sign, and does not validate Ayrton Senna’s personal sign."
     }),
     s('SILVIO_SANTOS', 'famosos', 'Silvio Santos', 'Silvio Santos', '🎙️', {
-      f: ['ext', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'down', face: 'happy',
-      hsPt: 'Sinal característico do microfone no peito com sorriso largo', hsEn: 'Signature chest microphone gesture with big smile',
-      locPt: 'Peito', locEn: 'Chest'
+      "f": [
+        "ext",
+        "curled",
+        "curled",
+        "curled",
+        "curled"
+      ],
+      "loc": "chest",
+      "motion": "down",
+      "face": "happy",
+      "hsPt": "Ilustração em revisão: realização do sinal ainda não confirmada.",
+      "hsEn": "Illustration under review: sign production has not yet been confirmed.",
+      "locPt": "Peito",
+      "locEn": "Chest",
+      "assessmentLimited": true,
+      "regPt": "O sinal pessoal de Silvio Santos ainda não foi confirmado por referência; a ilustração está em revisão.",
+      "regEn": "Silvio Santos’s personal sign has not yet been confirmed by a reference; the illustration is under review.",
+      "movPt": "Na ilustração, o punho fechado desce à frente do peito",
+      "movEn": "In the illustration, the closed fist moves downward before the chest",
+      "oriPt": "Na ilustração, o punho ativo fica oblíquo diante do peito e a outra mão em repouso",
+      "oriEn": "In the illustration, the active fist is oblique before the chest and the other hand rests"
     }),
     s('XUXA', 'famosos', 'Xuxa', 'Xuxa', '🌟', {
       f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'forehead', motion: 'arc', face: 'happy',
@@ -1527,8 +1712,31 @@
       locPt: 'Testa', locEn: 'Forehead'
     }),
     s('FRANCES', 'idiomas', 'Francês', 'French', '🇫🇷', {
-      f: ['ext', 'bent', 'ext', 'ext', 'ext'], loc: 'chin', motion: 'circle', pinch: true,
-      hsPt: 'Mão em F girando o pulso próximo ao queixo', hsEn: 'F-hand twisting wrist near chin'
+      "f": [
+        "bent",
+        "bent",
+        "ext",
+        "ext",
+        "ext"
+      ],
+      "loc": "neutral",
+      "motion": "twist",
+      "pinch": true,
+      "hsPt": "Indicador flexionado com polegar em contato lateral; três dedos estendidos",
+      "hsEn": "Bent index with thumb in lateral contact; three fingers extended",
+      "locPt": "À frente e ao lado do tronco",
+      "locEn": "In front of and beside the torso",
+      "movPt": "Girar suavemente o punho em trajeto curto",
+      "movEn": "Gently rotate the wrist in a short path",
+      "oriPt": "Palma para a frente, variando com o giro",
+      "oriEn": "Palm forward, changing with rotation",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Variante de FRANCÊS conforme INES, cuja entrada descreve nacionalidade; o dicionário usa o mesmo vídeo de FRANÇA.",
+      "regEn": "FRENCH variant follows INES, whose entry describes nationality; the dictionary uses the same video as FRANCE.",
+      "palm": "front",
+      "face": "neutral",
+      "assessmentLimited": true
     }),
 
     // --- TRILHA 21: FUTEBOL & ESPORTES (12) ---
@@ -1726,9 +1934,30 @@
       locPt: 'Lateral do pescoço.', locEn: 'Side of the neck.'
     }),
     s('DOENTE', 'saude', 'Doente', 'Sick', '🤒', {
-      f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'down',
-      hsPt: 'Mão na testa e outra no peito com expressão abatida', hsEn: 'One hand on the forehead and the other on the chest, with a downcast expression',
-      locPt: 'Testa e peito.', locEn: 'Forehead and chest.'
+      "f": [
+        "bent",
+        "ext",
+        "ext",
+        "ext",
+        "ext"
+      ],
+      "loc": "chest",
+      "motion": "tap",
+      "hsPt": "Mão ativa aberta sobre o dorso da outra mão, relaxada e pendente",
+      "hsEn": "Open active hand over the back of the other relaxed, drooping hand",
+      "locPt": "À frente do peito",
+      "locEn": "In front of the chest",
+      "movPt": "Tocar o dorso da mão passiva e manter postura recolhida",
+      "movEn": "Touch the back of the passive hand and hold a slightly drawn-in posture",
+      "oriPt": "Mão ativa com palma para baixo; passiva relaxada",
+      "oriEn": "Active palm downward; passive hand relaxed",
+      "expPt": "Expressão abatida e cabeça levemente inclinada",
+      "expEn": "Downcast expression and slightly tilted head",
+      "regPt": "Variante ilustrada conforme INES; o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows INES; the text describes the sequence and the image shows a key frame.",
+      "palm": "down",
+      "face": "sad",
+      "assessmentLimited": true
     }),
     s('SAUDAVEL', 'saude', 'Saudável', 'Healthy', '💪', {
       f: ['ext', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'tap', face: 'happy',
@@ -1855,14 +2084,52 @@
       hsPt: "Com a mão vazia em S, simule segurar a alça de uma sacola.", hsEn: "With an empty S-shaped hand, mime holding a shopping bag handle."
     }),
     s('ECOMMERCE', 'midia_compras', 'E-commerce / Loja Online', 'E-commerce / Online Shop', '🛒', {
-      f: ['ext', 'ext', 'curled', 'curled', 'curled'], motion: 'tap', face: 'happy',
-      hsPt: 'Mão esquerda como tela de celular e direita clicando na compra', hsEn: 'Left hand as phone screen and right finger tapping cart'
+      "f": [
+        "ext",
+        "ext",
+        "curled",
+        "curled",
+        "curled"
+      ],
+      "motion": "tap",
+      "face": "happy",
+      "hsPt": "Ilustração em revisão: realização do sinal ainda não confirmada.",
+      "hsEn": "Illustration under review: sign production has not yet been confirmed.",
+      "assessmentLimited": true,
+      "regPt": "O gesto ilustrado para e-commerce ainda não tem referência linguística confirmada.",
+      "regEn": "The illustrated e-commerce gesture does not yet have a confirmed linguistic reference.",
+      "movPt": "Na ilustração, o indicador toca a palma vertical da outra mão",
+      "movEn": "In the illustration, the index touches the vertical palm of the other hand",
+      "oriPt": "Na ilustração, a palma passiva fica vertical e o indicador ativo aponta para ela",
+      "oriEn": "In the illustration, the passive palm is vertical and the active index points toward it"
     }),
 
     // --- TRILHA 27: COMÉRCIO & CELEBRAÇÕES (5) ---
     s('LAVANDERIA', 'cotidiano_festas', 'Lavanderia', 'Laundry', '🧺', {
-      f: ['ext', 'curled', 'curled', 'curled', 'curled'], motion: 'circle', face: 'happy',
-      hsPt: 'Duas mãos em punho esfregando roupa em círculo limpo', hsEn: 'Both fists scrubbing laundry in clean circle'
+      "f": [
+        "curled",
+        "curled",
+        "curled",
+        "curled",
+        "curled"
+      ],
+      "motion": "oscillate",
+      "face": "neutral",
+      "hsPt": "Duas mãos fechadas próximas uma da outra",
+      "hsEn": "Both hands closed and close together",
+      "locPt": "À frente do peito",
+      "locEn": "In front of the chest",
+      "movPt": "Esfregar as mãos fechadas em movimentos curtos alternados",
+      "movEn": "Rub the closed hands in short alternating movements",
+      "oriPt": "Palmas voltadas uma para a outra",
+      "oriEn": "Palms facing each other",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Ação LAVAR ROUPA conforme INES, usada como referência da ilustração; o substantivo LAVANDERIA não foi encontrado no índice consultado.",
+      "regEn": "WASH CLOTHES action follows INES and informs the illustration; the noun LAUNDRY was not found in the consulted index.",
+      "loc": "chest",
+      "palm": "side",
+      "assessmentLimited": true
     }),
     s('TABACARIA', 'cotidiano_festas', 'Tabacaria', 'Smoke Shop', '💨', {
       f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chin', motion: 'forward',
@@ -1870,16 +2137,83 @@
       locPt: 'Boca', locEn: 'Mouth'
     }),
     s('CHURRASCO', 'cotidiano_festas', 'Churrasco', 'Barbecue', '🍖', {
-      f: ['ext', 'curled', 'curled', 'curled', 'curled'], motion: 'circle', face: 'happy',
-      hsPt: 'Mão girando espeto imaginário sobre a brasa', hsEn: 'Hand turning imaginary skewer over grill'
+      "f": [
+        "curled",
+        "ext",
+        "curled",
+        "curled",
+        "curled"
+      ],
+      "motion": "twist",
+      "face": "neutral",
+      "hsPt": "Duas mãos com indicadores estendidos e demais dedos recolhidos",
+      "hsEn": "Both hands with index fingers extended and remaining fingers folded",
+      "locPt": "À frente do peito",
+      "locEn": "In front of the chest",
+      "movPt": "Cruzar as mãos à frente e separá-las com rotação dos punhos; o quadro mostra os indicadores cruzados",
+      "movEn": "Cross the hands in front and separate them while rotating the wrists; the frame shows the crossed index fingers",
+      "oriPt": "Palmas voltadas uma para a outra",
+      "oriEn": "Palms facing each other",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Variante ilustrada conforme INES; o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows INES; the text describes the sequence and the image shows a key frame.",
+      "loc": "chest",
+      "palm": "side",
+      "assessmentLimited": true
     }),
     s('FESTA', 'cotidiano_festas', 'Festa', 'Party', '🎉', {
-      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'circle', face: 'happy', spread: true,
-      hsPt: 'Duas mãos abertas girando alegremente no alto em comemoração', hsEn: 'Both open hands circling joyfully overhead'
+      "f": [
+        "ext",
+        "curled",
+        "curled",
+        "curled",
+        "ext"
+      ],
+      "motion": "twist",
+      "face": "happy",
+      "spread": true,
+      "hsPt": "Duas mãos em Y, com polegares e mínimos estendidos",
+      "hsEn": "Both hands in Y, thumbs and pinkies extended",
+      "locPt": "Diante dos ombros",
+      "locEn": "In front of the shoulders",
+      "movPt": "Fazer movimentos curtos com os punhos próximos aos ombros",
+      "movEn": "Make short wrist movements near the shoulders",
+      "oriPt": "Palma para o corpo",
+      "oriEn": "Palm toward the body",
+      "expPt": "Sorriso leve durante o movimento",
+      "expEn": "Light smile during the movement",
+      "regPt": "Variante ilustrada conforme INES; o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows INES; the text describes the sequence and the image shows a key frame.",
+      "loc": "chest",
+      "palm": "in",
+      "assessmentLimited": true
     }),
     s('ANIVERSARIO', 'cotidiano_festas', 'Aniversário', 'Birthday', '🎂', {
-      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'forward', face: 'happy',
-      hsPt: "Com a mão vazia, simule apoiar um bolo e soprar uma vela.", hsEn: "With an empty hand, mime supporting a cake and blowing out a candle."
+      "f": [
+        "ext",
+        "curled",
+        "curled",
+        "curled",
+        "ext"
+      ],
+      "motion": "twist",
+      "face": "happy",
+      "hsPt": "Duas mãos em Y: polegares e mínimos estendidos, demais dedos recolhidos",
+      "hsEn": "Both hands in Y: thumbs and pinkies extended, other fingers folded",
+      "locPt": "Diante dos ombros",
+      "locEn": "In front of the shoulders",
+      "movPt": "Girar os punhos em movimentos curtos, mantendo as duas mãos próximas aos ombros",
+      "movEn": "Rotate the wrists in short movements with both hands near the shoulders",
+      "oriPt": "Palma para o corpo",
+      "oriEn": "Palm toward the body",
+      "expPt": "Sorriso leve durante o movimento",
+      "expEn": "Light smile during the movement",
+      "regPt": "Variante ilustrada conforme INES, ANIVERSÁRIO1; o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows INES, ANIVERSÁRIO1; the text describes the sequence and the image shows a key frame.",
+      "loc": "chest",
+      "palm": "in",
+      "assessmentLimited": true
     }),
 
     // --- TRILHA 28: CULTURA SURDA & LIBRAS (12) ---
@@ -1996,8 +2330,30 @@
       hsPt: 'Mãos abertas balançando em ritmo animado', hsEn: 'Open hands swaying in lively rhythm'
     }),
     s('VIDEOGAME', 'jovens_digital', 'Videogame', 'Video Game', '🎮', {
-      f: ['ext', 'bent', 'curled', 'curled', 'curled'], motion: 'tap', face: 'happy',
-      hsPt: "Com as mãos vazias, simule um controle e mova os polegares como ao apertar botões.", hsEn: "With empty hands, mime holding a controller and move the thumbs as if pressing buttons."
+      "f": [
+        "curled",
+        "curled",
+        "curled",
+        "curled",
+        "curled"
+      ],
+      "motion": "flutter",
+      "face": "neutral",
+      "hsPt": "Duas mãos fechadas próximas, com polegares livres e ativos",
+      "hsEn": "Both hands closed and close together, with thumbs free and active",
+      "locPt": "À frente do peito",
+      "locEn": "In front of the chest",
+      "movPt": "Mover os polegares como ao acionar botões, sem objeto nas mãos",
+      "movEn": "Move the thumbs as if pressing buttons, with empty hands",
+      "oriPt": "Palmas voltadas para o corpo e ligeiramente para cima",
+      "oriEn": "Palms toward the body and slightly upward",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Variante ilustrada conforme INES; o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows INES; the text describes the sequence and the image shows a key frame.",
+      "loc": "chest",
+      "palm": "in",
+      "assessmentLimited": true
     }),
     s('CINEMA', 'jovens_digital', 'Cinema / Filme', 'Cinema / Movie', '🎬', {
       f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'shake', face: 'happy',
@@ -2012,8 +2368,30 @@
       hsPt: 'Mãos entrelaçadas balançando juntas com carinho', hsEn: 'Clasped hands rocking together warmly'
     }),
     s('FOTO', 'jovens_digital', 'Foto / Selfie', 'Photo / Selfie', '🤳', {
-      f: ['ext', 'bent', 'curled', 'curled', 'curled'], loc: 'face', motion: 'tap', face: 'happy',
-      hsPt: 'Mão tirando foto / selfie com sorriso', hsEn: 'Hand snapping photo / selfie with smile'
+      "f": [
+        "any",
+        "any",
+        "any",
+        "any",
+        "any"
+      ],
+      "loc": "face",
+      "motion": "tap",
+      "face": "neutral",
+      "hsPt": "Duas mãos com polegares horizontais e indicadores dobrados, formando enquadramento vazio",
+      "hsEn": "Both hands with horizontal thumbs and bent index fingers, forming an empty frame",
+      "locPt": "Diante dos olhos e do rosto",
+      "locEn": "In front of the eyes and face",
+      "movPt": "Aproximar as mãos do rosto formando enquadramento e fazer o pequeno movimento observado",
+      "movEn": "Bring both hands before the face to form a frame and make the small observed movement",
+      "oriPt": "Palmas para o rosto; polegares orientados ao centro",
+      "oriEn": "Palms toward the face; thumbs toward the center",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Variante de FOTOGRAFAR1 conforme INES, escolhida para ilustrar a ação de fotografar; sem câmera física.",
+      "regEn": "INES PHOTOGRAPH1 variant selected to illustrate taking a photograph; no physical camera.",
+      "palm": "in",
+      "assessmentLimited": true
     }),
     s('VIDEO', 'jovens_digital', 'Vídeo', 'Video', '📹', {
       f: ['curled', 'ext', 'ext', 'curled', 'curled'], motion: 'circle', face: 'happy',
@@ -2058,8 +2436,30 @@
       hsPt: 'Duas mãos desenhando colunas seguras de banco', hsEn: 'Both hands outlining sturdy bank columns'
     }),
     s('CARTAO', 'trabalho_financas', 'Cartão', 'Card', '💳', {
-      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'forward',
-      hsPt: "Com a mão vazia, simule passar um cartão sobre a outra palma.", hsEn: "With an empty hand, mime swiping a card over the other palm."
+      "f": [
+        "bent",
+        "bent",
+        "bent",
+        "bent",
+        "bent"
+      ],
+      "motion": "twist",
+      "hsPt": "Mão em pinça aberta entre polegar e indicador dobrado; demais dedos recolhidos",
+      "hsEn": "Open pinch between thumb and bent index; remaining fingers folded",
+      "locPt": "Ao lado do rosto e à frente do ombro",
+      "locEn": "Beside the face and in front of the shoulder",
+      "movPt": "Girar a mão e orientá-la à frente em movimento curto",
+      "movEn": "Rotate the hand and orient it forward in a short movement",
+      "oriPt": "Palma lateral",
+      "oriEn": "Palm sideways",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Variante ilustrada conforme INES, CARTÃO2 (cartão de crédito); o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows INES, CARTÃO2 (cartão de crédito); the text describes the sequence and the image shows a key frame.",
+      "loc": "face",
+      "palm": "side",
+      "face": "neutral",
+      "assessmentLimited": true
     }),
     s('EMPREGO', 'trabalho_financas', 'Emprego / Entrevista', 'Job / Interview', '👔', {
       f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'alternate',
@@ -2151,20 +2551,105 @@
       hsPt: 'Indicador apontando sorriso limpo junto à boca', hsEn: 'Index pointing toward bright smile'
     }),
     s('BOMBEIRO', 'profissoes', 'Bombeiro', 'Firefighter', '🧑‍🚒', {
-      f: ['ext', 'curled', 'curled', 'curled', 'curled'], loc: 'forehead', motion: 'arc',
-      hsPt: "Com as mãos vazias, contorne um capacete no ar e simule segurar uma mangueira.", hsEn: "With empty hands, outline a helmet in the air and mime holding a hose."
+      "f": [
+        "bent",
+        "ext",
+        "ext",
+        "ext",
+        "ext"
+      ],
+      "loc": "forehead",
+      "motion": "slide",
+      "hsPt": "Mão ativa aberta, dedos juntos; outra mão em repouso",
+      "hsEn": "Active hand open with fingers together; other hand resting",
+      "locPt": "Sobre o topo da cabeça",
+      "locEn": "Above the top of the head",
+      "movPt": "Deslizar a mão da frente para trás sobre a cabeça, representando o capacete",
+      "movEn": "Slide the hand from front to back over the head, representing the helmet",
+      "oriPt": "Palma voltada para a cabeça",
+      "oriEn": "Palm facing the head",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Variante ilustrada conforme INES; o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows INES; the text describes the sequence and the image shows a key frame.",
+      "palm": "down",
+      "face": "neutral",
+      "assessmentLimited": true
     }),
     s('MOTORISTA', 'profissoes', 'Motorista', 'Driver', '🚌', {
-      f: ['ext', 'curled', 'curled', 'curled', 'curled'], motion: 'circle', face: 'happy',
-      hsPt: "Com as mãos vazias, simule segurar e girar um volante.", hsEn: "With empty hands, mime holding and turning a steering wheel."
+      "f": [
+        "curled",
+        "curled",
+        "curled",
+        "curled",
+        "curled"
+      ],
+      "motion": "twist",
+      "face": "neutral",
+      "hsPt": "Duas mãos fechadas e separadas, como ao segurar volante vazio",
+      "hsEn": "Both hands closed and apart, as if holding an empty steering wheel",
+      "locPt": "À frente do peito",
+      "locEn": "In front of the chest",
+      "movPt": "Girar as mãos como um volante; na sequência da referência, levar ambas às proximidades dos ombros",
+      "movEn": "Turn the hands as a steering wheel; in the reference sequence, then bring both hands near the shoulders",
+      "oriPt": "Palmas voltadas uma para a outra",
+      "oriEn": "Palms facing each other",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Variante ilustrada conforme INES; o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows INES; the text describes the sequence and the image shows a key frame.",
+      "loc": "chest",
+      "palm": "side",
+      "assessmentLimited": true
     }),
     s('COZINHEIRO', 'profissoes', 'Cozinheiro(a)', 'Chef / Cook', '👨‍🍳', {
-      f: ['ext', 'curled', 'curled', 'curled', 'curled'], motion: 'circle', face: 'happy',
-      hsPt: 'Mão mexendo panela imaginária com colher', hsEn: 'Hand stirring imaginary pot with spoon'
+      "f": [
+        "curled",
+        "curled",
+        "curled",
+        "curled",
+        "curled"
+      ],
+      "motion": "circle",
+      "face": "neutral",
+      "hsPt": "Mão ativa fechada sobre a palma passiva aberta",
+      "hsEn": "Closed active hand above the open passive palm",
+      "locPt": "À frente do peito",
+      "locEn": "In front of the chest",
+      "movPt": "Fazer a marcação de pessoa da variante escolhida e, em seguida, mover a mão ativa sobre a palma passiva como ao mexer; a imagem mostra esta etapa",
+      "movEn": "Make the person marker of the selected variant, then move the active hand above the passive palm as if stirring; the image shows this stage",
+      "oriPt": "Palma passiva para cima; ativa voltada para a palma passiva",
+      "oriEn": "Passive palm upward; active hand toward the passive palm",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Etapa COZINHAR conforme INES; o vídeo COZINHEIRA acrescenta a marca de mulher antes da ação. A imagem registra a etapa de cozinhar.",
+      "regEn": "COOK stage follows INES; its FEMALE COOK video adds the woman marker before the action. The image records the cooking stage.",
+      "loc": "chest",
+      "palm": "down",
+      "assessmentLimited": true
     }),
     s('MECANICO', 'profissoes', 'Mecânico', 'Mechanic', '🔧', {
-      f: ['ext', 'curled', 'curled', 'curled', 'curled'], motion: 'circle',
-      hsPt: 'Mão girando chave de boca apertando parafuso', hsEn: 'Hand turning wrench tightening bolt'
+      "f": [
+        "ext",
+        "curled",
+        "curled",
+        "curled",
+        "curled"
+      ],
+      "motion": "circle",
+      "hsPt": "Ilustração em revisão: realização do sinal ainda não confirmada.",
+      "hsEn": "Illustration under review: sign production has not yet been confirmed.",
+      "assessmentLimited": true,
+      "regPt": "O vídeo do verbete MECÂNICO do INES estava indisponível; o gesto ilustrado não foi confirmado.",
+      "regEn": "The INES MECHANIC entry video was unavailable; the illustrated gesture has not been confirmed.",
+      "face": "happy",
+      "palm": "down",
+      "movPt": "Na ilustração, o punho fechado gira à frente do tronco, acima da mão aberta",
+      "movEn": "In the illustration, the closed fist rotates before the torso, above the open hand",
+      "oriPt": "Na ilustração, o punho ativo tem a palma para baixo e a outra mão fica aberta para cima",
+      "oriEn": "In the illustration, the active fist has its palm downward and the other hand is open upward",
+      "expPt": "Sorriso leve na ilustração",
+      "expEn": "Light smile in the illustration"
     }),
     s('PSICOLOGO', 'profissoes', 'Psicólogo(a)', 'Psychologist', '🧠', {
       f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'circle', face: 'happy',
@@ -2743,8 +3228,30 @@
       locEn: "Over the supporting forearm."
     }),
     s('IMPORTANTE', 'escola', 'Importante', 'Important', '⭐', {
-      f: ['bent', 'bent', 'ext', 'ext', 'ext'], motion: 'up', face: 'happy',
-      hsPt: 'Mãos em F unindo-se e subindo com destaque ao centro', hsEn: 'F-hands meeting and rising prominently at center'
+      "f": [
+        "curled",
+        "curled",
+        "curled",
+        "curled",
+        "ext"
+      ],
+      "motion": "circle",
+      "face": "neutral",
+      "hsPt": "Mão com dedo mínimo estendido e demais dedos recolhidos",
+      "hsEn": "Hand with pinky extended and remaining fingers folded",
+      "locPt": "À frente do peito, em posição lateral",
+      "locEn": "In front of the chest, to one side",
+      "movPt": "Mover o punho em círculo curto repetido",
+      "movEn": "Move the wrist in a short repeated circle",
+      "oriPt": "Palma lateral",
+      "oriEn": "Palm sideways",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Variante ilustrada conforme UFC, p.224; o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows UFC, p.224; the text describes the sequence and the image shows a key frame.",
+      "loc": "chest",
+      "palm": "side",
+      "assessmentLimited": true
     }),
 
     // ===== TRILHA 42: MESES DO ANO (12 sinais) =====
@@ -2753,8 +3260,30 @@
       hsPt: 'Mão em J desenhando curva no ar (inicial do mês)', hsEn: 'J-hand tracing curve in air'
     }),
     s('FEVEREIRO', 'meses', 'Fevereiro', 'February', '🎭', {
-      f: ['bent', 'bent', 'ext', 'ext', 'ext'], motion: 'shake', face: 'happy',
-      hsPt: 'Mão em F vibrando suavemente ao lado do corpo', hsEn: 'F-hand fluttering gently at side'
+      "f": [
+        "bent",
+        "bent",
+        "ext",
+        "ext",
+        "ext"
+      ],
+      "motion": "oscillate",
+      "face": "neutral",
+      "hsPt": "Mão com indicador flexionado e polegar em contato lateral; três dedos estendidos",
+      "hsEn": "Hand with bent index and thumb in lateral contact; three fingers extended",
+      "locPt": "Junto ao nariz e à lateral do rosto",
+      "locEn": "Near the nose and side of the face",
+      "movPt": "Fazer movimento curto com a mão junto ao rosto, conforme a referência",
+      "movEn": "Make a short hand movement near the face, following the reference",
+      "oriPt": "Palma oblíqua para o rosto",
+      "oriEn": "Palm oblique toward the face",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Variante conforme INES, configuração associada CM54; usar o vídeo para a posição fina dos dedos e do contato junto ao nariz.",
+      "regEn": "Variant follows INES, associated handshape CM54; use the video for the fine finger position and contact near the nose.",
+      "loc": "face",
+      "palm": "in",
+      "assessmentLimited": true
     }),
     s('MARCO', 'meses', 'Março', 'March', '🍂', {
       f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'oscillate', face: 'happy',
@@ -3215,8 +3744,30 @@
       hsPt: 'Mão em S fechando e abrindo suavemente junto ao queixo', hsEn: 'S-hand opening and closing gently beside chin'
     }),
     s('FERIADO', 'perguntas_tempo', 'Feriado', 'Holiday', '🎉', {
-      f: ['bent', 'bent', 'ext', 'ext', 'ext'], motion: 'circle', face: 'happy',
-      hsPt: 'Mão em F girando alegre diante do peito', hsEn: 'F-hand circling cheerfully in front of chest'
+      "f": [
+        "bent",
+        "ext",
+        "ext",
+        "ext",
+        "ext"
+      ],
+      "motion": null,
+      "face": "neutral",
+      "hsPt": "Duas mãos abertas com dedos juntos, braços cruzados",
+      "hsEn": "Both hands open with fingers together, arms crossed",
+      "locPt": "Sobre os ombros opostos, à frente do peito",
+      "locEn": "Over opposite shoulders, in front of the chest",
+      "movPt": "Cruzar os braços e apoiar as mãos nos ombros opostos",
+      "movEn": "Cross the arms and place the hands on opposite shoulders",
+      "oriPt": "Palmas voltadas para os ombros",
+      "oriEn": "Palms facing the shoulders",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Variante ilustrada conforme INES; o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows INES; the text describes the sequence and the image shows a key frame.",
+      "loc": "chest",
+      "palm": "in",
+      "assessmentLimited": true
     }),
     s('FERIAS', 'perguntas_tempo', 'Férias', 'Vacation', '🏖️', {
       f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'wave', face: 'happy',
@@ -3341,8 +3892,30 @@
       hsPt: "Com os dedos da mão vazia, simule escrever com uma caneta sobre a palma esquerda.", hsEn: "With the fingers of an empty hand, mime writing with a pen on the left palm."
     }),
     s('EXPLICAR', 'verbos', 'Explicar', 'Explain', '💬', {
-      f: ['bent', 'bent', 'ext', 'ext', 'ext'], motion: 'oscillate', face: 'happy',
-      hsPt: 'Duas mãos em F alternando movimento suave ao falar', hsEn: 'F-hands alternating forward and back while explaining'
+      "f": [
+        "bent",
+        "ext",
+        "ext",
+        "ext",
+        "ext"
+      ],
+      "motion": "alternate",
+      "face": "neutral",
+      "hsPt": "Duas mãos abertas na etapa final, com dedos juntos",
+      "hsEn": "Both hands open in the final stage, with fingers together",
+      "locPt": "Início perto das têmporas; depois à frente do tronco",
+      "locEn": "Start near the temples; then in front of the torso",
+      "movPt": "Iniciar junto às têmporas e continuar com mãos abertas alternando à frente; a imagem mostra a etapa aberta",
+      "movEn": "Start near the temples and continue with open hands alternating in front; the image shows the open-hand stage",
+      "oriPt": "Na etapa final, palmas voltadas para o corpo e alternando orientação",
+      "oriEn": "In the final stage, palms toward the body with alternating orientation",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Variante ilustrada conforme INES; o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows INES; the text describes the sequence and the image shows a key frame.",
+      "loc": "neutral",
+      "palm": "in",
+      "assessmentLimited": true
     }),
     s('PAGAR', 'verbos', 'Pagar', 'Pay', '💳', {
       f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'push',
@@ -3899,8 +4472,30 @@
       hsPt: 'Mão em R com movimento suave de ondas e frevo', hsEn: 'R-hand with lively wave motion'
     }),
     s('FORTALEZA', 'estados', 'Fortaleza', 'Fortaleza', '☀️', {
-      f: ['bent', 'bent', 'ext', 'ext', 'ext'], motion: 'arc', face: 'happy',
-      hsPt: 'Mão em F fazendo arco ensolarado à frente do peito', hsEn: 'F-hand sweeping in sunny coastal arc'
+      "f": [
+        "ext",
+        "ext",
+        "ext",
+        "curled",
+        "curled"
+      ],
+      "motion": "twist",
+      "face": "neutral",
+      "hsPt": "Indicador e médio estendidos, polegar destacado; anular e mínimo recolhidos",
+      "hsEn": "Index and middle extended, thumb extended away; ring and pinky folded",
+      "locPt": "Bochecha",
+      "locEn": "Cheek",
+      "movPt": "Tocar a bochecha e fazer pequeno giro semicircular",
+      "movEn": "Touch the cheek and make a small semicircular rotation",
+      "oriPt": "Palma lateral",
+      "oriEn": "Palm sideways",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Variante ilustrada conforme INES e UFC, p.178; o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows INES and UFC, p.178; the text describes the sequence and the image shows a key frame.",
+      "loc": "cheek",
+      "palm": "side",
+      "assessmentLimited": true
     }),
     s('CURITIBA', 'estados', 'Curitiba', 'Curitiba', '🌲', {
       f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'arc', face: 'happy',
@@ -3911,8 +4506,30 @@
       hsPt: 'Mão em M em movimento ondulado de encontro das águas', hsEn: 'M-hand waving like meeting of the rivers'
     }),
     s('FLORIANOPOLIS', 'estados', 'Florianópolis', 'Florianópolis', '🌉', {
-      f: ['bent', 'bent', 'ext', 'ext', 'ext'], motion: 'arc', face: 'happy',
-      hsPt: 'Mão em F desenhando o arco da ponte sobre a ilha', hsEn: 'F-hand tracing bridge arc over the island'
+      "f": [
+        "ext",
+        "ext",
+        "ext",
+        "curled",
+        "curled"
+      ],
+      "motion": "open",
+      "face": "neutral",
+      "hsPt": "Duas mãos com indicador e médio estendidos e polegares destacados",
+      "hsEn": "Both hands with index and middle extended and thumbs extended away",
+      "locPt": "Espaço à frente do pescoço e do peito",
+      "locEn": "Space before the neck and chest",
+      "movPt": "Iniciar com mãos próximas e afastá-las simetricamente em pequeno trajeto angular",
+      "movEn": "Start with hands close together and move them apart symmetrically in a short angular path",
+      "oriPt": "Palmas voltadas uma para a outra",
+      "oriEn": "Palms facing each other",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Variante ilustrada conforme INES e UFC, p.179; o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows INES and UFC, p.179; the text describes the sequence and the image shows a key frame.",
+      "loc": "neck",
+      "palm": "side",
+      "assessmentLimited": true
     }),
     s('INCLUSAO', 'inclusao_direitos', 'Inclusão', 'Inclusion', '💙', {
       f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'close', face: 'happy',
@@ -4580,8 +5197,30 @@
       hsPt: 'Mão em concha na garganta fechando devagar', hsEn: 'Cupped hand closing slowly at throat'
     }),
     s('APIMENTADO', 'adjetivos', 'Apimentado', 'Spicy', '🌶️', {
-      f: ['bent', 'bent', 'curled', 'curled', 'curled'], loc: 'chin', motion: 'oscillate', face: 'surprise',
-      hsPt: 'Mão em F saindo da boca vibrando para frente', hsEn: 'F-hand vibrating forward from mouth'
+      "f": [
+        "bent",
+        "ext",
+        "ext",
+        "ext",
+        "ext"
+      ],
+      "loc": "chin",
+      "motion": "oscillate",
+      "face": "neutral",
+      "hsPt": "Mão aberta, dedos juntos e estendidos",
+      "hsEn": "Open hand, fingers together and extended",
+      "locPt": "Junto à boca e ao queixo",
+      "locEn": "Near the mouth and chin",
+      "movPt": "Mover a mão em trajeto curto diante da boca e sob o queixo",
+      "movEn": "Move the hand in a short path in front of the mouth and beneath the chin",
+      "oriPt": "Palma para o corpo",
+      "oriEn": "Palm toward the body",
+      "expPt": "Boca entreaberta e expressão de ardência, como na referência",
+      "expEn": "Mouth slightly open with the burning sensation expression shown in the reference",
+      "regPt": "Variante ilustrada conforme INES; o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows INES; the text describes the sequence and the image shows a key frame.",
+      "palm": "in",
+      "assessmentLimited": true
     }),
     s('GORDO', 'adjetivos', 'Gordo', 'Chubby / Fat', '🐻', {
       f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'arc',
@@ -4616,8 +5255,30 @@
       hsPt: 'Duas mãos abertas subindo vibrantes diante do rosto', hsEn: 'Both open hands rising vibrantly near face'
     }),
     s('PERFEITO', 'adjetivos', 'Perfeito', 'Perfect', '👌', {
-      f: ['bent', 'bent', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'close', face: 'happy',
-      hsPt: 'Duas mãos em F unindo polegares e indicadores', hsEn: 'Both F-hands joining thumb and index tips'
+      "f": [
+        "bent",
+        "bent",
+        "ext",
+        "ext",
+        "ext"
+      ],
+      "loc": "chest",
+      "motion": "oscillate",
+      "face": "neutral",
+      "hsPt": "Uma mão ativa com as pontas do polegar e indicador formando círculo e os outros três dedos estendidos; outra mão em repouso",
+      "hsEn": "One active hand with thumb and index tips forming a circle and the other three fingers extended; the other hand at rest",
+      "locPt": "À frente do tronco, com movimento em direção à região do rosto",
+      "locEn": "Before the torso, with movement toward the face area",
+      "movPt": "Mover uma única mão circular entre a região do rosto e a parte superior do peito, conforme a sequência; a imagem mostra um quadro-chave junto ao peito",
+      "movEn": "Move the single circle-shaped hand between the face area and upper chest, following the sequence; the image shows a key frame near the chest",
+      "oriPt": "Na imagem, palma para a frente em posição oblíqua; a orientação muda durante o percurso",
+      "oriEn": "In the image, palm facing forward at an oblique angle; orientation changes during the path",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Variante PERFEITO conforme o INES, com configuração circular CM49 e uma única mão ativa.",
+      "regEn": "PERFECT variant follows INES, with circular handshape CM49 and a single active hand.",
+      "palm": "front",
+      "assessmentLimited": true
     }),
     s('SIMPATICO', 'adjetivos', 'Simpático', 'Friendly / Nice', '😄', {
       f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'down', face: 'happy',
@@ -4854,12 +5515,56 @@
       hsPt: 'Mão aberta deslizando na parte superior da perna', hsEn: 'Open hand sliding along upper thigh'
     }),
     s('TORNOZELO', 'corpo_roupas', 'Tornozelo', 'Ankle', '🦶', {
-      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'arm', motion: 'circle',
-      hsPt: 'Mão em C circulando articulação do tornozelo', hsEn: 'C-hand circling ankle joint'
+      "f": [
+        "curled",
+        "ext",
+        "curled",
+        "curled",
+        "curled"
+      ],
+      "loc": "arm",
+      "motion": "tap",
+      "hsPt": "Indicador ativo estendido; mão passiva aberta com punho flexionado",
+      "hsEn": "Active index extended; passive hand open with wrist flexed",
+      "locPt": "Punho da mão passiva, que representa a articulação do pé",
+      "locEn": "Passive wrist, representing the ankle joint",
+      "movPt": "Apontar ou tocar a região do punho da mão passiva",
+      "movEn": "Point to or touch the passive wrist area",
+      "oriPt": "Indicador orientado para o punho passivo",
+      "oriEn": "Index pointing toward the passive wrist",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Variante ilustrada conforme INES; o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows INES; the text describes the sequence and the image shows a key frame.",
+      "palm": "down",
+      "face": "neutral",
+      "assessmentLimited": true
     }),
     s('CALCANHAR', 'corpo_roupas', 'Calcanhar', 'Heel', '🦶', {
-      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'tap', face: 'happy',
-      hsPt: 'Mão direita tocando a base traseira em pé', hsEn: 'Right hand touching heel of foot-shaped hand'
+      "f": [
+        "curled",
+        "ext",
+        "curled",
+        "curled",
+        "curled"
+      ],
+      "motion": "tap",
+      "face": "neutral",
+      "hsPt": "Mão passiva plana e horizontal representa o pé; indicador ativo estendido toca por baixo a base próxima ao punho",
+      "hsEn": "Flat horizontal passive hand represents the foot; extended active index touches its underside near the wrist",
+      "locPt": "Base inferior da mão passiva, perto do punho, representando o calcanhar",
+      "locEn": "Underside of the passive hand near the wrist, representing the heel",
+      "movPt": "Tocar com o indicador ativo por baixo a base da mão que representa o pé",
+      "movEn": "Use the active index to touch the underside of the hand representing the foot",
+      "oriPt": "Mão passiva horizontal, palma para baixo; indicador ativo dirigido para cima, em direção à base",
+      "oriEn": "Passive hand horizontal, palm downward; active index pointing upward toward its base",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Representação do pé na mão conforme o vídeo CALCANHAR do INES; o indicador marca a base que representa o calcanhar.",
+      "regEn": "Hand representation of the foot follows the INES HEEL video; the index marks the base representing the heel.",
+      "loc": "arm",
+      "palm": "side",
+      "assessmentLimited": true
     }),
     s('OSSO', 'corpo_roupas', 'Osso', 'Bone', '🦴', {
       f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'arm', motion: 'tap',
@@ -4870,8 +5575,30 @@
       hsPt: 'Braço flexionado com mão apertando o bíceps', hsEn: 'Arm flexed while hand squeezes biceps'
     }),
     s('COLUNA', 'corpo_roupas', 'Coluna', 'Spine', '🦴', {
-      f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'down',
-      hsPt: 'Indicador traçando linha vertical da coluna', hsEn: 'Index tracing straight vertical spine line'
+      "f": [
+        "curled",
+        "ext",
+        "curled",
+        "curled",
+        "curled"
+      ],
+      "loc": "chest",
+      "motion": "down",
+      "hsPt": "Indicador ativo estendido na etapa representada à frente",
+      "hsEn": "Active index extended in the stage represented in front",
+      "locPt": "Trajeto representado à frente do tronco; sequência começa na nuca",
+      "locEn": "Represented path before the torso; sequence starts at the nape",
+      "movPt": "Na sequência INES, iniciar atrás da cabeça/nuca e continuar com trajeto descendente à frente; a imagem registra a linha representada",
+      "movEn": "In the INES sequence, start behind the head/nape and continue downward in front; the image records the represented line",
+      "oriPt": "Na etapa da imagem, indicador voltado para o trajeto vertical",
+      "oriEn": "In the image stage, index directed toward the vertical path",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Sequência de COLUNA conforme INES; a imagem preservada representa a linha à frente e não registra o início na nuca.",
+      "regEn": "SPINE sequence follows INES; the preserved image represents the line in front and does not record the start at the nape.",
+      "palm": "in",
+      "face": "neutral",
+      "assessmentLimited": true
     }),
     s('CEREBRO', 'corpo_roupas', 'Cérebro', 'Brain', '🧠', {
       f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'forehead', motion: 'tap',
@@ -4886,8 +5613,30 @@
       hsPt: 'Mão em C circulando na boca do estômago', hsEn: 'C-hand circling gently over stomach'
     }),
     s('FIGADO', 'corpo_roupas', 'Fígado', 'Liver', '🩺', {
-      f: ['bent', 'bent', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'tap',
-      hsPt: 'Mão em F apoiada no lado direito das costelas', hsEn: 'F-hand resting on right side below ribs'
+      "f": [
+        "bent",
+        "bent",
+        "bent",
+        "bent",
+        "bent"
+      ],
+      "loc": "chest",
+      "motion": "tap",
+      "hsPt": "Mão em garra aberta, com dedos separados e curvados",
+      "hsEn": "Open claw-shaped hand, fingers spread and curved",
+      "locPt": "Lateral direita do abdômen, abaixo das costelas",
+      "locEn": "Right side of the abdomen, below the ribs",
+      "movPt": "Apoiar ou tocar a lateral direita do abdômen",
+      "movEn": "Rest on or touch the right side of the abdomen",
+      "oriPt": "Palma para o corpo",
+      "oriEn": "Palm toward the body",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Variante ilustrada conforme INES; o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows INES; the text describes the sequence and the image shows a key frame.",
+      "palm": "in",
+      "face": "neutral",
+      "assessmentLimited": true
     }),
     s('RIM', 'corpo_roupas', 'Rim', 'Kidney', '🩺', {
       f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chest', motion: 'tap',
@@ -5166,8 +5915,30 @@
       hsPt: 'Mão em R abrindo em garra borbulhante diante da boca', hsEn: 'R-hand opening like fizzing bubbles near mouth'
     }),
     s('CHA', 'alimentos', 'Chá', 'Tea', '🍵', {
-      f: ['bent', 'bent', 'ext', 'ext', 'ext'], motion: 'down', face: 'happy',
-      hsPt: 'Mão em F mergulhando saquinho na xícara esquerda', hsEn: 'F-hand dipping tea bag into left cup'
+      "f": [
+        "curled",
+        "curled",
+        "curled",
+        "curled",
+        "curled"
+      ],
+      "motion": "circle",
+      "face": "neutral",
+      "hsPt": "Mão ativa fechada sobre a palma passiva aberta e horizontal",
+      "hsEn": "Closed active hand above the open horizontal passive palm",
+      "locPt": "À frente do peito, acima da palma passiva",
+      "locEn": "Before the chest, above the passive palm",
+      "movPt": "Mover a mão fechada em pequenos movimentos sobre a palma passiva, conforme CHÁ1",
+      "movEn": "Move the closed hand in small movements above the passive palm, following TEA1",
+      "oriPt": "Palma passiva para cima; mão ativa fechada orientada para ela",
+      "oriEn": "Passive palm upward; closed active hand oriented toward it",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Variante CHÁ1 conforme o vídeo do INES; mão fechada em movimento sobre a palma aberta.",
+      "regEn": "TEA1 variant follows the INES video; a closed hand moves above the open palm.",
+      "loc": "chest",
+      "palm": "down",
+      "assessmentLimited": true
     }),
     s('CERVEJA', 'alimentos', 'Cerveja', 'Beer', '🍺', {
       f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chin', motion: 'down', face: 'happy',
@@ -5416,8 +6187,30 @@
       hsPt: 'Mão em R marcando lugar reservado na palma', hsEn: 'R-hand marking reserved spot on left palm'
     }),
     s('XICARA', 'alimentos', 'Xícara', 'Cup / Mug', '☕', {
-      f: ['bent', 'bent', 'ext', 'ext', 'ext'], motion: 'arc', face: 'happy',
-      hsPt: "Com a mão vazia em F ao lado da outra mão, simule apoiar a alça de uma xícara.", hsEn: "With an empty F-shaped hand beside the other hand, mime holding a cup handle."
+      "f": [
+        "bent",
+        "bent",
+        "ext",
+        "ext",
+        "ext"
+      ],
+      "motion": "up",
+      "face": "neutral",
+      "hsPt": "Mão ativa em pequena pinça circular entre polegar e indicador; mão passiva plana como pires",
+      "hsEn": "Active hand in a small circular thumb-index pinch; passive hand flat as a saucer",
+      "locPt": "Palma passiva à frente do peito; mão ativa vai à boca",
+      "locEn": "Passive palm before the chest; active hand moves toward the mouth",
+      "movPt": "Levar a pinça até a boca e retornar acima da palma passiva",
+      "movEn": "Bring the pinch to the mouth and return above the passive palm",
+      "oriPt": "Palma passiva para cima; pinça ativa orientada para a boca",
+      "oriEn": "Passive palm upward; active pinch toward the mouth",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Pinça CM55 conforme INES para XÍCARA; não é a configuração F alfabética.",
+      "regEn": "Pinch handshape CM55 follows INES for CUP; it is not the alphabetic F handshape.",
+      "loc": "chin",
+      "palm": "in",
+      "assessmentLimited": true
     }),
     s('TACA', 'alimentos', 'Taça', 'Wine glass', '🥂', {
       f: ['bent', 'bent', 'curled', 'curled', 'curled'], motion: 'up', face: 'happy',
@@ -6006,12 +6799,56 @@
       hsPt: 'Indicador espalhando creme em círculos no braço', hsEn: 'Index spreading cream circles on forearm'
     }),
     s('FISIOTERAPIA', 'saude', 'Fisioterapia', 'Physical therapy', '🦿', {
-      f: ['bent', 'bent', 'ext', 'ext', 'ext'], loc: 'arm', motion: 'arc', face: 'happy',
-      hsPt: 'Mão em F massageando e flexionando o braço', hsEn: 'F-hand massaging and flexing left arm'
+      "f": [
+        "bent",
+        "bent",
+        "bent",
+        "bent",
+        "bent"
+      ],
+      "loc": "arm",
+      "motion": "slide",
+      "face": "neutral",
+      "hsPt": "Mão ativa curva/aplanada sobre o antebraço passivo",
+      "hsEn": "Active hand curved/flattened above the passive forearm",
+      "locPt": "Parte superior do antebraço passivo",
+      "locEn": "Upper side of the passive forearm",
+      "movPt": "Mover a mão ativa sobre o antebraço passivo, mantendo contato",
+      "movEn": "Move the active hand over the passive forearm while keeping contact",
+      "oriPt": "Palma ativa voltada para o antebraço",
+      "oriEn": "Active palm toward the forearm",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Variante ilustrada conforme INES; o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows INES; the text describes the sequence and the image shows a key frame.",
+      "palm": "down",
+      "assessmentLimited": true
     }),
     s('FONOAUDIOLOGO', 'saude', 'Fonoaudiólogo', 'Speech therapist', '🗣️', {
-      f: ['bent', 'bent', 'ext', 'ext', 'ext'], loc: 'chin', motion: 'oscillate', face: 'happy',
-      hsPt: 'Mão em F vibrando perto da boca em treino vocal', hsEn: 'F-hand vibrating near mouth for speech'
+      "f": [
+        "bent",
+        "bent",
+        "bent",
+        "bent",
+        "bent"
+      ],
+      "loc": "face",
+      "motion": "tap",
+      "face": "neutral",
+      "hsPt": "Duas mãos curvas, dedos dobrados e entreabertos",
+      "hsEn": "Both hands curved, fingers bent and slightly apart",
+      "locPt": "Junto às duas orelhas",
+      "locEn": "Near both ears",
+      "movPt": "Aproximar ou tocar repetidamente as orelhas com as mãos curvas",
+      "movEn": "Bring the curved hands toward or repeatedly touch the ears",
+      "oriPt": "Palmas voltadas para as orelhas",
+      "oriEn": "Palms facing the ears",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Variante ilustrada conforme INES e UFC, p.268; o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows INES and UFC, p.268; the text describes the sequence and the image shows a key frame.",
+      "palm": "in",
+      "assessmentLimited": true
     }),
     s('NUTRICIONISTA', 'saude', 'Nutricionista', 'Nutritionist', '🥗', {
       f: ['curled', 'curled', 'curled', 'curled', 'curled'], motion: 'down', face: 'happy',
@@ -6159,8 +6996,30 @@
       hsPt: 'Mão em V nos lábios seguida de força no braço', hsEn: 'V-hand at lips followed by strong arm flex'
     }),
     s('FENEIS', 'inclusao_direitos', 'FENEIS', 'FENEIS', '🏛️', {
-      f: ['bent', 'bent', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'arc', face: 'happy',
-      hsPt: 'Mãos em F realizando movimento da federação', hsEn: 'F-hands performing federation motion at chest'
+      "f": [
+        "bent",
+        "bent",
+        "ext",
+        "ext",
+        "ext"
+      ],
+      "loc": "chest",
+      "motion": "oscillate",
+      "face": "neutral",
+      "hsPt": "Na aproximação, duas mãos com círculos entre as pontas do polegar e indicador e três dedos estendidos; depois os círculos são ligados como elos",
+      "hsEn": "During approach, both hands form circles between thumb and index tips with three fingers extended; the circles are then linked like chain links",
+      "locPt": "À frente do peito",
+      "locEn": "In front of the chest",
+      "movPt": "Aproximar as mãos, ligar os círculos e fazer pequeno movimento mantendo o enlace; a imagem mostra apenas a aproximação, sem contato entre as mãos",
+      "movEn": "Bring the hands closer, link the circles and make a small movement while keeping them linked; the image shows only the approach, without contact between hands",
+      "oriPt": "Na imagem, palmas para a frente; uma mão gira lateralmente ao fazer o enlace",
+      "oriEn": "In the image, palms face forward; one hand turns sideways when forming the linkage",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Variante conforme IFRS, campus Alvorada. A imagem mostra a etapa preparatória de aproximação; consulte a sequência em vídeo para o enlace.",
+      "regEn": "Variant follows IFRS, Alvorada campus. The image shows the preparatory approach stage; consult the video sequence for the linkage.",
+      "palm": "front",
+      "assessmentLimited": true
     }),
     s('DIA_LIBRAS', 'inclusao_direitos', 'Dia da Libras (24/04)', 'Libras Day', '🤟', {
       f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'chest', motion: 'circle', face: 'happy',
@@ -6219,8 +7078,30 @@
       hsPt: 'Mãos alternando movimento esportivo nos braços', hsEn: 'Hands alternating athletic exercise motion'
     }),
     s('FILOSOFIA', 'educacao_acao', 'Filosofia', 'Philosophy', '🦉', {
-      f: ['bent', 'bent', 'ext', 'ext', 'ext'], loc: 'forehead', motion: 'circle',
-      hsPt: 'Mão em F girando lentamente perto da testa', hsEn: 'F-hand circling slowly near forehead'
+      "f": [
+        "bent",
+        "ext",
+        "ext",
+        "ext",
+        "ext"
+      ],
+      "loc": "forehead",
+      "motion": "oscillate",
+      "hsPt": "Indicador, médio, anular e mínimo estendidos e separados; polegar dobrado sobre a palma, conforme CM58",
+      "hsEn": "Index, middle, ring and pinky extended and spread; thumb folded across the palm, following CM58",
+      "locPt": "Lateral da testa",
+      "locEn": "Side of the forehead",
+      "movPt": "Aproximar e afastar a mão da testa em movimentos curtos",
+      "movEn": "Move the hand toward and away from the forehead in short movements",
+      "oriPt": "Palma voltada para a frente, oblíqua à testa",
+      "oriEn": "Palm facing forward, oblique to the forehead",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Variante ilustrada conforme INES; o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows INES; the text describes the sequence and the image shows a key frame.",
+      "palm": "front",
+      "face": "neutral",
+      "assessmentLimited": true
     }),
     s('SOCIOLOGIA', 'educacao_acao', 'Sociologia', 'Sociology', '👥', {
       f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'circle',
@@ -6311,8 +7192,30 @@
       hsPt: 'Mão em V combinada com cuidado médico animal', hsEn: 'V-hand combined with animal medical care'
     }),
     s('FARMACEUTICO', 'profissoes', 'Farmacêutico', 'Pharmacist', '💊', {
-      f: ['bent', 'bent', 'ext', 'ext', 'ext'], motion: 'circle',
-      hsPt: 'Mão em F misturando remédio no pilão', hsEn: 'F-hand grinding medicine in mortar palm'
+      "f": [
+        "curled",
+        "curled",
+        "curled",
+        "curled",
+        "curled"
+      ],
+      "motion": "circle",
+      "hsPt": "Mão ativa fechada vertical sobre palma passiva aberta e horizontal",
+      "hsEn": "Active hand closed vertically above the open horizontal passive palm",
+      "locPt": "À frente do peito",
+      "locEn": "In front of the chest",
+      "movPt": "Após a marca de pessoa da referência, girar a mão fechada sobre a palma passiva como pilão; a imagem mostra esta etapa",
+      "movEn": "After the reference’s person marker, rotate the closed hand above the passive palm as a pestle; the image shows this stage",
+      "oriPt": "Palma passiva para cima; mão ativa vertical",
+      "oriEn": "Passive palm upward; active hand vertical",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Variante ilustrada conforme FarmaLibras, CFF/UNIVASF, trecho SINAL-TERMO; o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows FarmaLibras, CFF/UNIVASF, trecho SINAL-TERMO; the text describes the sequence and the image shows a key frame.",
+      "loc": "chest",
+      "palm": "down",
+      "face": "neutral",
+      "assessmentLimited": true
     }),
     s('CONTADOR', 'profissoes', 'Contador', 'Accountant', '📊', {
       f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'tap',
@@ -6503,8 +7406,30 @@
       hsPt: 'Mãos alternando batida rítmica de vídeo curto', hsEn: 'Hands tapping rhythmic short-video beat'
     }),
     s('FACEBOOK', 'tech_digital', 'Facebook', 'Facebook', '📘', {
-      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'cheek', motion: 'tap', face: 'happy',
-      hsPt: 'Mão em F tocando levemente a bochecha', hsEn: 'F-hand tapping cheek for Facebook'
+      "f": [
+        "bent",
+        "ext",
+        "ext",
+        "ext",
+        "ext"
+      ],
+      "loc": "cheek",
+      "motion": "oscillate",
+      "face": "neutral",
+      "hsPt": "Duas mãos abertas, dedos juntos e estendidos",
+      "hsEn": "Both hands open, fingers together and extended",
+      "locPt": "Laterais do queixo e das bochechas",
+      "locEn": "Sides of the chin and cheeks",
+      "movPt": "Fazer pequeno movimento com as duas mãos próximas às bochechas",
+      "movEn": "Make a small movement with both hands near the cheeks",
+      "oriPt": "Palmas voltadas para as laterais do rosto",
+      "oriEn": "Palms facing the sides of the face",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "regPt": "Variante ilustrada conforme UFV / Inovar+ CAPES; o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows UFV / Inovar+ CAPES; the text describes the sequence and the image shows a key frame.",
+      "palm": "in",
+      "assessmentLimited": true
     }),
     s('LINKEDIN', 'tech_digital', 'LinkedIn', 'LinkedIn', '💼', {
       f: ['ext', 'ext', 'curled', 'curled', 'curled'], motion: 'down', face: 'happy',
@@ -6567,8 +7492,30 @@
       hsPt: "Com as mãos vazias, simule apoiar uma tela e sinalizar diante dela.", hsEn: "With empty hands, mime supporting a screen and signing in front of it."
     }),
     s('POLITICA', 'politica_historia', 'Política', 'Politics', '🏛️', {
-      f: ['bent', 'ext', 'ext', 'curled', 'curled'], loc: 'chest', motion: 'circle', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
-      hsPt: 'Com mãos vazias: Mão direita em P girando em círculo diante do peito representando gestão pública.', hsEn: 'With empty hands: P-hand circling before chest.'
+      "f": [
+        "curled",
+        "ext",
+        "curled",
+        "curled",
+        "curled"
+      ],
+      "loc": "chest",
+      "motion": "alternate",
+      "regPt": "Variante ilustrada conforme INES; o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows INES; the text describes the sequence and the image shows a key frame.",
+      "hsPt": "Duas mãos com indicadores estendidos e demais dedos recolhidos",
+      "hsEn": "Both hands with index fingers extended and remaining fingers folded",
+      "locPt": "À frente do peito",
+      "locEn": "In front of the chest",
+      "movPt": "Fazer movimentos circulares alternados com as duas mãos",
+      "movEn": "Make alternating circular movements with both hands",
+      "oriPt": "Indicadores orientados alternadamente para dentro e para os lados",
+      "oriEn": "Index fingers alternately oriented inward and sideways",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "palm": "side",
+      "face": "neutral",
+      "assessmentLimited": true
     }),
     s('PRESIDENTE', 'politica_historia', 'Presidente', 'President', '🏛️', {
       f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'forehead', motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
@@ -6579,8 +7526,30 @@
       hsPt: 'Com mãos vazias: Mão direita em G tocando o ombro e descendo em faixa estadual.', hsEn: 'With empty hands: G-hand moving down from shoulder.'
     }),
     s('PREFEITO', 'politica_historia', 'Prefeito', 'Mayor', '🏛️', {
-      f: ['bent', 'ext', 'ext', 'curled', 'curled'], loc: 'forehead', motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
-      hsPt: 'Com mãos vazias: Mão direita em P tocando a testa e indicando gestão da cidade.', hsEn: 'With empty hands: P-hand near forehead in a short gesture.'
+      "f": [
+        "any",
+        "any",
+        "any",
+        "any",
+        "any"
+      ],
+      "loc": "forehead",
+      "motion": "tap",
+      "regPt": "Variante ilustrada conforme INES; o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows INES; the text describes the sequence and the image shows a key frame.",
+      "hsPt": "Polegar, indicador e médio reunidos pelas pontas; anular e mínimo recolhidos, conforme CM23",
+      "hsEn": "Thumb, index and middle brought together at their tips; ring and pinky folded, following CM23",
+      "locPt": "Testa",
+      "locEn": "Forehead",
+      "movPt": "Aproximar a mão da testa e fazer o pequeno contato/movimento da referência",
+      "movEn": "Bring the hand to the forehead and make the small reference contact/movement",
+      "oriPt": "Dedos orientados para a testa; palma oblíqua",
+      "oriEn": "Fingers directed toward the forehead; palm oblique",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "palm": "in",
+      "face": "neutral",
+      "assessmentLimited": true
     }),
     s('DEPUTADO', 'politica_historia', 'Deputado', 'Congressperson', '🏛️', {
       f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
@@ -6643,8 +7612,30 @@
       hsPt: 'Com mãos vazias: Mão em C tocando o peito e unindo-se ao país/sociedade com direitos.', hsEn: 'With empty hands: Curved hand touching chest.'
     }),
     s('JUSTICA', 'politica_historia', 'Justiça', 'Justice', '🏛️', {
-      f: ['bent', 'bent', 'ext', 'ext', 'ext'], motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
-      hsPt: 'Com mãos vazias: Duas mãos em F equilibrando pratos de balança exatamente no mesmo nível.', hsEn: 'With empty hands: Both F-hands held at the same level.'
+      "f": [
+        "bent",
+        "bent",
+        "ext",
+        "ext",
+        "ext"
+      ],
+      "motion": "alternate",
+      "regPt": "Configuração circular CM49 conforme INES; as mãos não precisam permanecer sempre no mesmo nível durante o movimento.",
+      "regEn": "Circular handshape CM49 follows INES; the hands need not remain at the same level throughout the movement.",
+      "hsPt": "Duas mãos com as pontas do polegar e indicador formando círculos; demais dedos estendidos",
+      "hsEn": "Both hands with thumb and index tips forming circles; remaining fingers extended",
+      "locPt": "À frente do peito",
+      "locEn": "In front of the chest",
+      "movPt": "Após a etapa inicial da referência, alternar a altura das mãos; a imagem registra um momento da alternância",
+      "movEn": "After the initial reference stage, alternate hand height; the image records a moment of the alternation",
+      "oriPt": "Palmas voltadas uma para a outra",
+      "oriEn": "Palms facing each other",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "loc": "chest",
+      "palm": "side",
+      "face": "neutral",
+      "assessmentLimited": true
     }),
     s('GUERRA', 'politica_historia', 'Guerra', 'War', '🏛️', {
       f: ['ext', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
@@ -6655,8 +7646,30 @@
       hsPt: 'Com mãos vazias: Mão em R descendo em faixa real do ombro esquerdo para o quadril direito.', hsEn: 'With empty hands: Crossed fingers tracing a diagonal across chest.'
     }),
     s('RAINHA', 'politica_historia', 'Rainha', 'Queen', '🏛️', {
-      f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'slide', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
-      hsPt: 'Com mãos vazias: Mão em Q/R descendo em faixa real pelo peito com gesto de coroa na cabeça.', hsEn: 'With empty hands: Curved hand tracing a diagonal across chest.'
+      "f": [
+        "bent",
+        "bent",
+        "bent",
+        "bent",
+        "bent"
+      ],
+      "loc": "forehead",
+      "motion": "tap",
+      "regPt": "Variante Rei/Rainha conforme o dicionário de configurações hospedado pela UFC, p.262; uma mão curva toca o topo da cabeça.",
+      "regEn": "King/Queen variant follows the handshape dictionary hosted by UFC, p.262; one curved hand touches the top of the head.",
+      "hsPt": "Uma mão curva, com os dedos dobrados, acima da cabeça; outra mão em repouso",
+      "hsEn": "One curved hand with bent fingers above the head; the other hand at rest",
+      "locPt": "Sobre o topo da cabeça",
+      "locEn": "Above the top of the head",
+      "movPt": "Levar a mão curva acima da cabeça e tocar a região superior com os dedos",
+      "movEn": "Bring the curved hand above the head and touch its top with the fingers",
+      "oriPt": "Palma voltada para baixo, em direção à cabeça",
+      "oriEn": "Palm facing downward toward the head",
+      "expPt": "Neutra",
+      "expEn": "Neutral",
+      "palm": "down",
+      "face": "neutral",
+      "assessmentLimited": true
     }),
     s('INDEPENDENCIA', 'politica_historia', 'Independência', 'Independence', '🏛️', {
       f: ['curled', 'curled', 'curled', 'curled', 'ext'], loc: 'chest', motion: 'open', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
@@ -6671,8 +7684,30 @@
       hsPt: 'Com mãos vazias: Dois punhos juntos pelos pulsos mostrando correntes presas.', hsEn: 'With empty hands: Both fists held together at the wrists.'
     }),
     s('INDIGENA', 'politica_historia', 'Indígena / Índio', 'Indigenous', '🏛️', {
-      f: ['curled', 'ext', 'ext', 'curled', 'curled'], loc: 'forehead', motion: 'tap', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
-      hsPt: 'Com mãos vazias: Dois dedos atrás da cabeça representando cocar ou riscos tradicionais na bochecha.', hsEn: 'With empty hands: Two fingers raised beside the head.'
+      "f": [
+        "any",
+        "any",
+        "any",
+        "any",
+        "any"
+      ],
+      "loc": "forehead",
+      "motion": "tap",
+      "regPt": "Variante ilustrada conforme INES, ÍNDIO1 (arquivo indio1Sm_Prog001.mp4); o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows INES, ÍNDIO1 (arquivo indio1Sm_Prog001.mp4); the text describes the sequence and the image shows a key frame.",
+      "hsPt": "Mão ativa com indicador e médio juntos e estendidos; outra mão aberta diante da boca",
+      "hsEn": "Active hand with index and middle together and extended; other hand open before the mouth",
+      "locPt": "Mão ativa atrás/acima da cabeça; passiva diante da boca",
+      "locEn": "Active hand behind/above the head; passive hand before the mouth",
+      "movPt": "Posicionar os dois dedos atrás/acima da cabeça e a outra mão junto à boca, conforme a sequência",
+      "movEn": "Place the two fingers behind/above the head and the other hand near the mouth, following the sequence",
+      "oriPt": "Dois dedos apontam para cima; palma passiva para o rosto",
+      "oriEn": "Two fingers point upward; passive palm toward the face",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "palm": "side",
+      "face": "neutral",
+      "assessmentLimited": true
     }),
     s('MUSEU', 'politica_historia', 'Museu', 'Museum', '🏛️', {
       f: ['curled', 'bent', 'bent', 'bent', 'curled'], loc: 'chest', motion: 'up', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
@@ -6839,8 +7874,30 @@
       hsPt: 'Com mãos vazias: Mão em C tocando a testa em chapéu de sol ou sinal regional cearense.', hsEn: 'With empty hands: C-hand gently touching forehead.'
     }),
     s('MARANHAO', 'estados', 'Maranhão', 'Maranhão', '🗺️', {
-      f: ['curled', 'bent', 'bent', 'bent', 'curled'], loc: 'chest', motion: 'slide', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.',
-      hsPt: 'Com mãos vazias: Mão em M deslizando na altura do ombro/peito marcando o estado nordestino.', hsEn: 'With empty hands: M-hand gliding at shoulder height.'
+      "f": [
+        "curled",
+        "ext",
+        "ext",
+        "ext",
+        "curled"
+      ],
+      "loc": "neck",
+      "motion": "twist",
+      "regPt": "Variante ilustrada conforme UFC, dicionário de configurações, p.333; o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows UFC, dicionário de configurações, p.333; the text describes the sequence and the image shows a key frame.",
+      "hsPt": "Indicador, médio e anular estendidos e juntos; demais dedos recolhidos",
+      "hsEn": "Index, middle and ring fingers extended together; remaining fingers folded",
+      "locPt": "Ao lado do pescoço",
+      "locEn": "Beside the neck",
+      "movPt": "Girar o punho em movimento curto repetido",
+      "movEn": "Rotate the wrist in a short repeated movement",
+      "oriPt": "Palma lateral",
+      "oriEn": "Palm sideways",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "palm": "side",
+      "face": "neutral",
+      "assessmentLimited": true
     }),
     s('PARAIBA', 'estados', 'Paraíba', 'Paraíba', '🗺️', {
       f: ['bent', 'ext', 'ext', 'curled', 'curled'], motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
@@ -7071,8 +8128,30 @@
       hsPt: 'Com mãos vazias: Polegar e indicador diante da boca abrindo bem pequenininho em piado delicado.', hsEn: 'With empty hands: Thumb and index opening a tiny gap before mouth.'
     }),
     s('PINGUIM', 'animais', 'Pinguim', 'Penguin', '🐾', {
-      f: ['ext', 'ext', 'ext', 'ext', 'ext'], motion: 'oscillate', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
-      hsPt: 'Com mãos vazias: Dois braços retos colados ao tronco com palmas viradas para fora balançando os ombros.', hsEn: 'With empty hands: Both palms turned outward beside torso.'
+      "f": [
+        "bent",
+        "ext",
+        "ext",
+        "ext",
+        "ext"
+      ],
+      "motion": "oscillate",
+      "regPt": "Variante ilustrada conforme INES; o texto descreve a sequência e a imagem mostra um quadro-chave.",
+      "regEn": "Illustrated variant follows INES; the text describes the sequence and the image shows a key frame.",
+      "face": "neutral",
+      "hsPt": "Duas mãos planas, dedos juntos, braços baixos junto ao tronco",
+      "hsEn": "Both hands flat, fingers together, arms low beside the torso",
+      "locPt": "Laterais baixas do tronco, próximas ao quadril",
+      "locEn": "Low sides of the torso, near the hips",
+      "movPt": "Oscilar o corpo lateralmente com mãos baixas e braços próximos ao tronco",
+      "movEn": "Sway the body sideways with hands low and arms close to the torso",
+      "oriPt": "Palmas voltadas para baixo e ligeiramente para fora",
+      "oriEn": "Palms facing down and slightly outward",
+      "expPt": "Neutra e atenta",
+      "expEn": "Neutral and attentive",
+      "loc": "neutral",
+      "palm": "down",
+      "assessmentLimited": true
     }),
     s('FOCA', 'animais', 'Foca', 'Seal', '🐾', {
       f: ['curled', 'ext', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'close', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
@@ -7651,8 +8730,25 @@
       hsPt: 'Com mãos vazias: Mão em C marcando duas faixas horizontais verdes no centro do peito.', hsEn: 'With empty hands: C-hand tracing short horizontal movements.'
     }),
     s('FORTALEZA_FC', 'esportes', 'Fortaleza (EC)', 'Fortaleza EC', '🏅', {
-      f: ['bent', 'bent', 'ext', 'ext', 'ext'], loc: 'chest', motion: 'push', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',
-      hsPt: 'Com mãos vazias: Mão em F marcando escudo tricolor e sinal de força no peito.', hsEn: 'With empty hands: F-hand making a firm short gesture.'
+      "f": [
+        "bent",
+        "bent",
+        "ext",
+        "ext",
+        "ext"
+      ],
+      "loc": "chest",
+      "motion": "push",
+      "regPt": "O sinal específico do Fortaleza Esporte Clube ainda não foi confirmado; não se aplica automaticamente o sinal da cidade.",
+      "regEn": "The specific Fortaleza Esporte Clube sign has not yet been confirmed; the city sign does not automatically apply.",
+      "face": "happy",
+      "hsPt": "Ilustração em revisão: realização do sinal ainda não confirmada.",
+      "hsEn": "Illustration under review: sign production has not yet been confirmed.",
+      "assessmentLimited": true,
+      "movPt": "Na ilustração, a mão com círculo entre polegar e indicador avança à frente do peito",
+      "movEn": "In the illustration, the hand with a thumb-index circle moves forward before the chest",
+      "oriPt": "Na ilustração, a palma da mão circular fica voltada para a frente em posição oblíqua",
+      "oriEn": "In the illustration, the circular hand’s palm faces forward at an oblique angle"
     }),
     s('CEARA_FC', 'esportes', 'Ceará (SC)', 'Ceará SC', '🏅', {
       f: ['bent', 'bent', 'bent', 'bent', 'bent'], loc: 'chest', motion: 'down', regPt: 'Referência visual didática; confirme a realização com instrutores e a comunidade surda local.', regEn: 'Educational visual reference; confirm its realization with instructors and the local Deaf community.', face: 'happy',

@@ -1,0 +1,513 @@
+{
+  "version": 1,
+  "generatedWith": "built-in image_gen",
+  "date": "2026-12-01",
+  "entries": {
+    "ANIVERSARIO": {
+      "file": "ANIVERSARIO.webp",
+      "sha256": "f31937802a4c0e2c90cfd7d2d4b874fef165aea1d5cadc298bac0ad44f2626d4",
+      "bytes": 97934,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "FESTA": {
+      "file": "FESTA.webp",
+      "sha256": "e4126a17b5f16f8bf273dea961041fda1505e2fd8327791693865caa9e95d79e",
+      "bytes": 112438,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "URGENTE": {
+      "file": "URGENTE.webp",
+      "sha256": "65c1aa094ec1abea0a8f4a7ad0de4688e00450d529e600f0a56812423b5d29f0",
+      "bytes": 84866,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "CHURRASCO": {
+      "file": "CHURRASCO.webp",
+      "sha256": "70c94cc7ebb9323f12009408e4a5460f05067cacff611ff81f1d9e094fd593c2",
+      "bytes": 86008,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "BOMBEIRO": {
+      "file": "BOMBEIRO.webp",
+      "sha256": "4a8961638496452b471257176db94a994c9b0a921e05ad87e15cd1fa28311cdd",
+      "bytes": 90864,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "FOTO": {
+      "file": "FOTO.webp",
+      "sha256": "9f4fecc0a5d211615eff16ba280f94c58e719c97af471ae3a4bc22a1cfe44213",
+      "bytes": 91838,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "MOTORISTA": {
+      "file": "MOTORISTA.webp",
+      "sha256": "15765a72574327fd695471ad5d106e8d482c9ad2d5e8de2cb4ab70bf66d6bb96",
+      "bytes": 90032,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "COZINHEIRO": {
+      "file": "COZINHEIRO.webp",
+      "sha256": "d62667b1f198f9dcaf3980cb822a007eac095d2af7b65f246282ae14f11fe359",
+      "bytes": 94616,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "LAVANDERIA": {
+      "file": "LAVANDERIA.webp",
+      "sha256": "9e8f46a16e9732b5ea89a316febdbe77d4fd8db17c20012408ba48f37d1ed543",
+      "bytes": 92382,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "VIDEOGAME": {
+      "file": "VIDEOGAME.webp",
+      "sha256": "073e9e006bab716961fc20036b0888d16182ee1c8055dabb402513bd0edb1221",
+      "bytes": 94000,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "CARTAO": {
+      "file": "CARTAO.webp",
+      "sha256": "12564cff2ff8efc1e85e05bf789714830f363c16454166dad21288289482348c",
+      "bytes": 85944,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "SUCO": {
+      "file": "SUCO.webp",
+      "sha256": "1728092549fb4046cafbfd831a503a8dd7373c9ac91ed51cc305b782b58d7649",
+      "bytes": 87438,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "PINGUIM": {
+      "file": "PINGUIM.webp",
+      "sha256": "19551615173929728ab0440d6664f79e364d59ed3646c9337a2c21dd0dfae8f2",
+      "bytes": 64806,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "ESCOLA": {
+      "file": "ESCOLA.webp",
+      "sha256": "3010f8f4252c9e65e855a5c9aace55843d122691169679cfc71b6c8f634a8835",
+      "bytes": 93940,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "SAO_PAULO": {
+      "file": "SAO_PAULO.webp",
+      "sha256": "cdc170fe81523ec66f5679feaf318d57e205aac57055b1a25af9b761df499500",
+      "bytes": 88498,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "FAMILIA": {
+      "file": "FAMILIA.webp",
+      "sha256": "bdaf186e298a0ba201746e476ff7aef7ea328cd5ad5ad776aa3d6ec6140c2739",
+      "bytes": 93622,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "FRANCA": {
+      "file": "FRANCA.webp",
+      "sha256": "2d257194de7e733c7d6ad021c90f7d4faa1a23a77aed90deb0c47a63435da298",
+      "bytes": 90032,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "FRANCES": {
+      "file": "FRANCES.webp",
+      "sha256": "2d257194de7e733c7d6ad021c90f7d4faa1a23a77aed90deb0c47a63435da298",
+      "bytes": 90032,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "FELIZ": {
+      "file": "FELIZ.webp",
+      "sha256": "eb4bc9f56e2f55de6ae9638846ae8c0827a888121a2dc2544f963938a095acb0",
+      "bytes": 96278,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "FEVEREIRO": {
+      "file": "FEVEREIRO.webp",
+      "sha256": "d0459eb13373f3dd6a532ed8eef145c5966fb3973fee42694e4eda85928477f5",
+      "bytes": 85826,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "EXPLICAR": {
+      "file": "EXPLICAR.webp",
+      "sha256": "0038e62c894d1ebd71b75e88055c99ff3fef18bca4a62702809cabfec348a7eb",
+      "bytes": 99816,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "FERIADO": {
+      "file": "FERIADO.webp",
+      "sha256": "647d4b624fd862925627a698ec42c9e761daeebea637aa10bdcf8ffec317223f",
+      "bytes": 96280,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "FILOSOFIA": {
+      "file": "FILOSOFIA.webp",
+      "sha256": "272141a9823f24fc664952be023df9b8bf74eb3a5ecf5e66b591814b49934676",
+      "bytes": 80502,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "FISIOTERAPIA": {
+      "file": "FISIOTERAPIA.webp",
+      "sha256": "107f77e816cf5eeaf3bb316d98f9790285d6d3588cf13db0f1c7c801f4f60b25",
+      "bytes": 100198,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "FONOAUDIOLOGO": {
+      "file": "FONOAUDIOLOGO.webp",
+      "sha256": "0e0e1435ff09ca27b5de85fe2b3e65d8a4310459a851fdfb6badffbb8a44f170",
+      "bytes": 108762,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "FORTALEZA": {
+      "file": "FORTALEZA.webp",
+      "sha256": "02866a1ca1d5565bf7bdd0b64d261daa5abedd32ac1ff5c32be92e2c621a0083",
+      "bytes": 84938,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "FLORIANOPOLIS": {
+      "file": "FLORIANOPOLIS.webp",
+      "sha256": "28f265bb9216fe0496265471f472ab8d83124217d378f569913c4822147f8ded",
+      "bytes": 99888,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "IMPORTANTE": {
+      "file": "IMPORTANTE.webp",
+      "sha256": "420475ba6df73fc8f4fa5bc73231c103fe7a97a80bbbe6ec20db277359ba6f54",
+      "bytes": 88420,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "TORNOZELO": {
+      "file": "TORNOZELO.webp",
+      "sha256": "96fdd23a0988f5b0c9d5f5a69ef90d6bf10005486de8cbd8ef77f06f89365b16",
+      "bytes": 95310,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "RAINHA": {
+      "file": "RAINHA.webp",
+      "sha256": "7b5f7ac9c7bdf8755b41c0a9a18843e46d267d5f308867bf1b129d1f3f726a36",
+      "bytes": 78052,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "MARANHAO": {
+      "file": "MARANHAO.webp",
+      "sha256": "b0d8d56deb4cf88dcdc4ff847b8b2e4723f6f90008b39a311286d0cfe86a7a6e",
+      "bytes": 81950,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "INDIGENA": {
+      "file": "INDIGENA.webp",
+      "sha256": "479b9ec777a80955aa5f9488b9b0f983d51731a5962e775259165445c3f3369d",
+      "bytes": 99882,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "FARMACEUTICO": {
+      "file": "FARMACEUTICO.webp",
+      "sha256": "438b022b7eed048274ea05193374b08caf2361fc64ea00a089292cfd2c683540",
+      "bytes": 108406,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "POLITICA": {
+      "file": "POLITICA.webp",
+      "sha256": "14e3e8a752cc007348ecf0fed2b22b5ad79a4636c5928cd545a472a91568cfe5",
+      "bytes": 88368,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "PREFEITO": {
+      "file": "PREFEITO.webp",
+      "sha256": "b5838486e164bfc5f2582fa0ecb90638c35cc93472460bda1f850bd0f67c1682",
+      "bytes": 84582,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "APIMENTADO": {
+      "file": "APIMENTADO.webp",
+      "sha256": "07ac52cd0d3647670ba6124bc258c09d3e87cce2990bf06a382a097bf5a4fcda",
+      "bytes": 85442,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "FIGADO": {
+      "file": "FIGADO.webp",
+      "sha256": "dd80aeb633d10e0ebaab96c6cc7c5930da75b4c104912115ab26d66ae4f1ba87",
+      "bytes": 78824,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "FACEBOOK": {
+      "file": "FACEBOOK.webp",
+      "sha256": "71244bf2c322b517c3ef7b9896a1ea6d1375184d4975a3d7ec00f71137bf1ab4",
+      "bytes": 103268,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "DOENTE": {
+      "file": "DOENTE.webp",
+      "sha256": "411738365cfc93d8fec568fbfea81879f7fdc882203d520107ea6057e24118ae",
+      "bytes": 94398,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "CHA": {
+      "file": "CHA.webp",
+      "sha256": "756eadc71ddc554aac816676e87750680f81b1a08439492f8b49279ae91e92fb",
+      "bytes": 78674,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "PERFEITO": {
+      "file": "PERFEITO.webp",
+      "sha256": "da627b6335ffc44a0b00df5dc9538f359894ff4f4b032029126d13a5da5f6aa6",
+      "bytes": 86400,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "CALCANHAR": {
+      "file": "CALCANHAR.webp",
+      "sha256": "f45af9a1b526edbcff871f94d1e1abb2b75d8c231ea41c03a6d4471687634d6a",
+      "bytes": 88938,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "ECOMMERCE": {
+      "file": "ECOMMERCE.webp",
+      "sha256": "5411ace32d661b1a36a9bd8db5d11572f90cd8fd64e29de36a90afd095e64d7d",
+      "bytes": 94706,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "MECANICO": {
+      "file": "MECANICO.webp",
+      "sha256": "0ff92ca33619bfd8d71aff9d386937c78f53c4144bdbcb5ebcf7b2e694d33383",
+      "bytes": 96928,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "SILVIO_SANTOS": {
+      "file": "SILVIO_SANTOS.webp",
+      "sha256": "e6c7c27d8bdfdbe959f2cbeb8279aeb8b2f7b39b2eb2de109376fbac5eb5db29",
+      "bytes": 85720,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    },
+    "FENEIS": {
+      "file": "FENEIS.webp",
+      "sha256": "4fe2301dfe3617059252a64207cf94ac448ee70ad2310c6a7eb7cc1d632f3352",
+      "bytes": 102292,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visualInspection": "reviewed",
+      "linguisticCertification": false
+    }
+  }
+}

@@ -36,7 +36,9 @@ test('motion and expression descriptions no longer hide recognized variants behi
 test('explicit palm orientation conflicts and bilingual body-location changes are caught',()=>{
   const s=clone('CALMA');s.params.orientationPt='Palma para frente';
   assert.ok(codes(s).includes('explicit_palm_conflict'));
-  const d=clone('DOENTE');d.params.handshapeEn='One hand on forehead and other on stomach';
+  // Explicit mismatch fixture: the current DOENTE variant uses the backs of the hands.
+  const d=clone('DOENTE');d.params.handshapePt='Uma mão na testa e outra no peito';
+  d.params.handshapeEn='One hand on forehead and other on stomach';
   assert.ok(codes(d).includes('bilingual_body_location'));
   assert.ok(!codes(SIGN_MAP.DOENTE).includes('bilingual_body_location'));
   assert.match(SIGN_MAP.ACONTECER.params.orientationEn,/start facing down.*face up/);
