@@ -62,7 +62,7 @@
       mem_desc: 'Encontre os 6 pares ligando a ilustração ao sinal em Libras!',
       mem_new: 'Novo Jogo',
       speller_title: '✍️ Tradutor de Frases, Nomes & Voz',
-      speller_desc: 'Digite ou cole um texto longo (ou fale no microfone) para a Bia traduzir em sequência de Libras!',
+      speller_desc: 'Digite ou fale. A Bia reconhece expressões, sinônimos e flexões; palavras fora do catálogo são soletradas.',
       play_seq: 'Reproduzir em Sequência',
       clear_btn: 'Limpar',
       seq_title: '▶ Tradução em Sequência',
@@ -155,7 +155,7 @@
       mem_desc: 'Match all 6 pairs linking each Pixar illustration to its Libras sign!',
       mem_new: 'New Game',
       speller_title: '✍️ Phrase, Name & Voice Translator',
-      speller_desc: 'Type or paste a full text (or speak into the mic) for Bia to translate into a Libras sequence!',
+      speller_desc: 'Type or speak. Bia recognizes expressions, synonyms and word forms; words outside the catalog are fingerspelled.',
       play_seq: 'Play Sequence',
       clear_btn: 'Clear',
       seq_title: '▶ Sequence Playback',
@@ -1143,6 +1143,26 @@
       .replace(/[^A-ZÇ0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
   }
 
+  // Frequent Brazilian mobile spellings. Expand before phrase matching so
+  // 'ate amnh' and 'pfv' also reach the existing multiword catalog entries.
+  const TEXT_FORMS_PT = {
+    HJ: 'HOJE', AMNH: 'AMANHA', DPS: 'DEPOIS', QDO: 'QUANDO', AGR: 'AGORA',
+    VC: 'VOCE', VCS: 'VOCE', TB: 'TAMBEM', TBM: 'TAMBEM',
+    PFV: 'POR FAVOR', PFVR: 'POR FAVOR', OBG: 'OBRIGADO', OBGD: 'OBRIGADO', OBGDA: 'OBRIGADA',
+    BJ: 'BEIJO', BJO: 'BEIJO', BJS: 'BEIJOS', BJOS: 'BEIJOS', ABS: 'ABRACOS',
+    MSG: 'MENSAGEM', MSGS: 'MENSAGEM', CEL: 'CELULAR', WPP: 'WHATSAPP', ZAP: 'WHATSAPP',
+    BLZ: 'TUDO BEM', OQ: 'O QUE',
+  };
+
+  // 'n' is also a letter/initial: treat it as 'não' only before common
+  // predicates, rather than rewriting inputs such as 'Rua N 10'.
+  const TEXT_NEGATION_FOLLOWERS_PT = new Set([
+    'ESTOU', 'ESTA', 'ESTAMOS', 'ESTAO', 'TO', 'TA', 'QUERO', 'QUER', 'QUEREMOS',
+    'SEI', 'SABE', 'ENTENDI', 'ENTENDO', 'VOU', 'VAI', 'VAMOS', 'GOSTO', 'GOSTA',
+    'TENHO', 'TEM', 'POSSO', 'PODE', 'CONSIGO', 'CONSEGUE', 'SOU', 'SOMOS', 'SAO',
+    'E', 'VI', 'FUI', 'FOI', 'ERA', 'VEM', 'VIM', 'AGORA', 'HOJE', 'AMANHA',
+  ]);
+
   const WORD_MAP_PT = {};
   const WORD_MAP_EN = {};
   (function buildDynamicWordMap() {
@@ -1167,7 +1187,7 @@
     };
     const BLOCK_AUTO_VERB = new Set([
       'COMO','PARA','DA','DO','NO','NA','A','O','E','SE','SO','EM',
-      'OS','AS','UM','UMA','MAS','JA','TEM','TER','SER','VER','DAR','IR'
+      'OS','AS','UM','UMA','MAS','JA','TEM','TER','SER','VER','DAR','IR','SOMOS'
     ]);
     const addVerbForms = (map, inf, sid) => {
       const t = normToken(inf);
@@ -1396,6 +1416,57 @@
       'BUSCAR':'PESQUISAR','CHAMADA DE VIDEO':'CHAMADA_VIDEO','VIDEOCHAMADA':'CHAMADA_VIDEO','COLAR TEXTO':'COLAR_DIGITAL'
     };
     Object.entries(ALIASES_PT).forEach(([k, sid]) => { WORD_MAP_PT[k] = sid; });
+    // Explicit lexical equivalents, rather than guessing a sign from a symptom
+    // or stripping arbitrary suffixes. Keep flu and a cold as distinct entries.
+    const STATE_EQUIVALENTS_PT = {
+      GRIPE: ['GRIPADO'], FEBRE: ['FEBRIL'], ALERGIA: ['ALERGICO'],
+      ASMA: ['ASMATICO'], DIABETES: ['DIABETICO'], ENJOO: ['ENJOADO', 'NAUSEADO'],
+      TONTURA: ['TONTO'], SONO: ['SONOLENTO', 'ENSONADO'],
+      SUOR: ['SUADO'], FOME: ['FAMINTO'], SEDE: ['SEDENTO'],
+      MEDO: ['AMEDRONTADO', 'MEDROSO'], VERGONHA: ['ENVERGONHADO'],
+      RAIVA: ['RAIVOSO'], CIUME: ['CIUMENTO'], INVEJA: ['INVEJOSO'],
+      CULPA: ['CULPADO'], ARREPENDIMENTO: ['ARREPENDIDO'], ALIVIO: ['ALIVIADO'],
+      GRATIDAO: ['GRATO', 'AGRADECIDO'], CARINHO: ['CARINHOSO'],
+      SOLIDAO: ['SOLITARIO', 'SOZINHO'], TEDIO: ['ENTEDIADO'],
+      DECEPCAO: ['DECEPCIONADO'], DESESPERO: ['DESESPERADO'],
+      EMPOLGADO: ['ANIMADO', 'ENTUSIASMADO'], CANSADO: ['EXAUSTO'],
+      GRAVIDA: ['GRAVIDO'],
+    };
+    Object.entries(STATE_EQUIVALENTS_PT).forEach(([sid, forms]) => {
+      if (!C.SIGN_MAP[sid]) return;
+      forms.forEach((form) => {
+        // Only these listed equivalents receive gender/number expansion.
+        const variants = form.endsWith('O')
+          ? [form, form.slice(0, -1) + 'A', form + 'S', form.slice(0, -1) + 'AS']
+          : [form, form.endsWith('IL') ? form.slice(0, -2) + 'IS' : form + 'S'];
+        variants.forEach((key) => { WORD_MAP_PT[key] = sid; });
+      });
+    });
+    const PAIN_EXPRESSIONS_PT = {
+      DOR_DE_CABECA: ['CABECA', 'CABEÇA'], DOR_BARRIGA: ['BARRIGA'],
+      DOR_GARGANTA: ['GARGANTA'], DOR_OUVIDO: ['OUVIDO'], DOR_DENTE: ['DENTE'],
+    };
+    Object.entries(PAIN_EXPRESSIONS_PT).forEach(([sid, parts]) => {
+      if (!C.SIGN_MAP[sid]) return;
+      parts.forEach((part) => {
+        [`DOR NA ${part}`, `DOR NO ${part}`, `${part} DOI`,
+          `${part} DOENDO`, `${part} ESTA DOENDO`, `${part} TA DOENDO`]
+          .forEach((key) => { WORD_MAP_PT[key] = sid; });
+      });
+    });
+    const IRREGULAR_PLURALS_PT = {
+      SAUDAVEIS: 'SAUDAVEL', GENTIS: 'GENTIL', FACEIS: 'FACIL',
+      DIFICEIS: 'DIFICIL', INCRIVEIS: 'INCRIVEL', AZUIS: 'AZUL',
+    };
+    Object.entries(IRREGULAR_PLURALS_PT).forEach(([word, sid]) => {
+      if (C.SIGN_MAP[sid]) WORD_MAP_PT[word] = sid;
+    });
+    WORD_MAP_PT.TA = 'ESTAR';
+    Object.entries(TEXT_FORMS_PT).forEach(([short, full]) => {
+      const sid = WORD_MAP_PT[full];
+      if (sid) WORD_MAP_PT[short] = sid;
+    });
+
     const ALIASES_EN = {
       'EATING':'COMER','ATE':'COMER','DRINKING':'BEBER','DRANK':'BEBER',
       'SPEAKING':'FALAR','SPOKE':'FALAR','TALKING':'FALAR','CRYING':'CHORAR','CRIED':'CHORAR',
@@ -1443,6 +1514,8 @@
       'LIBRARY':'BIBLIOTECA','STADIUM':'ESTADIO','UNIVERSITY':'UNIVERSIDADE','CAR':'CARRO',
       'TRAIN':'TREM_TRANSPORTE','SHIP':'NAVIO','HELICOPTER':'HELICOPTERO','ROCKET':'FOGUETE',
       'SUITCASE':'MALA','MAP':'MAPA','TICKET':'PASSAGEM','ISLAND':'ILHA',
+      'SICK':'DOENTE','ILL':'DOENTE','DIZZY':'TONTURA','SLEEPY':'SONO',
+      'NAUSEOUS':'ENJOO','FEVERISH':'FEBRE','FEEL':'SENTIR','FEELING':'SENTIR',
       'COUGH':'TOSSE','ASTHMA':'ASMA','HEART ATTACK':'INFARTO','STROKE':'AVC',
       'DEPRESSION':'DEPRESSAO','NAUSEA':'ENJOO','PREGNANT':'GRAVIDA','BANDAGE':'CURATIVO',
       'INJECTION':'INJECAO','PRESCRIPTION':'RECEITA_MEDICA','XRAY':'RAIO_X','PILL':'COMPRIMIDO',
@@ -1466,6 +1539,13 @@
   const LIBRAS_OMIT_EN = new Set([
     'THE','A','AN','OF','TO','IN','ON','AT','IS','ARE','AM','AND'
   ]);
+
+  // Resolve the longest catalog expression first, including names with 4+ words.
+  const MAX_PHRASE_WORDS = Math.max(1, ...Object.keys(WORD_MAP_PT).concat(Object.keys(WORD_MAP_EN))
+    .map((key) => key.split(' ').length));
+  // Present-tense copulas carry no standalone catalog sign. In phrases, omit
+  // them instead of misreading SOMOS as an automatic conjugation of SOMAR.
+  const COPULAS_PT = new Set(['SOU', 'SOMOS', 'SAO', 'ES']);
 
   function getWordMap() {
     return lang === 'en' ? WORD_MAP_EN : WORD_MAP_PT;
@@ -1499,12 +1579,27 @@
   }
 
   function resolveSpellerItems(rawText) {
-    const rawStr = (rawText || 'OI LIBRAS').trim();
-    const rawTokens = rawStr
-      .replace(/[^A-Za-zÀ-ÿ0-9\s]/g, ' ')
-      .split(/\s+/)
-      .filter(Boolean);
-    const words = rawTokens.map((t) => normToken(t)).filter(Boolean);
+    let rawStr = (rawText || 'OI LIBRAS').trim();
+    if (lang === 'en' && !forceSpellLetters) {
+      rawStr = rawStr.replace(/\bdon['’]t\b/gi, 'dont').replace(/\bi['’]m\b/gi, 'I am');
+    }
+    const tokens = Array.from(rawStr.matchAll(/[A-Za-zÀ-ÿ0-9]+/g))
+      .filter((match) => normToken(match[0]));
+    const expanded = tokens.flatMap((match, i) => {
+      const word = normToken(match[0]);
+      const next = tokens[i + 1];
+      const shortNegation = word === 'N' && next &&
+        !/[.!?;\n]/.test(rawStr.slice(match.index + match[0].length, next.index)) &&
+        TEXT_NEGATION_FOLLOWERS_PT.has(normToken(next[0]));
+      const full = !forceSpellLetters && lang === 'pt'
+        ? (TEXT_FORMS_PT[word] || (shortNegation ? 'NAO' : word)) : word;
+      const boundary = i > 0 && /[.!?;\n]/.test(
+        rawStr.slice(tokens[i - 1].index + tokens[i - 1][0].length, match.index));
+      return full.split(' ').map((part, n) => ({ word: part, raw: match[0], boundary: n === 0 && boundary }));
+    });
+    const rawTokens = expanded.map((token) => token.raw);
+    const words = expanded.map((token) => token.word);
+    const phraseBreaks = expanded.map((token) => token.boundary);
     if (!words.length) return { items: [], matchedCount: 0, spelledCount: 0 };
     const items = [];
     const isSentence = words.length >= 3;
@@ -1520,24 +1615,22 @@
     for (let i = 0; i < words.length; i++) {
       const w1 = words[i];
       const raw1 = rawTokens[i] || '';
-      const w2 = i + 1 < words.length ? `${w1} ${words[i + 1]}` : '';
-      const w3 = i + 2 < words.length ? `${w1} ${words[i + 1]} ${words[i + 2]}` : '';
 
       if (!forceSpellLetters) {
-        const s3 = w3 ? hitPhrase(w3) : null;
-        if (s3) {
-          items.push({ sign: s3, caption: lang === 'en' ? s3.labelEn : s3.label });
+        let phraseSign = null;
+        let phraseLength = 0;
+        for (let length = Math.min(MAX_PHRASE_WORDS, words.length - i); length >= 2; length--) {
+          if (phraseBreaks.slice(i + 1, i + length).some(Boolean)) continue;
+          phraseSign = hitPhrase(words.slice(i, i + length).join(' '));
+          if (phraseSign) { phraseLength = length; break; }
+        }
+        if (phraseSign) {
+          items.push({ sign: phraseSign, caption: lang === 'en' ? phraseSign.labelEn : phraseSign.label });
           matchedCount++;
-          i += 2;
+          i += phraseLength - 1;
           continue;
         }
-        const s2 = w2 ? hitPhrase(w2) : null;
-        if (s2) {
-          items.push({ sign: s2, caption: lang === 'en' ? s2.labelEn : s2.label });
-          matchedCount++;
-          i += 1;
-          continue;
-        }
+        if (lang === 'pt' && words.length >= 2 && COPULAS_PT.has(w1)) continue;
         // Keep the state Pará distinct from the preposition after accent folding.
         // A bare catalog ID resolves to the state; an unaccented word in a phrase
         // remains the preposition. Explicit 'para destino' / 'pra' also work.

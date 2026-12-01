@@ -260,7 +260,7 @@ $v = max(
     <section id="panel-bridge" class="tab-panel" hidden>
       <div class="card speller-card">
         <h2 data-i18n="speller_title">✍️ Tradutor de Frases, Nomes &amp; Voz</h2>
-        <p class="muted" data-i18n="speller_desc">Digite ou cole um texto longo (ou fale no microfone) para a Bia traduzir em sequência de Libras!</p>
+        <p class="muted" data-i18n="speller_desc">Digite ou fale. A Bia reconhece expressões, sinônimos e flexões; palavras fora do catálogo são soletradas.</p>
         <div class="speller-controls">
           <textarea id="speller-input" rows="3" maxlength="3000" placeholder="Digite ou cole uma frase longa ou texto completo para a Bia traduzir em Libras..."></textarea>
           <div class="speller-actions">
