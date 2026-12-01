@@ -67,7 +67,9 @@ def run(root, output, cache_path, notes_path=None, full=False):
     summary={'catalogSigns':len(signs),'trails':len(catalog['TRAILS']),'changedOrNew':len(changed),'unchanged':len(signs)-len(changed),
         'entriesWithTechnicalErrors':sum(bool(r['errors']) for r in rows),'duplicateIds':[k for k,v in counts.items() if v>1],
         'manifestOrphans':sorted(set(manifest)-set(known)), 'identicalImageGroups':[v for v in hashes.values() if len(v)>1],
-        'documentedReviewFindings':sum(bool(r['visualReview']) for r in rows),'staleReviews':sum(r['staleReview'] for r in rows),
+        'documentedReviewFindings':sum(bool(r['visualReview']) and r['visualReview'].get('status')!='corrected_pending_linguistic_review' for r in rows),
+        'correctedVisualFindings':sum(bool(r['visualReview']) and r['visualReview'].get('status')=='corrected_pending_linguistic_review' for r in rows),
+        'staleReviews':sum(r['staleReview'] for r in rows),
         'dynamicEntriesShownAsStaticWebP':sum(bool(s.get('dynamic')) for s in signs),
         'palmFrontMetadata':sum(s.get('rule',{}).get('palm')=='front' for s in signs)}
     report={'generatedAt':datetime.now(timezone.utc).isoformat(),'summary':summary,'limits':[

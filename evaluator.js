@@ -137,6 +137,14 @@
   }
 
   function evaluateSign(rawLandmarks, sign, handedness = 'right', trajectory = [], faceState = 'neutral') {
+    // This one-hand heuristic cannot verify contact sides or two-hand coordination.
+    if (sign && sign.rule.assessmentLimited) {
+      return {
+        score: 0, passed: false, assessmentLimited: true, fingerStatus: {}, motionOk: false, faceOk: false,
+        tipPt: 'Prática visual: compare com a Bia e a descrição. A webcam não avalia o contato ou a coordenação das mãos deste sinal. Use o modo sem câmera para continuar.',
+        tipEn: 'Visual practice: compare with Bia and the description. The webcam does not assess contact or hand coordination for this sign. Use no-camera mode to continue.'
+      };
+    }
     const feat = extractFeatures(rawLandmarks, handedness);
     if (!feat || !sign) {
       return {

@@ -22,6 +22,9 @@ test('audit is incremental and invalidates visual notes after text or image chan
   const fingerprint=r.entries[0].fingerprint;
   fs.writeFileSync(notes,JSON.stringify({A:{fingerprint,evidence:'Nota visual sintética de teste.'}}));
   r=run();assert.equal(r.summary.changedOrNew,0);assert.equal(r.summary.documentedReviewFindings,1);
+  fs.writeFileSync(notes,JSON.stringify({A:{fingerprint,status:'corrected_pending_linguistic_review',evidence:'Correção visual sintética; sem certificação.'}}));
+  r=run();assert.equal(r.summary.documentedReviewFindings,0);assert.equal(r.summary.correctedVisualFindings,1);
+  assert.equal(r.entries[0].linguisticStatus,'nao_certificado');
   sign.params.handshapePt+=' Texto alterado.';save();r=run();
   assert.equal(r.summary.changedOrNew,1);assert.equal(r.summary.staleReviews,1);assert.equal(r.entries[0].visualReview,null);
   fs.writeFileSync(path.join(assets,'A.webp'),'invalid image');r=run(false);

@@ -613,6 +613,7 @@
         expressionEn: cfg.expEn || (face === 'question' ? 'Raised eyebrows (Question)' : face === 'negation' ? 'Furrowed brows (Negation)' : face === 'happy' ? 'Light smile' : 'Neutral')
       },
       rule: {
+        ...(cfg.assessmentLimited ? { assessmentLimited: true } : {}),
         fingers,
         spread,
         pinch,
@@ -665,9 +666,12 @@
       f: ['curled', 'bent', 'bent', 'bent', 'bent'],
       hsPt: 'Dedos curvados em garra, polegar dobrado abaixo', hsEn: 'Fingers bent like claws, thumb tucked below'
     }),
-    s('F', 'alfabeto', 'Letra F', 'Letter F', '👌', {
-      f: ['bent', 'bent', 'ext', 'ext', 'ext'], pinch: true,
-      hsPt: 'Polegar e indicador unidos; 3 dedos esticados', hsEn: 'Thumb & index pinched; 3 fingers extended'
+    s('F', 'alfabeto', 'Letra F', 'Letter F', '✋', {
+      f: ['bent', 'bent', 'ext', 'ext', 'ext'], assessmentLimited: true,
+      hsPt: 'Indicador flexionado; polegar encostado na lateral externa do indicador. Médio, anelar e mínimo estendidos.',
+      hsEn: 'Index bent; thumb rests against the outer side of the index. Middle, ring and pinky extended.',
+      regPt: 'Alfabeto manual de referência: Ministério do Turismo, Bem Atender no Turismo Acessível, p. 44.',
+      regEn: 'Reference manual alphabet: Brazilian Ministry of Tourism, Bem Atender no Turismo Acessível, p. 44.'
     }),
     s('G', 'alfabeto', 'Letra G', 'Letter G', '☝️', {
       f: ['ext', 'ext', 'curled', 'curled', 'curled'], palm: 'side',
@@ -724,9 +728,12 @@
       f: ['curled', 'curled', 'curled', 'curled', 'curled'],
       hsPt: 'Punho fechado com polegar cruzado na frente', hsEn: 'Closed fist with thumb across front'
     }),
-    s('T', 'alfabeto', 'Letra T', 'Letter T', '✊', {
-      f: ['bent', 'bent', 'curled', 'curled', 'curled'],
-      hsPt: 'Polegar passando entre o indicador e o médio', hsEn: 'Thumb tucked between index and middle'
+    s('T', 'alfabeto', 'Letra T', 'Letter T', '✋', {
+      f: ['bent', 'bent', 'ext', 'ext', 'ext'], assessmentLimited: true,
+      hsPt: 'Indicador flexionado sobre o polegar, que fica na lateral interna do indicador. Médio, anelar e mínimo estendidos.',
+      hsEn: 'Index bent over the thumb, with the thumb on the inner side of the index. Middle, ring and pinky extended.',
+      regPt: 'Alfabeto manual de referência: Ministério do Turismo, Bem Atender no Turismo Acessível, p. 44. Observe o lado do contato para distinguir de F.',
+      regEn: 'Reference manual alphabet: Brazilian Ministry of Tourism, Bem Atender no Turismo Acessível, p. 44. Check the contact side to distinguish it from F.'
     }),
     s('U', 'alfabeto', 'Letra U', 'Letter U', '✌️', {
       f: ['curled', 'ext', 'ext', 'curled', 'curled'],
@@ -1637,8 +1644,15 @@
       hsPt: 'Mão plana sobre a cabeça avançando (barbatana dorsal)', hsEn: 'Flat hand atop head gliding forward (dorsal fin)'
     }),
     s('TARTARUGA', 'animais', 'Tartaruga', 'Turtle', '🐢', {
-      f: ['ext', 'curled', 'curled', 'curled', 'curled'], motion: 'forward',
-      hsPt: 'Mão cobrindo punho com polegar saindo como tartaruga', hsEn: 'Hand covering fist with thumb peeking out'
+      f: ['ext', 'curled', 'curled', 'curled', 'curled'], motion: 'nod', assessmentLimited: true, face: 'happy',
+      hsPt: 'Mão dominante fechada, polegar exposto; a outra mão cobre suavemente o alto do punho, como um casco. Ambas vazias.',
+      hsEn: 'Dominant hand closed with thumb exposed; the other hand gently covers the top of the fist like a shell. Both hands empty.',
+      movPt: 'Pequeno movimento do polegar exposto; a mão de cobertura permanece apoiada.',
+      movEn: 'Small movement of the exposed thumb; the covering hand stays in place.',
+      oriPt: 'Punho dominante de lado; palma da mão de cobertura para baixo.',
+      oriEn: 'Dominant fist sideways; covering palm facing down.',
+      regPt: 'Representação didática de uma variante; confirme a execução com a comunidade surda local.',
+      regEn: 'Teaching illustration of a variant; confirm the execution with the local Deaf community.'
     }),
 
     // --- TRILHA 23: INSETOS & ARACNÍDEOS (6) ---
@@ -4049,8 +4063,15 @@
       hsPt: 'Duas mãos em S alternando movimentos paralelos estruturados', hsEn: 'S-hands moving in structured parallel motion'
     }),
     s('TABLET', 'tech_digital', 'Tablet', 'Tablet', '📱', {
-      f: ['bent', 'bent', 'bent', 'bent', 'bent'], motion: 'tap', face: 'happy',
-      hsPt: 'Duas mãos segurando tablet largo com polegar tocando a tela', hsEn: 'Hands holding wide tablet tapping screen'
+      f: ['curled', 'ext', 'curled', 'curled', 'curled'], motion: 'tap', face: 'happy', assessmentLimited: true,
+      hsPt: 'Mão de apoio aberta, palma para cima; indicador da mão dominante toca a palma, simulando uma tela. Mãos vazias.',
+      hsEn: 'Support hand open, palm up; dominant index taps the palm to represent a screen. Empty hands.',
+      movPt: 'Toques leves do indicador na palma de apoio, sem objeto físico.',
+      movEn: 'Light index taps on the supporting palm, without a physical object.',
+      oriPt: 'Palma de apoio para cima; indicador dominante para baixo.',
+      oriEn: 'Supporting palm facing up; dominant index pointing down.',
+      regPt: 'Representação didática de uma variante; confirme o uso regional com a comunidade surda local.',
+      regEn: 'Teaching illustration of a variant; confirm regional usage with the local Deaf community.'
     }),
     s('EQUIPE', 'tech_digital', 'Equipe', 'Team', '👥', {
       f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'circle', face: 'happy',
@@ -5973,8 +5994,17 @@
       hsPt: 'Dois dedos caminhando sobre relevos na palma', hsEn: 'Two fingers walking over tactile dots on palm'
     }),
     s('AUTISMO', 'inclusao_direitos', 'Autismo (TEA)', 'Autism', '♾️', {
-      f: ['curled', 'curled', 'curled', 'curled', 'curled'], loc: 'chest', motion: 'arc', face: 'happy',
-      hsPt: 'Mão em A recolhendo suave em respeito ao TEA', hsEn: 'A-hand curving gently at chest for autism'
+      f: ['bent', 'bent', 'bent', 'bent', 'bent'], spread: true, loc: 'chest', motion: 'flutter', assessmentLimited: true,
+      hsPt: 'Duas mãos abertas, dedos separados e levemente flexionados, nas laterais da parte superior do tronco.',
+      hsEn: 'Both hands open, fingers spread and slightly bent, beside the upper torso.',
+      movPt: 'Tamborilar os dedos nas duas mãos, sem fechar os punhos.',
+      movEn: 'Drum the fingers of both hands without closing the fists.',
+      locPt: 'Nas laterais do tronco, próximo à altura dos ombros.',
+      locEn: 'Beside the torso, near shoulder height.',
+      oriPt: 'Palmas oblíquas para a frente, conforme a referência.',
+      oriEn: 'Palms angled forward, as in the reference.',
+      regPt: 'Variante ilustrada na Gramática da Libras, volume 1 (UFSC), figura 12, p. 139. Há variação de uso; confirme com a comunidade surda local.',
+      regEn: 'Variant illustrated in Gramática da Libras, volume 1 (UFSC), figure 12, p. 139. Usage varies; confirm with the local Deaf community.'
     }),
     s('SINDROME_DOWN', 'inclusao_direitos', 'Síndrome de Down', 'Down syndrome', '💛', {
       f: ['curled', 'ext', 'curled', 'curled', 'curled'], loc: 'face', motion: 'up', face: 'happy',

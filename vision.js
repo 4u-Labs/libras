@@ -173,7 +173,7 @@
         const ok = status[fKey];
         const pa = this.mapPoint(landmarks[a], cw, ch);
         const pb = this.mapPoint(landmarks[b], cw, ch);
-        ctx.strokeStyle = ok ? '#22c55e' : '#fb7185';
+        ctx.strokeStyle = evalRes && evalRes.assessmentLimited ? '#22d3ee' : (ok ? '#22c55e' : '#fb7185');
         ctx.lineWidth = 3.5;
         ctx.beginPath();
         ctx.moveTo(pa.x, pa.y);
@@ -185,7 +185,7 @@
         const fKey = fingerForIndex(i);
         const ok = i === 0 ? true : status[fKey];
         const p = this.mapPoint(landmarks[i], cw, ch);
-        ctx.fillStyle = ok ? '#4ade80' : '#f43f5e';
+        ctx.fillStyle = evalRes && evalRes.assessmentLimited ? '#22d3ee' : (ok ? '#4ade80' : '#f43f5e');
         ctx.beginPath();
         ctx.arc(p.x, p.y, i % 4 === 0 ? 5.5 : 3.8, 0, Math.PI * 2);
         ctx.fill();

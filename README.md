@@ -15,7 +15,7 @@ Plataforma web gratuita, open-source e bilíngue (**PT-BR / EN**) para aprender 
 - **1,713 signs across 58 trails:** bilingual PT-BR/EN visual catalog, including Politics & History, Music & Instruments, and Heroes & Astrology.
 - **Referências visuais e variações:** os 312 itens das Ondas 08–11 possuem ilustrações da Bia com mãos vazias. Revisão visual não equivale a validação linguística. Cultura pop, clubes, datas e signos podem variar regionalmente; confirme com instrutores e a comunidade surda local.
 - **Visual references and variations:** the 312 Wave 08–11 entries use empty-handed Bia illustrations. Visual review is not linguistic validation. Pop culture, clubs, celebrations and zodiac signs can vary regionally; confirm with instructors and the local Deaf community.
-- **Cache PWA:** `librasfacil-4ulabs-v36`; a atualização remove somente caches antigos do próprio Libras Fácil.
+- **Cache PWA:** `librasfacil-4ulabs-v37`; a atualização remove somente caches antigos do próprio Libras Fácil.
 - **Tradutor & Voz:** reconhecimento local de expressões completas, flexões e equivalências como “gripado → gripe”, “enjoada → enjoo” e “aliviado → alívio”. Abreviações de celular como “hj”, “dps”, “qdo”, “amnh” e “pfv” são expandidas antes de reconhecer as expressões. Texto digitado e transcrição de voz usam o mesmo processamento; termos desconhecidos mantêm a soletração. É um apoio por sinais do catálogo, sem um modelo geral de tradução gramatical de Libras.
 - **Translator & Voice:** local matching of full expressions, inflections and lexical equivalents. Typed text and voice transcripts share the same resolver; unknown words remain fingerspelled. This is catalog-based assistance, not a general Libras grammar translation model.
 - **Kit de Boas-Vindas (`?kit=...`):** Pessoas surdas e familiares montam listas personalizadas de sinais e geram um link pronto para compartilhar no WhatsApp.
@@ -37,7 +37,7 @@ Plataforma web gratuita, open-source e bilíngue (**PT-BR / EN**) para aprender 
 
 Requer Python 3 com Pillow e Node.js. Executa localmente, sem API e sem consumo de tokens. Verifica todos os arquivos contra o manifest, decodifica as imagens, verifica campos obrigatórios e mantém hashes do arquivo e metadados. Nas próximas execuções só repete a inspeção completa nos itens alterados. Use `--full` para forçar nova checagem. Os relatórios HTML/JSON ficam no destino indicado, fora da aplicação pública.
 
-Os achados visuais documentados estão em `scripts/audit-findings.json` e só são reaproveitados quando o hash da imagem e do texto continua igual; alterações invalidam a revisão. A fila inicial destaca F, T, AUTISMO, TABLET e TARTARUGA. O relatório não aprova sinais em Libras e não afirma detectar dedos, objetos ou anatomia automaticamente. O restante da revisão visual e a validação linguística permanecem pendentes. Consistência entre imagem e texto não garante correção linguística.
+Os achados visuais documentados estão em `scripts/audit-findings.json` e só são reaproveitados quando o hash da imagem e do texto continua igual; alterações invalidam a revisão. F, T, AUTISMO, TABLET e TARTARUGA tiveram imagem e descrição PT/EN substituídas. Os registros preservam o achado anterior e identificam os arquivos corrigidos por hash, com status `corrected_pending_linguistic_review`. F/T seguem a prancha do Ministério do Turismo (p. 44); AUTISMO ilustra a variante de tamborilar da Gramática da Libras, volume 1 (UFSC), figura 12, p. 139. A perspectiva lateral de TARTARUGA separa os punhos; TABLET usa mãos vazias. A webcam entra em prática visual para esses cinco itens: o avaliador de uma mão não verifica lados de contato nem coordenação entre duas mãos, portanto não concede aprovação automática; o modo sem câmera continua disponível. / The five replacements retain historical findings and remain pending linguistic review. Webcam practice is visual only for these entries; use no-camera mode to continue. O relatório não aprova sinais em Libras e não afirma detectar dedos, objetos ou anatomia automaticamente. O restante da revisão visual e a validação linguística permanecem pendentes. Consistência entre imagem e texto não garante correção linguística.
 
 ## Licença
 - **GNU AGPL-3.0**
@@ -54,4 +54,4 @@ npm ci --ignore-scripts
 npm test
 ```
 
-Tamanho dos arquivos do app, excluindo `.git` e `node_modules`: **57,9 MB** (PT-BR) / **57.9 MB** (EN); o cache offline é preenchido conforme os recursos são acessados.
+Tamanho dos arquivos do app, excluindo `.git` e `node_modules`: **58,4 MB** (PT-BR) / **58.4 MB** (EN); o cache offline é preenchido conforme os recursos são acessados.

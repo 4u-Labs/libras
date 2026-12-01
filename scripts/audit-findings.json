@@ -1,37 +1,75 @@
 {
   "F": {
-    "fingerprint": "1929fa5d6925652f8e8c22e0b9425783c12e71ae746b9e9d5ed48a056f1b3deb",
+    "fingerprint": "b048a33df13f2a189b54ce8cf5eef3c0771d440635c41079f1fbc2bc07ec26bf",
     "type": "linguistic_reference",
     "severity": "critical",
-    "evidence": "Imagem e texto ensinam polegar e indicador fechando um círculo. A prancha brasileira do Ministério do Turismo (p.44) representa F com indicador flexionado em contato lateral com o polegar e três dedos estendidos. A variante ensinada no app não corresponde à referência consultada; precisa revisar imagem, texto e regra juntos.",
-    "method": "Inspeção visual do original e descrição; F/T comparados com referência brasileira. Sem certificação linguística."
+    "evidence": "Substituídos círculo ponta a ponta e emoji de OK por contato lateral externo, com três dedos estendidos. Imagem e descrição comparadas à prancha do Ministério do Turismo, p. 44. A webcam não avalia o lado de contato.",
+    "method": "Inspeção visual da imagem gerada e do WebP final, comparação com descrição PT/EN. Sem certificação linguística.",
+    "previousFinding": {
+      "fingerprint": "1929fa5d6925652f8e8c22e0b9425783c12e71ae746b9e9d5ed48a056f1b3deb",
+      "evidence": "Imagem e texto ensinam polegar e indicador fechando um círculo. A prancha brasileira do Ministério do Turismo (p.44) representa F com indicador flexionado em contato lateral com o polegar e três dedos estendidos. A variante ensinada no app não corresponde à referência consultada; precisa revisar imagem, texto e regra juntos.",
+      "severity": "critical"
+    },
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "34da06e1cd9b106499ccf1cb842332de6371ccbdc49ec811536c19c45a267149",
+    "reference": "https://www.gov.br/turismo/pt-br/centrais-de-conteudo-/publicacoes/turismo-acessivel/VOLUME_III_Bem_Atender_no_Turismo_Acessivel.pdf/@@display-file/file"
   },
   "T": {
-    "fingerprint": "9f032fef30a21841fa14e9dc6174cd4f013f39732da0db2678da9575525f4603",
+    "fingerprint": "15115190cf0149a545c8dcb422db2da0be0da57cb4b508047d82d8e650bbe682",
     "type": "image_text_mismatch",
     "severity": "high",
-    "evidence": "A imagem tem quatro dedos verticais unidos e polegar transversal sobre a palma. O texto diz polegar passando entre indicador e médio. A configuração visível não corresponde à descrição e tampouco à representação de T na prancha consultada.",
-    "method": "Inspeção visual do original e descrição; F/T comparados com referência brasileira. Sem certificação linguística."
+    "evidence": "Imagem e descrição agora têm indicador flexionado sobre o polegar na lateral interna, com outros três dedos estendidos, conforme a prancha do Ministério do Turismo, p. 44. A webcam não avalia o lado de contato.",
+    "method": "Inspeção visual da imagem gerada e do WebP final, comparação com descrição PT/EN. Sem certificação linguística.",
+    "previousFinding": {
+      "fingerprint": "9f032fef30a21841fa14e9dc6174cd4f013f39732da0db2678da9575525f4603",
+      "evidence": "A imagem tem quatro dedos verticais unidos e polegar transversal sobre a palma. O texto diz polegar passando entre indicador e médio. A configuração visível não corresponde à descrição e tampouco à representação de T na prancha consultada.",
+      "severity": "high"
+    },
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "313dd9502edc49a5eaaeb3462159c5158649bff4daf06484535489a6f277eab3",
+    "reference": "https://www.gov.br/turismo/pt-br/centrais-de-conteudo-/publicacoes/turismo-acessivel/VOLUME_III_Bem_Atender_no_Turismo_Acessivel.pdf/@@display-file/file"
   },
   "AUTISMO": {
-    "fingerprint": "200b675ca564a8ebfaa0096ac8238cb75664a6d475cb5f55732d2f5440168474",
+    "fingerprint": "43c8730a99cb93305887c3689309829b6daff0745bdff0ab60ba06f50cb589e4",
     "type": "image_text_mismatch",
     "severity": "high",
-    "evidence": "O texto pede mão em A (punho fechado). A imagem mostra dedos curvados afastados da palma, formando mão aberta/arredondada. Não corresponde à configuração descrita. Isto não valida qual sinal de autismo deve substituí-la.",
-    "method": "Inspeção visual do original e descrição; F/T comparados com referência brasileira. Sem certificação linguística."
+    "evidence": "Imagem e texto substituídos por duas mãos abertas com dedos separados e tamborilar, conforme variante da Gramática da Libras v.1, figura 12, p.139. Expressão neutra. Removida a indicação de mão em A. Execução e uso regional ainda precisam de validação linguística.",
+    "method": "Inspeção visual da imagem gerada e do WebP final, comparação com descrição PT/EN. Sem certificação linguística.",
+    "previousFinding": {
+      "fingerprint": "200b675ca564a8ebfaa0096ac8238cb75664a6d475cb5f55732d2f5440168474",
+      "evidence": "O texto pede mão em A (punho fechado). A imagem mostra dedos curvados afastados da palma, formando mão aberta/arredondada. Não corresponde à configuração descrita. Isto não valida qual sinal de autismo deve substituí-la.",
+      "severity": "high"
+    },
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "d8493ed35083b960d61cf7b52df6ca2a60b7360094ca80e70d5418e7be3ff18d",
+    "reference": "https://repositorio.ufsc.br/bitstream/handle/123456789/262318/Gram%C3%A1tica%20da%20Libras%20Volume%201%20Vers%C3%A3o%20Final%20com%20ISBN.pdf?isAllowed=y&sequence=1"
   },
   "TABLET": {
-    "fingerprint": "ad1ebd58fe683ccab2f5a89593533622fa01f3fa4dbcd5a9da1ddd034609c3e0",
+    "fingerprint": "a979175eea8d210005c517b1c93be77896dce9b56d715705eab6a5162c1c870b",
     "type": "physical_object",
     "severity": "high",
-    "evidence": "Um tablet preto físico é segurado pelas mãos. Isso viola o padrão de mãos vazias/mímica no ar solicitado para a Bia. O próprio texto atual também descreve segurar um tablet.",
-    "method": "Inspeção visual do original e descrição; F/T comparados com referência brasileira. Sem certificação linguística."
+    "evidence": "Removido tablet físico: mão de apoio vazia, palma para cima; indicador da outra mão toca a palma. Descrição PT/EN atualizada como representação didática de variante, sem alegação de padronização.",
+    "method": "Inspeção visual da imagem gerada e do WebP final, comparação com descrição PT/EN. Sem certificação linguística.",
+    "previousFinding": {
+      "fingerprint": "ad1ebd58fe683ccab2f5a89593533622fa01f3fa4dbcd5a9da1ddd034609c3e0",
+      "evidence": "Um tablet preto físico é segurado pelas mãos. Isso viola o padrão de mãos vazias/mímica no ar solicitado para a Bia. O próprio texto atual também descreve segurar um tablet.",
+      "severity": "high"
+    },
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "0378834816de06abd1e4308cca383d08ff413245f89b3fdf997afe56693f2e24"
   },
   "TARTARUGA": {
-    "fingerprint": "120e479865119ddc833d493d02e8a5ad42f02bd4f8382829a088ddec5f9b7dee",
+    "fingerprint": "7018f9a8058ccff268b5b861401560cc69812fc73d2374f070647376c8be885e",
     "type": "anatomy",
     "severity": "high",
-    "evidence": "O punho central sob a outra mão não tem ligação coerente com o braço esquerdo, que aparece descendo ao lado do corpo. Precisa refazer a anatomia; inspeção em WebP original.",
-    "method": "Inspeção visual do original e descrição; F/T comparados com referência brasileira. Sem certificação linguística."
+    "evidence": "Duas tentativas intermediárias rejeitadas pelo usuário não foram publicadas. Substituição em perspectiva lateral: um antebraço sobe ao punho; o outro liga-se à mão de cobertura acima, com punhos distinguíveis. Descrição PT/EN alinhada. Revisão anatômica visual não certifica execução linguística.",
+    "method": "Inspeção visual da imagem gerada e do WebP final, comparação com descrição PT/EN. Sem certificação linguística.",
+    "previousFinding": {
+      "fingerprint": "120e479865119ddc833d493d02e8a5ad42f02bd4f8382829a088ddec5f9b7dee",
+      "evidence": "O punho central sob a outra mão não tem ligação coerente com o braço esquerdo, que aparece descendo ao lado do corpo. Precisa refazer a anatomia; inspeção em WebP original.",
+      "severity": "high"
+    },
+    "status": "corrected_pending_linguistic_review",
+    "assetSha256": "414ed1acc062096a7cbee7075ed07acc80f268a03e8be826e3b1739d90acae6f"
   }
 }

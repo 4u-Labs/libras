@@ -512,7 +512,8 @@
         handedness: prog.handedness,
         onResult: (res) => {
           document.getElementById('eval-bar-fill').style.width = `${res.score}%`;
-          document.getElementById('eval-score-lbl').textContent = `${res.score}%`;
+          document.getElementById('eval-score-lbl').textContent = res.assessmentLimited
+            ? (lang === 'en' ? 'Visual practice' : 'Prática visual') : `${res.score}%`;
           tip.textContent = lang === 'en' ? res.tipEn : res.tipPt;
           tip.classList.toggle('ok', res.passed);
           if (res.passed) {
@@ -578,7 +579,7 @@
 
   // --- Tab 2: Kit de Boas-Vindas ---
   function getSignThumb(id) {
-    return `assets/signs-2d/${id === 'Ç' ? 'CEDILHA' : id}.webp?v=31`;
+    return `assets/signs-2d/${id === 'Ç' ? 'CEDILHA' : id}.webp?v=37`;
   }
   function mirrorCls() {
     return prog.handedness === 'left' ? 'mirror-left' : '';
