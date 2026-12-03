@@ -97,7 +97,7 @@ $v = max(
         <button type="button" class="home-action" id="btn-continue"><span class="action-icon" aria-hidden="true">🎓</span><span class="action-title" data-x-i18n="continue_title">Continuar aprendendo</span><span class="action-desc" id="continue-description">Retome de onde parou</span></button>
         <button type="button" class="home-action" id="btn-home-search"><span class="action-icon" aria-hidden="true">⌕</span><span class="action-title" data-x-i18n="find_title">Buscar um sinal</span><span class="action-desc" data-x-i18n="find_desc">Uma palavra, expressão ou abreviação</span></button>
         <button type="button" class="home-action" data-open-tab="bridge"><span class="action-icon" aria-hidden="true">✍️</span><span class="action-title" data-x-i18n="communicate_title">Comunicar agora</span><span class="action-desc" data-x-i18n="communicate_desc">Digite ou fale para ver os sinais</span></button>
-        <button type="button" class="home-action" data-open-tab="avatar3d"><span class="action-icon" aria-hidden="true">🧊</span><span class="action-title" data-x-i18n="avatar3d_home_title">Personagem 3D</span><span class="action-desc" data-x-i18n="avatar3d_home_desc">Veja 15 avatares 3D sinalizarem frases em tempo real</span></button>
+        <button type="button" class="home-action" data-open-tab="avatar3d"><span class="action-icon" aria-hidden="true">🧊</span><span class="action-title" data-x-i18n="avatar3d_home_title">Personagem 3D</span><span class="action-desc" data-x-i18n="avatar3d_home_desc">Veja 16 avatares 3D sinalizarem frases em tempo real</span></button>
       </div>
       <form id="home-search-form" class="home-search card" role="search">
         <label for="home-search" data-x-i18n="search_label">Qual sinal você procura?</label>
@@ -123,7 +123,7 @@ $v = max(
         <div class="section-heading">
           <div>
             <h1 data-x-i18n="avatar3d_title">Personagem 3D em Libras</h1>
-            <p class="muted" data-x-i18n="avatar3d_intro">Fale no microfone ou digite em português para ver 15 personagens 3D sinalizarem em Libras — 100% local no navegador.</p>
+            <p class="muted" data-x-i18n="avatar3d_intro">Fale no microfone ou digite em português para ver 16 personagens 3D sinalizarem em Libras — 100% local no navegador.</p>
           </div>
         </div>
       </div>
