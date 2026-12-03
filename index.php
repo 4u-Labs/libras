@@ -123,7 +123,7 @@ $v = max(
         <div class="section-heading">
           <div>
             <h1 data-x-i18n="avatar3d_title">Personagem 3D em Libras</h1>
-            <p class="muted" data-x-i18n="avatar3d_intro">Fale no microfone ou digite em português para ver 16 personagens 3D sinalizarem em Libras — 100% local no navegador.</p>
+            <p class="muted" data-x-i18n="avatar3d_intro">Fale no microfone ou digite em português para ver 16 personagens 3D sinalizarem em Libras. A tradução e o 3D rodam no navegador; o microfone usa o serviço de voz do navegador.</p>
           </div>
         </div>
       </div>

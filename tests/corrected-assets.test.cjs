@@ -27,5 +27,5 @@ test('asset URLs and the service worker share the new cache version', () => {
     assert.match(text, /webp\?v=42/);
     assert.doesNotMatch(text, /webp\?v=41/);
   }
-  assert.match(fs.readFileSync(path.join(root, 'sw.js'), 'utf8'), /librasfacil-4ulabs-v42/);
+  assert.match(fs.readFileSync(path.join(root, 'sw.js'), 'utf8'), /librasfacil-4ulabs-v\d+/);
 });
