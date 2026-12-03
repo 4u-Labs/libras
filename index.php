@@ -83,7 +83,7 @@ $v = max(
     <button type="button" class="tab-btn" id="tab-dict" data-tab="dict" role="tab" aria-selected="false" aria-controls="panel-dict" tabindex="-1">📖 <span data-x-i18n="search_tab">Buscar</span></button>
     <button type="button" class="tab-btn" id="tab-bridge" data-tab="bridge" role="tab" aria-selected="false" aria-controls="panel-bridge" tabindex="-1">✍️ <span data-x-i18n="communicate_tab">Comunicar</span></button>
     <button type="button" class="tab-btn" id="tab-library" data-tab="library" role="tab" aria-selected="false" aria-controls="panel-library" tabindex="-1">☆ <span data-x-i18n="library_tab">Biblioteca</span></button>
-    <button type="button" class="tab-btn" id="tab-avatar3d" data-tab="avatar3d" role="tab" aria-selected="false" aria-controls="panel-avatar3d" tabindex="-1">🧊 <span data-x-i18n="avatar3d_tab">Personagem 3D</span></button>
+    <button type="button" class="tab-btn" id="tab-avatar3d" data-tab="avatar3d" role="tab" aria-selected="false" aria-controls="panel-avatar3d" tabindex="-1">🧊 <span data-x-i18n="avatar3d_tab">Avatar 3D</span></button>
   </nav>
 
   <main class="main-wrap" id="main-content" tabindex="-1">
