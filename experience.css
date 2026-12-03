@@ -22,9 +22,10 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline-offs
 .eyebrow { color: #67e8f9; font-size: .78rem; letter-spacing: .13em; font-weight: 800; }
 .home-hero h1 { font-size: clamp(1.8rem, 3.3vw, 3rem); line-height: 1.15; margin: 12px 0; letter-spacing: -.035em; }
 .home-hero .muted { font-size: 1rem; }
-.home-actions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-bottom: 22px; }
+.home-actions { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 22px; }
 .home-action { border: 1px solid #28556b; border-radius: 18px; color: var(--text); padding: 24px; display: grid; gap: 8px; text-align: left; background: linear-gradient(135deg, #123345, #0b2230); cursor: pointer; }
 .home-action:first-child { border-color: #2dd4bf; background: linear-gradient(135deg,#123e43,#0b2936); }
+.home-action[data-open-tab="avatar3d"] { border-color: rgba(192, 132, 252, 0.55); background: linear-gradient(135deg, #1d2849, #0e2438); }
 .home-action:hover { border-color: #67e8f9; transform: translateY(-2px); }
 .action-icon { font-size: 1.6rem; }
 .action-title { font-size: 1.1rem; font-weight: 750; }
@@ -84,6 +85,7 @@ textarea { resize: vertical; line-height: 1.5; }
 .quiz-opt.wrong { border-width: 3px; border-style: dashed; }
 [role=tabpanel], [id] { scroll-margin-top: 20px; }
 @media (max-width: 900px) {
+  .home-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .home-action { padding: 18px; }
   .action-title { font-size: 1rem; }
 }
