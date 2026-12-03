@@ -166,6 +166,34 @@ $v = max(
     .bia-point strong { display: block; color: var(--teal-bright); font-size: 0.9rem; margin-bottom: 2px; }
     .bia-point span { display: block; color: #cbd5e1; font-size: 0.84rem; }
 
+    /* 3D Avatars Spotlight */
+    .avatar3d-grid {
+      display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 22px; align-items: center;
+      background: linear-gradient(145deg, rgba(19, 25, 48, 0.94), rgba(10, 26, 40, 0.96));
+      border: 1px solid rgba(192, 132, 252, 0.42); border-radius: 18px; padding: 20px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.42);
+    }
+    .avatar3d-portrait {
+      background: #0b1628; border: 1px solid rgba(192, 132, 252, 0.48);
+      border-radius: 14px; padding: 10px; text-align: center;
+    }
+    .avatar3d-portrait img {
+      width: 100%; max-height: 360px; object-fit: cover; border-radius: 10px; display: block;
+    }
+    .avatar3d-badge {
+      display: inline-block; margin-top: 8px; padding: 4px 12px; border-radius: 999px;
+      background: rgba(192, 132, 252, 0.16); border: 1px solid rgba(192, 132, 252, 0.45);
+      color: #e9d5ff; font-size: 0.78rem; font-weight: 700;
+    }
+    .avatar3d-chips {
+      display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; justify-content: center;
+    }
+    .avatar3d-chip {
+      font-size: 0.75rem; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+      background: rgba(13, 33, 45, 0.9); border: 1px solid var(--border); color: #e2e8f0;
+    }
+    .avatar3d-cta { margin-top: 14px; }
+
     /* Local AI Pipeline */
     .ai-flow {
       display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px;
@@ -219,7 +247,7 @@ $v = max(
 
     @media (max-width: 900px) {
       .hero { grid-template-columns: 1fr; padding: 26px 0 18px; }
-      .bia-grid { grid-template-columns: 1fr; padding: 14px; }
+      .bia-grid, .avatar3d-grid { grid-template-columns: 1fr; padding: 14px; }
       .grid-3 { grid-template-columns: 1fr; }
       .grid-4 { grid-template-columns: 1fr 1fr; }
     }
@@ -246,11 +274,12 @@ $v = max(
   <main class="wrap">
     <section class="hero">
       <div>
-        <span class="eyebrow" data-i18n="eyebrow">🤟 100% Gratuito • 1.713 Sinais com a Bia (Estilo Pixar) &amp; IA Local</span>
-        <h1 data-i18n-html="hero_title">Aprenda <span>Libras de verdade</span> com o carisma da Bia e IA local na webcam</h1>
-        <p class="hero-sub" data-i18n="hero_sub">Esqueça bonecos 3D frios e apps engessados cheios de anúncios. Com visual estilo Pixar 3D cheio de carisma, a Bia ensina 1.713 sinais em 58 trilhas atuais que encantam crianças, jovens, famílias e idosos — enquanto nossa IA MediaPipe corrige seus dedos direto no navegador, sem gravar vídeo.</p>
+        <span class="eyebrow" data-i18n="eyebrow">🤟 100% Gratuito • 1.713 Sinais com a Bia + 15 Personagens 3D &amp; IA Local</span>
+        <h1 data-i18n-html="hero_title">Aprenda <span>Libras de verdade</span> com a Bia, 15 Personagens 3D e IA local na webcam</h1>
+        <p class="hero-sub" data-i18n="hero_sub">Aprenda 1.713 sinais em 58 trilhas com as ilustrações carismáticas da Bia, pratique na webcam com IA MediaPipe 100% local e veja frases inteiras ganharem vida com 15 personagens 3D animados (como Vovó Clarice, Demolidor, Maradona e Nina) — tudo grátis e sem anúncios.</p>
         <div class="hero-ctas">
           <a href="./" class="btn-pill btn-cta" data-i18n="cta_main">🚀 Começar Agora — É Grátis</a>
+          <a href="#personagens-3d" class="btn-pill" data-i18n="cta_3d">🧊 Personagens 3D</a>
           <a href="#ia-local" class="btn-pill" data-i18n="cta_ai">🤖 Como funciona a IA</a>
           <a href="#comparativo" class="btn-pill" data-i18n="cta_cmp">⚡ Ver Comparativo</a>
         </div>
@@ -288,7 +317,7 @@ $v = max(
         <div class="bia-copy">
           <span class="eyebrow" data-i18n="bia_eyebrow">✨ Estilo Pixar 3D • Carisma, Clareza &amp; Didática Viva</span>
           <h2 data-i18n="bia_title">Conheça a Bia: carisma estilo Pixar para aprender com alegria</h2>
-          <p data-i18n="bia_desc">Em vez de avatares robóticos e sem vida, a Bia traz o brilho e a expressividade da animação estilo Pixar para guiar você por 1.713 sinais em 58 trilhas — tornando o aprendizado leve, jovial e envolvente para crianças, adolescentes, adultos e idosos.</p>
+          <p data-i18n="bia_desc">A Bia traz o brilho e a expressividade da animação estilo Pixar para guiar você por 1.713 sinais em 58 trilhas — tornando o aprendizado leve, jovial e envolvente para crianças, adolescentes, adultos e idosos.</p>
           <div class="bia-points">
             <div class="bia-point">
               <strong data-i18n="bia_p1_t">😊 Expressões faciais cheias de vida</strong>
@@ -302,6 +331,48 @@ $v = max(
               <strong data-i18n="bia_p3_t">✋ 100% inclusiva: Destro e Canhoto</strong>
               <span data-i18n="bia_p3_d">Com 1 toque no topo do app, a Bia espelha todos os 1.713 sinais, o Soletrador de Nomes e as cartilhas A4 para quem sinaliza com a mão esquerda.</span>
             </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="personagens-3d" class="sec">
+      <div class="avatar3d-grid">
+        <div class="bia-copy">
+          <span class="eyebrow" data-i18n="a3d_eyebrow">🧊 Novo • Tradutor em 3D com 15 Personagens &amp; 5 Dedos</span>
+          <h2 data-i18n="a3d_title">Personagens 3D em tempo real: fale ou digite e veja acontecer</h2>
+          <p data-i18n="a3d_desc">Além das 1.713 ilustrações da Bia, o Libras Fácil agora conta com uma aba dedicada de Personagem 3D. Você escolhe entre 15 personagens — do estilo sério ao bem-humorado como o Demolidor, Vovó Clarice, Maradona, Nina e Policial — para ver frases inteiras sinalizadas no navegador.</p>
+          <div class="bia-points">
+            <div class="bia-point">
+              <strong data-i18n="a3d_p1_t">🎬 Movimento contínuo entre sinais (Voz &amp; Texto)</strong>
+              <span data-i18n="a3d_p1_d">Ver a transição real dos braços e dos 5 dedos no espaço ajuda a compreender frases completas em sequência — inclusive entendendo abreviações como vc, tb e obg e ajustando a velocidade de 0,5× a 2×.</span>
+            </div>
+            <div class="bia-point">
+              <strong data-i18n="a3d_p2_t">😄 Humor, diversidade e alto contraste nas mãos</strong>
+              <span data-i18n="a3d_p2_d">Personagens carismáticos como Demolidor, Vovó Clarice, Maradona, Nina, Policial e Mago deixam o estudo mais divertido para crianças e escolas, com cores pensadas para destacar bem as mãos.</span>
+            </div>
+            <div class="bia-point">
+              <strong data-i18n="a3d_p3_t">⚡ 100% local no navegador e leve sob demanda</strong>
+              <span data-i18n="a3d_p3_d">A tradução para glosa e a animação 3D rodam no seu dispositivo sem enviar textos para servidores externos — e cada modelo 3D só é carregado quando você abre a aba Personagem 3D.</span>
+            </div>
+          </div>
+          <div class="avatar3d-cta">
+            <a href="./?tab=avatar3d" class="btn-pill btn-cta" data-i18n="a3d_cta">🧊 Testar os 15 Personagens 3D Agora</a>
+          </div>
+        </div>
+        <div class="bia-stage">
+          <div class="avatar3d-portrait">
+            <img src="assets/demolidor-3d.webp?v=<?php echo $v; ?>" alt="Demolidor — Personagem 3D do Libras Fácil" />
+            <span class="avatar3d-badge" data-i18n="a3d_badge">🤼 Demolidor • Um dos 15 Personagens 3D do Libras Fácil</span>
+          </div>
+          <div class="avatar3d-chips">
+            <span class="avatar3d-chip" data-i18n="a3d_c1">👵 Vovó Clarice</span>
+            <span class="avatar3d-chip" data-i18n="a3d_c2">🤼 Demolidor</span>
+            <span class="avatar3d-chip" data-i18n="a3d_c3">🚓 Policial</span>
+            <span class="avatar3d-chip" data-i18n="a3d_c4">🧙 Mago</span>
+            <span class="avatar3d-chip" data-i18n="a3d_c5">👷 Engenheiro</span>
+            <span class="avatar3d-chip" data-i18n="a3d_c6">⚽ Maradona</span>
+            <span class="avatar3d-chip" data-i18n="a3d_c7">🎀 Nina &amp; +8</span>
           </div>
         </div>
       </div>
@@ -353,7 +424,7 @@ $v = max(
             <tr>
               <th data-i18n="c_crit">Recurso</th>
               <th class="hi">🤟 Libras Fácil (4u-Labs)</th>
-              <th data-i18n="c_trad">Apps Tradicionais / Avatares 3D</th>
+              <th data-i18n="c_trad">Apps Tradicionais</th>
             </tr>
           </thead>
           <tbody>
@@ -363,9 +434,9 @@ $v = max(
               <td data-i18n="r1_b">❌ Planos pagos, limites diários e propagandas</td>
             </tr>
             <tr>
-              <td data-i18n="r2_k">Clareza das Mãos</td>
-              <td class="hi" data-i18n="r2_a">✅ 1.713 ilustrações estilo Pixar + setas de movimento</td>
-              <td data-i18n="r2_b">⚠️ Avatares 3D rígidos e frios com dedos difíceis de ler</td>
+              <td data-i18n="r2_k">Didática &amp; 3D</td>
+              <td class="hi" data-i18n="r2_a">✅ 1.713 ilustrações da Bia + 15 Personagens 3D (5 dedos)</td>
+              <td data-i18n="r2_b">⚠️ Apenas boneco único rígido ou sem ilustrações didáticas</td>
             </tr>
             <tr>
               <td data-i18n="r3_k">Correção por Câmera</td>
@@ -379,7 +450,7 @@ $v = max(
             </tr>
             <tr>
               <td data-i18n="r5_k">Ferramentas Extras</td>
-              <td class="hi" data-i18n="r5_a">✅ Soletrador PNG, Voz, Kit WhatsApp, Memória e A4</td>
+              <td class="hi" data-i18n="r5_a">✅ Voz/Texto → 3D, Soletrador PNG, Kit WhatsApp e A4</td>
               <td data-i18n="r5_b">❌ Apenas dicionário ou lições lineares</td>
             </tr>
             <tr>
@@ -446,6 +517,7 @@ $v = max(
         <div class="faq-item"><strong data-i18n="q2">Minha câmera é gravada ou enviada para algum servidor?</strong><p data-i18n="a2">Nunca. A inteligência artificial (MediaPipe) roda integralmente dentro do seu próprio navegador.</p></div>
         <div class="faq-item"><strong data-i18n="q3">Funciona no celular sem webcam ou sem internet?</strong><p data-i18n="a3">Sim! Você pode usar o modo Sem Câmera, o Jogo da Memória, o Soletrador e instalar como aplicativo (PWA) para usar offline.</p></div>
         <div class="faq-item"><strong data-i18n="q4">E se eu for canhoto(a)?</strong><p data-i18n="a4">Basta tocar no botão Destro / Canhoto no topo: todas as ilustrações, o Soletrador, as cartilhas A4 e a IA da webcam espelham na hora.</p></div>
+        <div class="faq-item"><strong data-i18n="q5">Como funcionam os Personagens 3D? Eles deixam o app pesado?</strong><p data-i18n="a5">Não! Os modelos 3D só são carregados sob demanda quando você abre a aba Personagem 3D (apenas o personagem escolhido), com tradução local de frases, controle de velocidade e 5 dedos articulados.</p></div>
       </div>
     </section>
 
@@ -485,10 +557,11 @@ $v = max(
       const T = {
         pt: {
           nav_open: '🚀 Abrir App Grátis',
-          eyebrow: '🤟 100% Gratuito • 1.713 Sinais com a Bia (Estilo Pixar) & IA Local',
-          hero_title: 'Aprenda <span>Libras de verdade</span> com o carisma da Bia e IA local na webcam',
-          hero_sub: 'Esqueça bonecos 3D frios e apps engessados cheios de anúncios. Com visual estilo Pixar 3D cheio de carisma, a Bia ensina 1.713 sinais em 58 trilhas atuais que encantam crianças, jovens, famílias e idosos — enquanto nossa IA MediaPipe corrige seus dedos direto no navegador, sem gravar vídeo.',
+          eyebrow: '🤟 100% Gratuito • 1.713 Sinais com a Bia + 15 Personagens 3D & IA Local',
+          hero_title: 'Aprenda <span>Libras de verdade</span> com a Bia, 15 Personagens 3D e IA local na webcam',
+          hero_sub: 'Aprenda 1.713 sinais em 58 trilhas com as ilustrações carismáticas da Bia, pratique na webcam com IA MediaPipe 100% local e veja frases inteiras ganharem vida com 15 personagens 3D animados (como Vovó Clarice, Demolidor, Maradona e Nina) — tudo grátis e sem anúncios.',
           cta_main: '🚀 Começar Agora — É Grátis',
+          cta_3d: '🧊 Personagens 3D',
           cta_ai: '🤖 Como funciona a IA',
           cta_cmp: '⚡ Ver Comparativo',
           t1: '🔒 Zero envio de vídeo', t2: '💸 100% Gratuito & Sem Ads', t3: '📱 PWA Offline (61,1 MB)', t4: '✋ Destro & Canhoto',
@@ -497,13 +570,25 @@ $v = max(
           bia_m1: 'Gratidão', bia_m2: 'Empatia', bia_m3: 'Clareza',
           bia_eyebrow: '✨ Estilo Pixar 3D • Carisma, Clareza & Didática Viva',
           bia_title: 'Conheça a Bia: carisma estilo Pixar para aprender com alegria',
-          bia_desc: 'Em vez de avatares robóticos e sem vida, a Bia traz o brilho e a expressividade da animação estilo Pixar para guiar você por 1.713 sinais em 58 trilhas — tornando o aprendizado leve, jovial e envolvente para crianças, adolescentes, adultos e idosos.',
+          bia_desc: 'A Bia traz o brilho e a expressividade da animação estilo Pixar para guiar você por 1.713 sinais em 58 trilhas — tornando o aprendizado leve, jovial e envolvente para crianças, adolescentes, adultos e idosos.',
           bia_p1_t: '😊 Expressões faciais cheias de vida',
           bia_p1_d: 'Na Libras, o rosto faz parte da gramática. O traço Pixar da Bia transmite empatia, humor, pergunta e surpresa com clareza imediata.',
           bia_p2_t: '🖐️ Dedos nítidos + setas em 58 trilhas',
           bia_p2_d: 'Cada ilustração destaca os 5 dedos e a direção do movimento em temas que vão do Alfabeto e Saúde até IA, Futebol, Animais e Astronomia.',
           bia_p3_t: '✋ 100% inclusiva: Destro e Canhoto',
           bia_p3_d: 'Com 1 toque no topo do app, a Bia espelha todos os 1.713 sinais, o Soletrador de Nomes e as cartilhas A4 para quem sinaliza com a mão esquerda.',
+          a3d_eyebrow: '🧊 Novo • Tradutor em 3D com 15 Personagens & 5 Dedos',
+          a3d_title: 'Personagens 3D em tempo real: fale ou digite e veja acontecer',
+          a3d_desc: 'Além das 1.713 ilustrações da Bia, o Libras Fácil agora conta com uma aba dedicada de Personagem 3D. Você escolhe entre 15 personagens — do estilo sério ao bem-humorado como o Demolidor, Vovó Clarice, Maradona, Nina e Policial — para ver frases inteiras sinalizadas no navegador.',
+          a3d_p1_t: '🎬 Movimento contínuo entre sinais (Voz & Texto)',
+          a3d_p1_d: 'Ver a transição real dos braços e dos 5 dedos no espaço ajuda a compreender frases completas em sequência — inclusive entendendo abreviações como vc, tb e obg e ajustando a velocidade de 0,5× a 2×.',
+          a3d_p2_t: '😄 Humor, diversidade e alto contraste nas mãos',
+          a3d_p2_d: 'Personagens carismáticos como Demolidor, Vovó Clarice, Maradona, Nina, Policial e Mago deixam o estudo mais divertido para crianças e escolas, com cores pensadas para destacar bem as mãos.',
+          a3d_p3_t: '⚡ 100% local no navegador e leve sob demanda',
+          a3d_p3_d: 'A tradução para glosa e a animação 3D rodam no seu dispositivo sem enviar textos para servidores externos — e cada modelo 3D só é carregado quando você abre a aba Personagem 3D.',
+          a3d_cta: '🧊 Testar os 15 Personagens 3D Agora',
+          a3d_badge: '🤼 Demolidor • Um dos 15 Personagens 3D do Libras Fácil',
+          a3d_c1: '👵 Vovó Clarice', a3d_c2: '🤼 Demolidor', a3d_c3: '🚓 Policial', a3d_c4: '🧙 Mago', a3d_c5: '👷 Engenheiro', a3d_c6: '⚽ Maradona', a3d_c7: '🎀 Nina & +8',
           ai_eyebrow: '🤖 Visão Computacional MediaPipe • Zero Nuvem',
           ai_title: 'Inteligência Artificial 100% Local na Webcam',
           ai_sub: 'Sua câmera nunca sai do seu dispositivo. O navegador analisa seus movimentos em tempo real e orienta dedo por dedo com privacidade absoluta.',
@@ -521,12 +606,12 @@ $v = max(
           ai_c4_d: 'Nenhum frame da sua câmera sai do aparelho. Sem servidor externo, sem fila, sem latência e funciona até offline no PWA.',
           cmp_title: 'Por que o Libras Fácil supera os apps comuns?',
           cmp_sub: 'Compare lado a lado antes de escolher onde estudar ou ensinar Libras.',
-          c_crit: 'Recurso', c_trad: 'Apps Tradicionais / Avatares 3D',
+          c_crit: 'Recurso', c_trad: 'Apps Tradicionais',
           r1_k: 'Preço & Cadastro', r1_a: '✅ 100% Gratuito, sem conta e sem anúncios', r1_b: '❌ Planos pagos, limites diários e propagandas',
-          r2_k: 'Clareza das Mãos', r2_a: '✅ 1.713 ilustrações estilo Pixar + setas de movimento', r2_b: '⚠️ Avatares 3D rígidos e frios com dedos difíceis de ler',
+          r2_k: 'Didática & 3D', r2_a: '✅ 1.713 ilustrações da Bia + 15 Personagens 3D (5 dedos)', r2_b: '⚠️ Apenas boneco único rígido ou sem ilustrações didáticas',
           r3_k: 'Correção por Câmera', r3_a: '✅ MediaPipe IA 100% local (esqueleto dedo a dedo)', r3_b: '❌ Só vídeo passivo ou envio de câmera para nuvem',
           r4_k: 'Destro & Canhoto', r4_a: '✅ Espelhamento instantâneo (visual + webcam)', r4_b: '❌ Quase sempre fixo apenas para destros',
-          r5_k: 'Ferramentas Extras', r5_a: '✅ Soletrador PNG, Voz, Kit WhatsApp, Memória e A4', r5_b: '❌ Apenas dicionário ou lições lineares',
+          r5_k: 'Ferramentas Extras', r5_a: '✅ Voz/Texto → 3D, Soletrador PNG, Kit WhatsApp e A4', r5_b: '❌ Apenas dicionário ou lições lineares',
           r6_k: 'Offline & Leveza', r6_a: '✅ PWA instalável (~61,1 MB totais)', r6_b: '❌ Apps pesados (80–300 MB) dependentes de internet',
           feat_title: 'Tudo em um único lugar, pronto para usar',
           feat_sub: 'Projetado para ser simples para iniciantes e poderoso para famílias e escolas.',
@@ -546,6 +631,7 @@ $v = max(
           q2: 'Minha câmera é gravada ou enviada para algum servidor?', a2: 'Nunca. A inteligência artificial (MediaPipe) roda integralmente dentro do seu próprio navegador.',
           q3: 'Funciona no celular sem webcam ou sem internet?', a3: 'Sim! Você pode usar o modo Sem Câmera, o Jogo da Memória, o Soletrador e instalar como aplicativo (PWA) para usar offline.',
           q4: 'E se eu for canhoto(a)?', a4: 'Basta tocar no botão Destro / Canhoto no topo: todas as ilustrações, o Soletrador, as cartilhas A4 e a IA da webcam espelham na hora.',
+          q5: 'Como funcionam os Personagens 3D? Eles deixam o app pesado?', a5: 'Não! Os modelos 3D só são carregados sob demanda quando você abre a aba Personagem 3D (apenas o personagem escolhido), com tradução local de frases, controle de velocidade e 5 dedos articulados.',
           cta_end_t: 'Pronto para aprender seus primeiros sinais em 2 minutos?',
           cta_end_d: 'Abra agora direto no navegador — sem downloads pesados, sem login e 100% privado.',
           cta_end_b: '🤟 Acessar o Libras Fácil Agora',
@@ -553,10 +639,11 @@ $v = max(
         },
         en: {
           nav_open: '🚀 Open Free App',
-          eyebrow: '🤟 100% Free • 1,713 Signs with Pixar-Style Bia & Local AI',
-          hero_title: 'Learn <span>Brazilian Sign Language</span> with charismatic Bia &amp; local webcam AI',
-          hero_sub: 'Skip stiff, lifeless 3D bots and ad-heavy apps. With vibrant Pixar-style 3D charisma, Bia teaches 1,713 signs across 58 modern trails made for kids, teens, families, and seniors — while local MediaPipe AI coaches your fingers in your browser with zero video uploads.',
+          eyebrow: '🤟 100% Free • 1,713 Signs with Bia + 15 3D Characters & Local AI',
+          hero_title: 'Learn <span>Brazilian Sign Language</span> with Bia, 15 3D Characters &amp; local webcam AI',
+          hero_sub: 'Learn 1,713 signs across 58 trails with Bia’s vibrant Pixar-style illustrations, practice with 100% local MediaPipe webcam AI, and watch full sentences come alive with 15 animated 3D characters (including Grandma Clarice, Demolidor, Maradona, and Nina) — free and ad-free.',
           cta_main: '🚀 Start Learning Free',
+          cta_3d: '🧊 3D Characters',
           cta_ai: '🤖 How the AI Works',
           cta_cmp: '⚡ See Comparison',
           t1: '🔒 Zero video uploads', t2: '💸 100% Free & Ad-Free', t3: '📱 Offline PWA (61.1 MB)', t4: '✋ Right & Left-Handed',
@@ -565,13 +652,25 @@ $v = max(
           bia_m1: 'Gratitude', bia_m2: 'Empathy', bia_m3: 'Clarity',
           bia_eyebrow: '✨ Pixar-Style 3D • Charisma, Clarity & Living Pedagogy',
           bia_title: 'Meet Bia: Pixar-style charisma that makes learning joyful',
-          bia_desc: 'Instead of cold robotic rigs, Bia brings the warmth and expressiveness of Pixar-style animation to 1,713 signs across 58 trails — keeping learning modern, engaging, and fun for kids, teens, adults, and seniors.',
+          bia_desc: 'Bia brings the warmth and expressiveness of Pixar-style animation to 1,713 signs across 58 trails — keeping learning modern, engaging, and fun for kids, teens, adults, and seniors.',
           bia_p1_t: '😊 Expressive facial grammar full of life',
           bia_p1_d: 'In Libras, facial expression is grammar. Bia’s Pixar-style expressiveness conveys warmth, questions, humor, and empathy clearly.',
           bia_p2_t: '🖐️ Crisp fingers + arrows across 58 trails',
           bia_p2_d: 'Every illustration highlights all 5 fingers and gesture flow across topics from Alphabet & Health to AI, Soccer, Animals, and Space.',
           bia_p3_t: '✋ 100% inclusive: Right & Left-Handed',
           bia_p3_d: 'With one tap at the top, Bia mirrors all 1,713 signs, the Name Speller, and printable A4 sheets for left-handed signers.',
+          a3d_eyebrow: '🧊 New • Real-Time 3D Translator with 15 Characters & 5 Fingers',
+          a3d_title: 'Real-time 3D Characters: speak or type and watch them sign',
+          a3d_desc: 'Alongside Bia’s 1,713 illustrations, Libras Fácil now includes a dedicated 3D Character tab. Pick from 15 characters — from everyday profiles to fun ones like Demolidor, Grandma Clarice, Maradona, Nina, and Police Officer — to see full Portuguese sentences signed live in your browser.',
+          a3d_p1_t: '🎬 Continuous 3D transitions (Voice & Text)',
+          a3d_p1_d: 'Seeing real arm paths and all 5 articulated fingers connect across signs makes full sentences much easier to follow — with slang/typo normalization and speed control from 0.5× to 2×.',
+          a3d_p2_t: '😄 Humor, diversity & high hand contrast',
+          a3d_p2_d: 'Charismatic characters like Demolidor, Grandma Clarice, Maradona, Nina, Police Officer, and Wizard make practice memorable for kids and classrooms, with outfits tuned for clear hand visibility.',
+          a3d_p3_t: '⚡ 100% local in the browser & lazy-loaded',
+          a3d_p3_d: 'Gloss translation and 3D rendering run locally on your device without sending sentences to external servers — and each 3D model only loads when you open the 3D Character tab.',
+          a3d_cta: '🧊 Try All 15 3D Characters Now',
+          a3d_badge: '🤼 Demolidor • One of 15 3D Characters in Libras Fácil',
+          a3d_c1: '👵 Grandma Clarice', a3d_c2: '🤼 Demolidor', a3d_c3: '🚓 Police Officer', a3d_c4: '🧙 Wizard', a3d_c5: '👷 Engineer', a3d_c6: '⚽ Maradona', a3d_c7: '🎀 Nina & +8',
           ai_eyebrow: '🤖 MediaPipe Computer Vision • Zero Cloud',
           ai_title: '100% On-Device Webcam Artificial Intelligence',
           ai_sub: 'Your camera never leaves your device. Your browser analyzes hand poses in real time and guides you finger by finger with complete privacy.',
@@ -589,12 +688,12 @@ $v = max(
           ai_c4_d: 'Not a single frame leaves your device. No external servers, no queue, zero upload lag, and works offline in the PWA.',
           cmp_title: 'Why Libras Fácil stands out',
           cmp_sub: 'Compare side by side before choosing where to learn or teach Libras.',
-          c_crit: 'Feature', c_trad: 'Typical Apps / 3D Avatars',
+          c_crit: 'Feature', c_trad: 'Typical Apps',
           r1_k: 'Price & Account', r1_a: '✅ 100% Free, no sign-up, zero ads', r1_b: '❌ Paid tiers, daily limits, and ads',
-          r2_k: 'Hand Clarity', r2_a: '✅ 1,713 Pixar-style illustrations + motion arrows', r2_b: '⚠️ Stiff, cold 3D rigs with hard-to-read fingers',
+          r2_k: 'Visuals & 3D', r2_a: '✅ 1,713 Bia illustrations + 15 3D Characters (5 fingers)', r2_b: '⚠️ Single stiff bot only or no teaching illustrations',
           r3_k: 'Camera Coaching', r3_a: '✅ 100% local MediaPipe AI (finger-by-finger)', r3_b: '❌ Passive video only or cloud uploads',
           r4_k: 'Right / Left-Handed', r4_a: '✅ Instant mirroring (visuals + webcam AI)', r4_b: '❌ Usually fixed right-handed only',
-          r5_k: 'Extra Tools', r5_a: '✅ Name Speller PNG, Voice, Kits, Memory & A4', r5_b: '❌ Basic dictionary or linear lessons only',
+          r5_k: 'Extra Tools', r5_a: '✅ Voice/Text → 3D, Speller PNG, Kits & A4', r5_b: '❌ Basic dictionary or linear lessons only',
           r6_k: 'Offline & Size', r6_a: '✅ Installable PWA (~61.1 MB total)', r6_b: '❌ Heavy 80–300 MB apps needing constant data',
           feat_title: 'Everything in one clean, fast web app',
           feat_sub: 'Built to be effortless for beginners and powerful for families and schools.',
@@ -614,6 +713,7 @@ $v = max(
           q2: 'Is my webcam recorded or sent to a server?', a2: 'Never. MediaPipe AI runs strictly inside your browser on your own device.',
           q3: 'Does it work on mobile without a camera or offline?', a3: 'Yes! Use No-Camera mode, the Memory Game, the Speller, or install as an offline PWA.',
           q4: 'What if I am left-handed?', a4: 'Tap Left-Handed in the app header: every illustration, speller card, A4 sheet, and webcam AI mirrors instantly.',
+          q5: 'How do the 3D Characters work? Do they slow down mobile?', a5: 'Not at all! 3D models only load on demand when you open the 3D Character tab (only the chosen character), with local translation, speed control, and 5 articulated fingers.',
           cta_end_t: 'Ready to learn your first signs in 2 minutes?',
           cta_end_d: 'Open directly in your browser — no heavy downloads, no login, 100% private.',
           cta_end_b: '🤟 Open Libras Fácil Now',

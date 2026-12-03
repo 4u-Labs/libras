@@ -938,6 +938,7 @@
     }
     if (tabId === 'home') experience?.updateHome();
     if (tabId === 'library') experience?.renderLibrary();
+    if (tabId === 'avatar3d') experience?.mountAvatar3d?.();
     if (tabId === 'bridge') renderSpeller();
     if (tabId === 'l2') renderL2Exercise();
     if (tabId === 'arcade' && !arcTarget) nextArcadeRound();
@@ -2263,6 +2264,7 @@
   const params = new URLSearchParams(window.location.search);
   const kitParam = params.get('kit');
   const chalParam = params.get('challenge');
+  const tabParam = params.get('tab');
 
   applyTranslations();
   renderSpeller();
@@ -2280,5 +2282,7 @@
     document.getElementById('context-banner-text').textContent = `🏆 ${lang === 'en' ? 'Family Challenge! Beat' : 'Desafio em Família! Tente bater'} ${chalParam} pts!`;
     document.getElementById('context-banner').hidden = false;
     switchTab('arcade');
+  } else if (tabParam === 'avatar3d') {
+    switchTab('avatar3d');
   }
 })();

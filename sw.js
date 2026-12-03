@@ -46,6 +46,7 @@ self.addEventListener('fetch', (event) => {
   if (url.origin !== self.location.origin) return;
   // Session tokens and support reports must never enter the offline cache.
   if (url.pathname.endsWith('/report.php')) return;
+  if (url.pathname.endsWith('.vrm')) return;
 
   event.respondWith(
     fetch(event.request)

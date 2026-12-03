@@ -83,6 +83,7 @@ $v = max(
     <button type="button" class="tab-btn" id="tab-dict" data-tab="dict" role="tab" aria-selected="false" aria-controls="panel-dict" tabindex="-1">📖 <span data-x-i18n="search_tab">Buscar</span></button>
     <button type="button" class="tab-btn" id="tab-bridge" data-tab="bridge" role="tab" aria-selected="false" aria-controls="panel-bridge" tabindex="-1">✍️ <span data-x-i18n="communicate_tab">Comunicar</span></button>
     <button type="button" class="tab-btn" id="tab-library" data-tab="library" role="tab" aria-selected="false" aria-controls="panel-library" tabindex="-1">☆ <span data-x-i18n="library_tab">Biblioteca</span></button>
+    <button type="button" class="tab-btn" id="tab-avatar3d" data-tab="avatar3d" role="tab" aria-selected="false" aria-controls="panel-avatar3d" tabindex="-1">🧊 <span data-x-i18n="avatar3d_tab">Personagem 3D</span></button>
   </nav>
 
   <main class="main-wrap" id="main-content" tabindex="-1">
@@ -114,6 +115,19 @@ $v = max(
         <div id="library-signs" class="dict-grid"></div>
         <button type="button" id="btn-library-more" class="mini-btn" data-x-i18n="load_more" hidden>Carregar mais</button>
         <p id="library-feedback" class="status-message" role="status"></p>
+      </div>
+    </section>
+    <section id="panel-avatar3d" class="tab-panel" role="tabpanel" aria-labelledby="tab-avatar3d" hidden>
+      <div class="avatar3d-header card">
+        <div class="section-heading">
+          <div>
+            <h1 data-x-i18n="avatar3d_title">Personagem 3D em Libras</h1>
+            <p class="muted" data-x-i18n="avatar3d_intro">Fale no microfone ou digite em português para ver 15 personagens 3D sinalizarem em Libras — 100% local no navegador.</p>
+          </div>
+        </div>
+      </div>
+      <div class="avatar3d-shell">
+        <iframe id="avatar3d-frame" class="avatar3d-frame" data-src="3d/index.html?embed=libras" title="Personagem 3D em Libras" allow="microphone"></iframe>
       </div>
     </section>
     <!-- TAB 1: APRENDER -->
@@ -174,6 +188,7 @@ $v = max(
           <div class="sign-tools" aria-label="Ações do sinal / Sign actions">
             <button type="button" id="btn-favorite-sign" class="mini-btn" aria-pressed="false" data-x-i18n="favorite_add">☆ Favoritar</button>
             <button type="button" id="btn-collection-sign" class="mini-btn" data-x-i18n="add_collection">＋ Coleção</button>
+            <button type="button" id="btn-sign-3d" class="mini-btn" data-x-i18n="view_in_3d">🧊 Ver em 3D</button>
             <button type="button" id="btn-report-sign" class="mini-btn" data-x-i18n="report_problem">Reportar problema</button>
           </div>
           <div class="params-grid" id="params-grid">

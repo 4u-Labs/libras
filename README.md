@@ -9,6 +9,7 @@ Plataforma web gratuita, open-source e bilíngue (**PT-BR / EN**) para aprender 
 
 ## Recursos Principais
 - **Ilustrações Didáticas de Alta Clareza:** Sinais em estilo Pixar com setas de movimento, expressões faciais gramaticais, zoom e espelhamento instantâneo para Destro/Canhoto.
+- **Personagem 3D em Tempo Real (15 Avatares VRM 1.0):** Aba dedicada e carregada sob demanda com 15 personagens de 5 dedos articulados (*Vovó Clarice*, *Demolidor*, *Policial*, *Maradona*, *Nina*, entre outros), tradução local com corretor de abreviações (`vc`, `tb`, `obg`), velocidade constante configurável (`0,5×–2×`) e botão *Ver em 3D* nos sinais (baseado em [AutoLibras](https://github.com/lucas-arantes/autolibras-tradutor) MIT + pacote `autolibras-sinais` GPL-3.0).
 - **IA 100% Local na Webcam (Zero-Cloud):** Rastreamento de 21 pontos da mão + expressões faciais diretamente no navegador; nenhuma imagem ou vídeo sai do dispositivo.
 - **Feedback Cirúrgico Dedo a Dedo:** Esqueleto sobreposto em verde/vermelho indicando exatamente qual dedo, orientação ou movimento ajustar.
 - **1.713 sinais em 58 trilhas:** Alfabeto e números, cotidiano, cidadania, países, animais, esportes e as novas trilhas Política & História, Música & Instrumentos e Heróis & Astrologia.

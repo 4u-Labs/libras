@@ -5,6 +5,7 @@
     pt: {
       support_privacy: 'Ao enviar, sua mensagem, nome e e-mail serão enviados para fbr4g4@gmail.com para atendimento. Não inclua dados sensíveis. Requer internet.', support_sent: 'Mensagem recebida pelo servidor de e-mail. Obrigado! Referência: ', support_title: 'Fale com o suporte', support_intro: 'Envie sua dúvida, sugestão ou problema com o aplicativo.', name_label: 'Seu nome', email_label: 'E-mail para resposta', support_message: 'Mensagem', send_message: 'Enviar mensagem',
       more_tools: 'Mais ferramentas', home_tab: 'Início', search_tab: 'Buscar', communicate_tab: 'Comunicar', library_tab: 'Biblioteca',
+      avatar3d_tab: 'Personagem 3D', avatar3d_title: 'Personagem 3D em Libras', avatar3d_intro: 'Fale no microfone ou digite em português para ver 15 personagens 3D sinalizarem em Libras — 100% local no navegador.', view_in_3d: '🧊 Ver em 3D',
       kit_tool: '🤝 Kit Boas-Vindas', arcade_tool: '⚡ Jogos', l2_tool: '🔄 Português L2',
       home_eyebrow: 'LIBRAS NO SEU DIA A DIA', home_title: 'Seu próximo sinal começa aqui.',
       home_intro: 'Aprenda com a Bia, encontre o que precisa e guarde seus sinais favoritos.',
@@ -46,6 +47,7 @@
     en: {
       support_privacy: 'Submitting sends your message, name and email to fbr4g4@gmail.com for support. Do not include sensitive data. Internet required.', support_sent: 'Message accepted by the mail server. Thank you! Reference: ', support_title: 'Contact support', support_intro: 'Send your question, suggestion or app issue.', name_label: 'Your name', email_label: 'Reply email', support_message: 'Message', send_message: 'Send message',
       more_tools: 'More tools', home_tab: 'Home', search_tab: 'Search', communicate_tab: 'Communicate', library_tab: 'Library',
+      avatar3d_tab: '3D Character', avatar3d_title: '3D Sign Language Character', avatar3d_intro: 'Speak into your microphone or type in Portuguese to watch 15 3D characters sign in Libras — 100% local in your browser.', view_in_3d: '🧊 View in 3D',
       kit_tool: '🤝 Welcome Kit', arcade_tool: '⚡ Games', l2_tool: '🔄 Portuguese L2',
       home_eyebrow: 'LIBRAS IN YOUR DAILY LIFE', home_title: 'Your next sign starts here.',
       home_intro: 'Learn with Bia, find what you need and keep your favorite signs.',
@@ -107,6 +109,30 @@
     let csrf = null;
     let noticeTimer = null;
     let reporting = false;
+    let avatar3dMounted = false;
+    let avatar3dReady = false;
+    let pending3dText = null;
+
+    function postTo3d(payload) {
+      try {
+        const frame = $('avatar3d-frame');
+        if (frame?.contentWindow) frame.contentWindow.postMessage(payload, root.location.origin);
+      } catch (_) {}
+    }
+
+    function mountAvatar3d(signText) {
+      if (typeof signText === 'string' && signText.trim()) pending3dText = signText.trim();
+      const frame = $('avatar3d-frame');
+      if (!frame) return;
+      if (!avatar3dMounted) {
+        const base = frame.dataset.src || '3d/index.html?embed=libras';
+        frame.src = `${base}&lang=${encodeURIComponent(api.getLang())}`;
+        avatar3dMounted = true;
+      } else if (avatar3dReady && pending3dText) {
+        postTo3d({ type: 'libras3d:sign', text: pending3dText });
+        pending3dText = null;
+      }
+    }
 
     function notify(message) {
       $('app-status').textContent = message;
@@ -256,6 +282,7 @@
       document.querySelectorAll('[data-x-placeholder]').forEach((element) => { element.placeholder = t(element.dataset.xPlaceholder); });
       document.querySelectorAll('[data-x-aria]').forEach((element) => { element.setAttribute('aria-label', t(element.dataset.xAria)); });
       syncSign(); renderHomeSearch(); renderLibrary();
+      if (avatar3dReady) postTo3d({ type: 'libras3d:lang', lang: api.getLang() });
       if ($('dialog-report').open) configureContact(reportMode === 'support');
       status('library-feedback', '');
     }
@@ -355,7 +382,30 @@
     });
     $('btn-favorite-sign').addEventListener('click', () => toggleFavorite(api.getCurrentSign().id));
     $('btn-collection-sign').addEventListener('click', () => openCollection([api.getCurrentSign().id]));
+    $('btn-sign-3d')?.addEventListener('click', () => {
+      const sign = api.getCurrentSign();
+      if (!sign) return;
+      api.switchTab('avatar3d');
+      mountAvatar3d(sign.label);
+    });
     $('btn-report-sign').addEventListener('click', () => openReport(api.getCurrentSign().id));
+    root.addEventListener('message', (event) => {
+      const frame = $('avatar3d-frame');
+      if (!frame || event.origin !== root.location.origin || event.source !== frame.contentWindow) return;
+      const data = event.data;
+      if (!data || typeof data !== 'object') return;
+      if (data.type === 'libras3d:ready') {
+        avatar3dReady = true;
+        postTo3d({ type: 'libras3d:lang', lang: api.getLang() });
+        if (pending3dText) {
+          postTo3d({ type: 'libras3d:sign', text: pending3dText });
+          pending3dText = null;
+        }
+      } else if (data.type === 'libras3d:resize') {
+        const h = Math.max(680, Math.ceil(Number(data.height) || 720));
+        frame.style.height = `${h}px`;
+      }
+    });
     $('btn-more-tools').addEventListener('click', () => {
       const open = $('tools-menu').hidden; $('tools-menu').hidden = !open;
       $('btn-more-tools').setAttribute('aria-expanded', String(open));
@@ -444,7 +494,7 @@
       });
     });
     if (new URLSearchParams(root.location.search).get('contact') === '1') openSupport();
-    return {refresh, updateHome, syncSign, renderLibrary, card, notify, openSupport};
+    return {refresh, updateHome, syncSign, renderLibrary, card, notify, openSupport, mountAvatar3d};
   }
   root.LibrasExperience = {init, escapeHtml, reportMailto, TEXT};
   if (typeof module !== 'undefined' && module.exports) module.exports = {escapeHtml, reportMailto, TEXT};
