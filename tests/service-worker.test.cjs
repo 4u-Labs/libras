@@ -18,6 +18,9 @@ test('current SW activation preserves caches belonging to other applications', a
 });
 test('3d/sw.js activation preserves Libras Fácil and other app caches', async () => {
   const sw3d = fs.readFileSync(path.join(__dirname, '../3d/sw.js'), 'utf8');
+  const match = sw3d.match(/CACHE\s*=\s*"([^"]+)"/);
+  assert.ok(match);
+  const current = match[1];
   const handlers = {}, deleted = [];
   const loc = new URL('https://4u.ia.br/app/libras/3d/sw.js');
   const context = {
@@ -29,7 +32,7 @@ test('3d/sw.js activation preserves Libras Fácil and other app caches', async (
       skipWaiting: () => {},
     },
     caches: {
-      keys: async () => ['autolibras-v1', 'autolibras-v2', 'autolibras-v3', 'librasfacil-4ulabs-v44', 'other-app-v1'],
+      keys: async () => ['autolibras-v1', 'autolibras-v2', current, 'librasfacil-4ulabs-v44', 'other-app-v1'],
       delete: async (key) => { deleted.push(key); return true; },
     },
   };

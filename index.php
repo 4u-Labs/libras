@@ -16,6 +16,7 @@ $v = max(
   @filemtime(__DIR__ . '/app.js') ?: 1,
   @filemtime(__DIR__ . '/assets/signs-2d/manifest.json') ?: 1
 );
+$v3d = @filemtime(__DIR__ . '/3d/index.html') ?: $v;
 ?>
 <!DOCTYPE html>
 <html lang="pt-BR">
@@ -128,7 +129,7 @@ $v = max(
         </div>
       </div>
       <div class="avatar3d-shell">
-        <iframe id="avatar3d-frame" class="avatar3d-frame" data-src="3d/index.html?embed=libras" title="Personagem 3D em Libras" allow="microphone"></iframe>
+        <iframe id="avatar3d-frame" class="avatar3d-frame" data-src="3d/index.html?embed=libras&amp;v=<?php echo $v3d; ?>" title="Personagem 3D em Libras" allow="microphone"></iframe>
       </div>
     </section>
     <!-- TAB 1: APRENDER -->

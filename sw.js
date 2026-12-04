@@ -2,7 +2,7 @@
  * Copyright (C) 2026 Fabiano Braga // 4u-Labs (4u.ia.br)
  * Licensed under GNU AGPL-3.0
  */
-const CACHE_NAME = 'librasfacil-4ulabs-v48';
+const CACHE_NAME = 'librasfacil-4ulabs-v49';
 const OFFLINE_ASSETS = [
   './',
   './index.php',
@@ -48,8 +48,12 @@ self.addEventListener('fetch', (event) => {
   if (url.pathname.endsWith('/report.php')) return;
   if (url.pathname.endsWith('.vrm')) return;
 
+  const fetchInit = event.request.mode === 'navigate' || url.pathname.endsWith('/3d/index.html')
+    ? { cache: 'no-cache' }
+    : undefined;
+
   event.respondWith(
-    fetch(event.request)
+    fetch(event.request, fetchInit)
       .then((response) => {
         if (response && response.status === 200 && response.type === 'basic') {
           const clone = response.clone();

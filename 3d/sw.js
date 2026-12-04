@@ -1,6 +1,6 @@
 // Service worker mínimo: guarda os arquivos do próprio app para abrir rápido e
 // permitir instalação. Reconhecimento de fala e VLibras dependem de rede.
-const CACHE = "autolibras-v3";
+const CACHE = "autolibras-v4";
 // Caminhos relativos ao service worker, para funcionar na raiz ou num subcaminho.
 const ROOT = new URL("./", self.location).href;
 const ICON = new URL("icon.svg", self.location).href;
@@ -35,9 +35,9 @@ self.addEventListener("fetch", (event) => {
     // Estúdio, overlay e player vêm sempre da rede; só a página principal funciona offline (inclusive com query string).
     const pathHref = `${url.origin}${url.pathname}`;
     if (pathHref !== ROOT && pathHref !== `${ROOT}index.html`) return;
-    // Rede primeiro para a página, para pegar versões novas.
+    // Rede primeiro para a página, para pegar versões novas sem depender do cache HTTP.
     event.respondWith(
-      fetch(request)
+      fetch(request, { cache: "no-cache" })
         .then((response) => {
           const copy = response.clone();
           caches.open(CACHE).then((cache) => cache.put(ROOT, copy));
